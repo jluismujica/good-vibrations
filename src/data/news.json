@@ -1,15 +1,149 @@
 {
-  "lastUpdated": "2026-11-29T19:04:58.576Z",
+  "lastUpdated": "2026-11-30T23:59:10.002Z",
   "totalCount": 8,
   "categories": {
-    "musica": 1,
-    "ia": 0,
-    "psicologia": 2,
-    "liderazgo": 1,
+    "musica": 0,
+    "ia": 1,
+    "psicologia": 0,
+    "liderazgo": 0,
     "chile": 0,
-    "mundo": 4
+    "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-service-dog-receives-dogtorate",
+      "title": "Perro de servicio recibe 'Dogtorate' por ayudar a su dueño durante la universidad",
+      "summary": "La Universidad York St John otorgó al perro de asistencia McGee el título honorario de “Dogtor of Education” después de que apoyó a su dueña durante su doctorado.",
+      "fullStory": "Cuando la Dra. Jan Hanson cruzó el escenario para recibir su Doctorado en Educación de la Universidad York St John, su perro de asistencia McGee caminaba a su lado, vestido con una bata académica azul marino a juego con adornos dorados.\n\nLa universidad creó un certificado especial de \"Dogtor of Education\" para el Lurcher negro (una mezcla entre un lebrel como un Greyhound y un perro de trabajo como un Collie) en reconocimiento al apoyo práctico y emocional que le brindó a Hanson durante su viaje doctoral.\n\nHanson, que tiene autismo, TDAH, dislexia, dispraxia y discapacidad auditiva, dijo que, como su compañera constante, McGee la ayudó a calmar su ansiedad, navegar en espacios llenos de gente y alertarla sobre sonidos que de otro modo podría perderse, acompañándola en conferencias, reuniones de supervisión y retiros de escritura.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-30T19:16:36.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-london-cabbies-volunteer-to-ta",
+      "title": "Los taxistas de Londres se ofrecen como voluntarios para llevar a niños enfermos a un recorrido por las luces navideñas de la ciudad",
+      "summary": "Envueltos en oropel, luces navideñas y uno o dos cuernos, los taxis llevaron a las familias a través de deslumbrantes exhibiciones a lo largo de Regent Street y otros lugares famosos.",
+      "fullStory": "Las luces navideñas de Londres se convierten en un escape mágico para los niños hospitalizados\n\nLas luces navideñas de Londres se convierten en un escape mágico para los niños enfermos gracias a los taxistas voluntarios\n\nLos taxistas de Londres se ofrecen como voluntarios para llevar a niños enfermos a un recorrido por las luces navideñas de la ciudad",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-30T16:30:27.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-ia--rubik-s-cube-molecule-promise",
+      "title": "La 'molécula del cubo de Rubik' promete semiconductores que cambian de forma para la biotecnología",
+      "summary": "El resultado es la creación de un semiconductor de próxima generación que mejoraría significativamente la eficiencia de las soluciones biotecnológicas.",
+      "fullStory": "En un posible momento eureka, los científicos canadienses han identificado una molécula que es buena para conducir electricidad y lo suficientemente flexible como para doblarse como tejidos naturales.\n\nEl resultado es la creación de un semiconductor de próxima generación que puede reorganizar su forma (de ahí el apodo del cubo de Rubik) y mejorar significativamente la eficiencia de las soluciones biotecnológicas.\n\n\"Si queremos crear productos electrónicos que podamos colocar dentro del cuerpo humano (para cosas como marcapasos o prótesis), necesitamos materiales que sean más suaves y elásticos y que puedan adaptarse al tejido biológico\", afirmó Shine Huang, estudiante de doctorado que investiga sobre plásticos conductores en la Universidad de Toronto.",
+      "whyGoodNews": "Muestra cómo la innovación científica y el ingenio humano colaboran para resolver desafíos ambientales y sociales concretos.",
+      "category": "ia",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-30T14:00:20.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "INNOVACIÓN",
+        "CIENCIA"
+      ]
+    },
+    {
+      "id": "rss-mundo-hotel-redevelopment-will-spare",
+      "title": "La remodelación del hotel evitará la decadencia de la icónica planta de energía en las Cataratas del Niágara",
+      "summary": "Una histórica central eléctrica de las Cataratas del Niágara se salvará del deterioro y se convertirá en un hotel de lujo con espectaculares vistas de las cataratas.",
+      "fullStory": "Una histórica central eléctrica de las Cataratas del Niágara se salvará del deterioro y se convertirá en un hotel de lujo con espectaculares vistas de las cataratas a sólo unos cientos de metros de distancia.\n\nEs el último capítulo de una encantadora historia de sitios del patrimonio industrial de América del Norte que encuentran nuevas oportunidades de vida como lugares de hospitalidad en lugar de ser derribados.\n\nEl 12 de noviembre, el Ministro de Turismo, Cultura y Juegos de Ontario, Zee Hamid, presidió la ceremonia de inauguración de la estación generadora de energía de Toronto, con vistas a la parte superior del río Niágara.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-rendering-of-the-Toronto-Power-Generating-Station-as-a-hotel-credit-Pearle-Hospitality-released.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-30T12:30:59.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-november-",
+      "title": "Buenas noticias en la historia, 30 de noviembre",
+      "summary": "Thriller todavía ostenta el récord de ventas, sencillos y premios Grammy: puede que nunca vuelva a haber un álbum tan GRANDE...",
+      "fullStory": "Hoy hace 150 años, el arqueólogo Heimlich Schliemann extrajo la \"Máscara funeraria de Agamenón\" dorada de los restos de una tumba en Micenas en uno de los hallazgos arqueológicos más famosos de la historia, sobre todo porque el debate sobre la autenticidad de la máscara permaneció acalorado durante la mayor parte del siglo XX. Hoy en día, la máscara como artefacto de oro martillado de la antigua Micenas es bien aceptada; sin embargo, se cree que es anterior al período de la Guerra de Troya en unos 400 años, lo que la convierte en la máscara de otra persona; Schliemann empezó a llamarlo \"Schulze\". LEER más... (1876)\n\nLa máscara fue una de las cinco descubiertas en las tumbas reales de Micenas. Los rostros y las manos de dos niños en la Tumba III estaban cubiertos con pan de oro, y uno de ellos tenía agujeros para los ojos. No todos los rostros de los hombres están cubiertos con máscaras. La presencia de armas en sus tumbas sugería que eran hombres y guerreros. Las cantidades de oro y artefactos cuidadosamente trabajados indicaban honor, riqueza y estatus.\n\nSchliemann tenía una reputación bastante alta, según se cuenta, después de su descubrimiento de los restos arqueológicos de Troya. Consideró el descubrimiento de la máscara de oro como prueba de que la Guerra de Troya fue un acontecimiento histórico. En cualquier caso, los \"problemas\" relacionados con el comportamiento sin escrúpulos en las excavaciones de Troya hicieron que se eligiera a un arqueólogo griego como director de las expediciones a las tumbas del pozo de Micenas, entre cuyas responsabilidades se encontraba la de vigilar de cerca a Schilemann.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061130/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/MaskOfAgamemnon.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-tiny-vibrations-harnessed-insi",
+      "title": "Pequeñas vibraciones aprovechadas dentro de las alas de un avión podrían reducir 'dramáticamente' el consumo de combustible",
+      "summary": "Los investigadores de UC Boulder tienen como objetivo prevenir las turbulencias con vibraciones microscópicas diseñadas que pueden mejorar drásticamente la eficiencia del combustible.",
+      "fullStory": "Un avión de pasajeros surca el cielo a 640 mph, con sus alas azotadas por el viento y la turbulencia, desafiando el funcionamiento y la eficiencia del avión.\n\nAhora, una investigación de la Universidad de Colorado Boulder tiene como objetivo prevenir esa turbulencia con vibraciones microscópicas diseñadas que pueden mejorar drásticamente la eficiencia del combustible.\n\nLos aviones comerciales consumen más de 10.000 galones de combustible para aviones en un solo viaje a través del país, por lo que las mejoras en la economía de combustible podrían generar grandes ahorros para las aerolíneas y mejores resultados ambientales. (Continuar leyendo a continuación…)",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/02/WestJet-cc-Lord-of-the-Wings.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-29T23:08:14.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-iconic-tree-honored-in-gingerb",
+      "title": "Árbol icónico honrado en la versión de pan de jengibre del Muro de Adriano donde los vándalos derribaron el sicomoro",
+      "summary": "David Foster construyó el Muro de Adriano con pan de jengibre, en el punto exacto donde generaciones fotografiaron un icónico sicomoro.",
+      "fullStory": "Un artístico hombre de 71 años pasó semanas diseñando, horneando y construyendo el Muro de Adriano con pan de jengibre, el punto exacto donde generaciones han fotografiado un icónico árbol sicómoro.\n\nEl mundialmente famoso \"árbol Sycamore Gap\" creció en el fondo de una espectacular caída en la geografía junto al Muro de Adriano en Northumberland, Inglaterra. La depresión, tallada naturalmente por el agua de deshielo del glaciar, y su ubicación justo al lado de la muralla romana, lo convirtió en uno de los árboles más fotografiados del Reino Unido. (Continuar leyendo a continuación…)\n\nEl emblemático sicomoro, que apareció en una escena memorable de la película de Kevin Costner Robin Hood, fue talado con una motosierra en 2023.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Gingerbread-model-of-Sycamore-Gap-tree-and-Hadrians-Wall-SWNS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-11-29T21:02:45.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-shedeur-sanders-pays-for-every",
       "title": "Shedeur Sanders paga los comestibles de todos los que esperan en la fila de la tienda de Cleveland para el Día de Acción de Gracias (MIRAR)",
@@ -27,140 +161,6 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-november-",
-      "title": "Buenas noticias en la historia, 29 de noviembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 29 de noviembre.",
-      "fullStory": "Hoy hace 127 años, el FC Barcelona fue fundado por una combinación de futbolistas españoles, suizos e ingleses. Ha crecido hasta convertirse quizás en el club de fútbol más emblemático del mundo, con una base de fanáticos acérrimos, una montaña de trofeos y premios, y un banco de recuerdos que contiene el arte en el campo de muchos de los mejores jugadores de la historia de este deporte. El club es hoy el cuarto club deportivo más valioso del mundo, pero a pesar de su riqueza es propiedad de sus seguidores. LEA algunos datos notables sobre el club… (1899)\n\nEl club nunca ha dejado de lucir una camiseta de color índigo azulado con rayas rojo granate, o alguna variante de este diseño, para su primera equipación. En 2010, tres jugadores procedentes de la cantera del club (Lionel Messi, Andrés Iniesta y Xavi) fueron elegidos como los tres mejores jugadores del mundo en los premios FIFA Ballon d'Or, una hazaña sin precedentes para cualquier club de cualquier país en la historia.\n\nNingún club ha disfrutado de los servicios de más ganadores del Balón de Oro (jugador mundial del año) que el Barcelona, ​​que incluye a jugadores como Lionel Messi, Johan Cruyff, Ronaldinho, Rivaldo, Romario y el español Luis Suárez. El FC Barcelona ha ganado 26 títulos de la primera división española y 5 Ligas de Campeones de la UEFA/Copas de Europa. (1899)",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061129/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/FC_Barcelona.png",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-29T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-psicologia--worthless-chinese-coins-in-sh",
-      "title": "Monedas chinas \"inútiles\" en cajas de zapatos se venden por 36.000 dólares después de que se descubre un sombrero emplumado: \"The Ultimate Sleeper\"",
-      "summary": "Una colección de monedas chinas “sin valor” guardadas en una bolsa de plástico se vendió por la asombrosa suma de 36.000 dólares (28.000 libras esterlinas) después de que estalló una guerra de ofertas.",
-      "fullStory": "Una colección de monedas chinas “sin valor” guardadas en una bolsa de plástico y arrojadas en una caja de zapatos se vendió por la asombrosa suma de 36.000 dólares (28.000 libras esterlinas) después de que un elaborado sombrero con plumas desatara una guerra de ofertas.\n\nEl botín de 12 monedas se llevó a Hansons Auctioneers en Kent, Inglaterra, y se esperaba que alcanzara solo 250 dólares.\n\nPero los asombrados subastadores observaron cómo dos postores chinos luchaban, haciendo que el precio se disparara antes de que el martillo finalmente se redujera a una ronda de aplausos.",
-      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
-      "category": "psicologia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Chinese-coins-Hansons-Auctioneers-via-SWNS-cropped.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-28T18:34:09.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PSICOLOGÍA",
-        "SALUD MENTAL"
-      ]
-    },
-    {
-      "id": "rss-psicologia-nanoscale-robots-deliver-lifes",
-      "title": "Los 'robots' a nanoescala administran tratamientos que salvan vidas al cerebro y luego se biodegradan",
-      "summary": "Los científicos de CalTech han desarrollado pequeños “robots” que pueden administrar tratamientos que salvan vidas en el cerebro.",
-      "fullStory": "Se han desarrollado pequeños “robots” que pueden administrar al cerebro tratamientos que salvan vidas.\n\nLos robots, que parecen globos asimétricos en miniatura, pueden tratar trastornos neurológicos y enfermedades como el cáncer, informan los científicos de Caltech.\n\nEl cerebro humano tiene varias capas de protección para ayudarlo a mantenerse a salvo de invasores peligrosos, pero una de esas salvaguardas (la barrera hematoencefálica o BBB) es tan segura que dificulta la administración de medicamentos.",
-      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
-      "category": "psicologia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-28T16:30:11.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PSICOLOGÍA",
-        "SALUD MENTAL"
-      ]
-    },
-    {
-      "id": "rss-mundo-small-town-gets-a-superhero-ba",
-      "title": "Una pequeña ciudad tiene un superhéroe: 'Banana Man' se pasea en bicicleta dejando sonrisas a su paso",
-      "summary": "Linton, Indiana, tiene un superhéroe sorpresa: Banana Man, cuyo mayor atractivo es unir a la ciudad.",
-      "fullStory": "Ahora, Linton, Indiana, tiene un Banana Man, y su mayor atractivo es unir a la ciudad.\n\nBanana Man comenzó a aparecer en la ciudad hace unos meses. Los videos que también comenzaron a circular en las redes sociales parecían mostrar a un niño, de aproximadamente edad de escuela secundaria, andando en bicicleta por toda la ciudad con un traje de plátano.\n\n\"Todo el mundo conoce a Banana Man\", le dijeron los habitantes a Steve Hartman, quien los visitó desde CBS News.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-28T13:19:37.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-your-positive-weekly-horoscope",
-      "title": "Su horóscopo semanal positivo: 'Astrología del libre albedrío' de Rob Brezsny",
-      "summary": "Rob Brezsny defiende un enfoque positivo de la vida a través de horóscopos con sabiduría semanal en esta columna semanal de Astrología del libre albedrío.",
-      "fullStory": "Nuestro socio Rob Brezsny, cuyo último libro es Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, brinda su sabiduría semanal para iluminar nuestro pensamiento y motivar nuestro estado de ánimo. Rob's Free Will Astrology es una columna semanal sindicada que aparece en más de cien publicaciones. También es autor de Pronoia es el antídoto para la paranoia: cómo toda la creación conspira para colmarte de bendiciones. (Una vista previa gratuita del libro está disponible aquí).\n\nSAGITARIO (del 22 de noviembre al 21 de diciembre): cada año, el charrán ártico migra del Ártico a la Antártida y viceversa, persiguiendo el verano de un extremo al otro de la Tierra. Debido a esta incesante búsqueda de luz, el charrán ve más luz del día que cualquier otra criatura viva. Toda su existencia es una peregrinación hacia el sol. Convirtámosla en tu criatura espiritual por ahora, Sagitario. Tu inquieto impulso de seguir moviéndote, explorando y siguiendo la luz es la forma en que tu alma acumula más brillo del que jamás podría obtener una vida estacionaria. No dejes que nadie avergüence tu pasión por los viajes. Pero aquí está la enseñanza más profunda del charrán: no se trata de huir ni de escapar. Siempre se dirige hacia más luz. Asegúrese de que sus viajes también avancen hacia la luminosidad, no sólo hacia la oscuridad.\n\nCAPRICORNIO (del 22 de diciembre al 19 de enero): Estoy agradecido por la psicoterapia que he recibido a lo largo de los años. Me ha ayudado a desaprender reflejos mentales destructivos y a volverme más hábil para crear felicidad. ¿Qué pasa contigo? ¿Tiene usted un ayudante compasivo y perspicaz con el que se reúne periódicamente? ¿Un guía cuyo trabajo es ayudarte a comprenderte a ti mismo y crear una vida vital? Si no, ahora es un excelente momento para concederte este lujo imprescindible. Y si ya trabaja con un asesor capaz, le reto a que profundice en la conversación. Los presagios astrológicos sugieren que podrá recibir más apoyo que nunca.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-28-2026/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-28T11:00:56.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-musica-good-news-in-history-november-",
-      "title": "Buenas noticias en la historia, 28 de noviembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 28 de noviembre.",
-      "fullStory": "Feliz cumpleaños número 83 al cantautor y compositor Randy Newman. Mejor conocido por su voz distintiva y la música de 8 películas de Pixar, así como Ragtime, Meet the Parents y The Natural, Paul McCartney lo aclamó como el mejor compositor vivo. Sus sencillos incluyeron \"Short People\", \"I Love L. A. ', 'Se siente como en casa' (Bonnie Raitt) y 'Mamá me dijo que no viniera' (Noche de los tres perros). LEA sobre sus éxitos… (1943)\n\nNewman ha sido compositor profesional desde que tenía 17 años. Cita a Ray Charles como su mayor influencia mientras crecía y afirma: \"Me encantaba la música de Charles en exceso\".\n\nNewman, ganador de premios Grammy y Emmy, ha sido nominado a 20 premios de la Academia y ganó dos veces: por \"We Belong Together\" (Toy Story) y \"If I Didn't Have You\" (Monsters, Inc.). Sus once álbumes en solitario también lo llevaron al Salón de la Fama del Rock and Roll. MIRA su canción más querida… (1943)",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061128/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2017/11/randy-newman-cc-Angela-George.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-28T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-liderazgo-two-of-world-s-largest-rice-pr",
-      "title": "Dos de los mayores productores de arroz del mundo prohíben pesticidas tóxicos vinculados al suicidio",
-      "summary": "En septiembre, los grandes productores de arroz de Bangladesh e India declararon prohibiciones nacionales del paraquat, un pesticida químico tóxico prohibido en 70 países.",
-      "fullStory": "El mayor y el tercer mayor productor de arroz del mundo han prohibido un pesticida agrícola relacionado con la toxicidad celular y el suicidio.\n\nLa decisión recibió elogios de la Organización Mundial de la Salud, que la calificó de \"trascendental\", diciendo en un comunicado que se cree que 1 de cada 5 suicidios en el mundo se debe a la ingestión de pesticidas tóxicos.\n\nLa sustancia química en cuestión, el paraquat, ya ha sido prohibida en más de 70 países. En septiembre de 2026, Bangladesh y la India declararon prohibiciones nacionales sobre el producto. En conjunto, estos vecinos del sur de Asia produjeron más de 250 millones de toneladas de arroz en 2024.",
-      "whyGoodNews": "Demuestra que la confianza, la empatía y la comunicación abierta son las herramientas más eficaces para inspirar y liderar equipos humanos.",
-      "category": "liderazgo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/11/Rice-farmers-in-Bangladesh.-Image-Water-Alternatives-Photos-CC-BY-SA-3-via-Flickr.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-27T20:00:43.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "LIDERAZGO",
-        "EQUIPOS"
       ]
     }
   ]
