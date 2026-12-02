@@ -1,15 +1,130 @@
 {
-  "lastUpdated": "2026-11-30T23:59:10.002Z",
+  "lastUpdated": "2026-12-02T08:36:15.848Z",
   "totalCount": 8,
   "categories": {
     "musica": 0,
-    "ia": 1,
-    "psicologia": 0,
+    "ia": 0,
+    "psicologia": 1,
     "liderazgo": 0,
     "chile": 0,
     "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 2 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 2 de diciembre.",
+      "fullStory": "Feliz cumpleaños número 43 a Aaron Rodgers, el sensacional mariscal de campo de la NFL mejor conocido por su consistencia, precisión y pases completos en la zona de anotación. Jugando casi toda su carrera con los Green Bay Packers, Rodgers lideró a todos los mariscales de campo de la NFL en proporción de touchdown/intercepción con el porcentaje de intercepción de pase más bajo durante seis temporadas, y lideró cuatro temporadas en porcentaje de pase de touchdown. Es el primer lanzador en tener un índice de pase superior a 100 en su carrera. LEER más… (1983)\n\nRodgers vino a patrullar la tundra helada de Lambeau Field en Wisconsin pasando por Chico, California. Su padre educó a Aaron y a sus hermanos para que se tomaran en serio los deportes y las competiciones y para que nunca bebieran en las fiestas o antes de los partidos, consejo que Aaron tomó en serio. En la escuela secundaria, estableció récords en yardas aéreas, pero atrajo poco interés de los programas de la División 1, debido, dice, a su pequeña estatura en ese momento, 5′ 10′.\n\nFue seleccionado por Green Bay, que estaba en medio de una era de campeonato con el QB Brett Favre a la cabeza. Rodgers se sentó en sus rodillas durante 3 años aprendiendo los entresijos, pero cuando Favre anunció su retiro en marzo de 2008, el número 12 estaba listo para comenzar su carrera de cuatro veces MVP. En su segunda temporada (2009), ya se hablaba de Rodgers como uno de los mejores mariscales de campo de la liga, mientras que los Packers establecieron un récord de franquicia en puntos de temporada regular (461), y Aaron se convirtió en el primer mariscal de campo en la historia de la NFL en lanzar para 4,000 yardas en sus dos primeros años como titular.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061202/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Aaron-Rodgers-going-down-the-tunnel-at-Lambeau-in-2008-CC-2.0.-SA-CPacker.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-come-leave-a-message-after-the",
+      "title": "Ven y deja un mensaje después del pitido para alguien que necesita apoyo, o escucha si lo necesitas",
+      "summary": "Si tuvieras 30 segundos para ofrecerle a alguien palabras de consuelo, inspiración o consejo, ¿qué le dirías? Un creador británico, inspirado por un mensaje alentador de un extraño al que nunca conocerá, decidió crear una plataforma para permitir que otros experimenten lo mismo: un mensaje de apoyo de alguien a quien nunca conocerán. Aunque el anonimato […]",
+      "fullStory": "Si tuvieras 30 segundos para ofrecerle a alguien palabras de consuelo, inspiración o consejo, ¿qué le dirías?\n\nUn creador británico, inspirado por un mensaje alentador de un extraño al que nunca conocerá, decidió crear una plataforma para permitir que otros experimenten lo mismo: un mensaje de apoyo de alguien a quien nunca conocerán.\n\nAunque el anonimato suele estar en el centro de la discordia en Internet, Ben Howdle dijo a GNN que también proporciona un espacio seguro para que las personas expresen su vulnerabilidad que de otro modo no compartirían con sus amigos y familiares.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/come-leave-a-message-after-the-beep-for-someone-who-needs-support-or-listen-if-you-need-one/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Collage-credit-Good-News-Network.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-01T19:30:10.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-giving-tuesday-employees-turn-",
+      "title": "Martes de donaciones: los empleados convierten las horas de voluntariado en subvenciones de Target para organizaciones benéficas locales",
+      "summary": "Los empleados de Target están destinando $1 millón en subvenciones de Giving Tuesday a causas locales sin fines de lucro de su elección.",
+      "fullStory": "Este martes de donaciones, Target reconoce a 100 empleados por su servicio voluntario y les permite destinar un millón combinado de dólares en subvenciones a organizaciones sin fines de lucro de su elección.\n\nOnce de esos miembros del equipo, cada uno de los cuales ha registrado al menos 50 horas de trabajo voluntario este año, fueron elegidos al azar para dirigir sus propias subvenciones de $15,000:\n\nEn Minnesota, Kerry Stroh, una especialista senior en mercancías, destinó su subvención a Every Meal, una organización local que lucha contra el hambre infantil. \"Kerry ha sido una voluntaria increíble con nosotros, así que, por supuesto, ella es la persona que dirigirá esta subvención hacia nosotros. Esa es simplemente Kerry. Para los niños que experimentan inseguridad alimentaria y enfrentan una escasez de alimentos los sábados y domingos, esta subvención significa que 1.400 niños tendrán comida durante un fin de semana”, dijo el presidente de Every Meal, Rob Williams, en un comunicado.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Target-employee-Kerry-Stroh-presenting-her-check-courtesy-of-Target.png",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-01T16:31:07.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-he-found-his-late-grandfather-",
+      "title": "Encontró a la venta la camioneta de su difunto abuelo. El dueño se lo regaló como sorpresa",
+      "summary": "Un hombre de Michigan se sorprendió al ver la grúa de su abuelo después de que un vendedor rechazara su oferta en efectivo para dársela gratis.",
+      "fullStory": "Un hombre de Michigan se sorprendió al ver la grúa de su abuelo después de que un vendedor rechazara su oferta en efectivo para dársela gratis.\n\n\"Siento que pertenece a esa familia, y mi alma y mi corazón simplemente me dijeron que lo hiciera\", dijo Rob Allor, quien había sido contactado por un hombre que le mostró fotos de su infancia viajando en la grúa de 1968.\n\nCole Schmidt, de 28 años, no había visto el International Harvester antiguo desde 2015, cuando su abuelo Ron Vink lo vendió mientras enfrentaba crecientes gastos médicos.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cole-Schmidt-left-with-Rob-Allor-after-Allor-delivered-a-tow-truck-belonging-to-Schmidts-late-grandfather-supplied-to-WA-Post-as-a-courtesy-of-Rob-Allor.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-01T14:00:16.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo--one-in-a-million-yellow-fish-",
+      "title": "\"Uno en un millón\" de peces amarillos con pigmentación mutada capturados por científicos",
+      "summary": "Éste, sin embargo, tenía xantocromismo, una de las mutaciones del pigmento de la piel más raras en el reino animal.",
+      "fullStory": "Descrito por los biólogos del Servicio de Pesca y Vida Silvestre de EE. UU. como \"uno entre un millón\", los científicos que trabajan en el lago Ontario capturaron un pez nativo con una pigmentación amarilla vibrante.\n\nEra una lota, un pez norteamericano que vive en los Grandes Lagos y que normalmente tiene una coloración oliva monótona o marrón. Éste, sin embargo, tenía xantocromismo, una de las mutaciones del pigmento de la piel más raras en el reino animal.\n\n\"Se ha observado xantocromismo en docenas de especies de peces, así como en aves y anfibios\", escribe Sarah Kuta en la revista Smithsonian. \"Sólo se ha registrado en un puñado de mamíferos\".",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/one-in-a-million-yellow-fish-with-mutated-pigmentation-caught-by-scientists/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-FWS.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-01T12:30:43.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-psicologia-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 1 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 1 de diciembre.",
+      "fullStory": "Hoy hace 71 años, la costurera Rosa Parks se negó a obedecer la orden de un conductor de autobús de ceder su asiento a un hombre blanco y fue arrestada por violar las leyes de segregación racial de Montgomery, Alabama. Aunque Parks no fue la primera persona en “ponerse de pie” para permanecer sentada en un autobús, su acto de desafío provocó un boicot a los autobuses urbanos que duró un año y que galvanizó el Movimiento por los Derechos Civiles. LEER más… (1955)\n\nEn ese momento, Parks era secretario del capítulo de Montgomery de la NAACP y se había formado como activista. Pero ese día actuó como una ciudadana privada que simplemente estaba \"cansada de ceder\". Se convirtió en un ícono internacional de la resistencia a la segregación racial y organizó y colaboró ​​con líderes de derechos civiles, incluido Martin Luther King, Jr., un nuevo ministro en la ciudad.\n\nAunque fue ampliamente honrada en años posteriores por su acto, ella también sufrió; La despidieron de su trabajo como costurera en unos grandes almacenes locales y recibió amenazas de muerte durante años. Vea libros sobre Rosa Parks, aquí. (1955)",
+      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
+      "category": "psicologia",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061201/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rosa-parks-w-MLKing-Jr-pubdomain.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-01T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PSICOLOGÍA",
+        "SALUD MENTAL"
+      ]
+    },
     {
       "id": "rss-mundo-service-dog-receives-dogtorate",
       "title": "Perro de servicio recibe 'Dogtorate' por ayudar a su dueño durante la universidad",
@@ -27,14 +142,13 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-london-cabbies-volunteer-to-ta",
       "title": "Los taxistas de Londres se ofrecen como voluntarios para llevar a niños enfermos a un recorrido por las luces navideñas de la ciudad",
       "summary": "Envueltos en oropel, luces navideñas y uno o dos cuernos, los taxis llevaron a las familias a través de deslumbrantes exhibiciones a lo largo de Regent Street y otros lugares famosos.",
-      "fullStory": "Las luces navideñas de Londres se convierten en un escape mágico para los niños hospitalizados\n\nLas luces navideñas de Londres se convierten en un escape mágico para los niños enfermos gracias a los taxistas voluntarios\n\nLos taxistas de Londres se ofrecen como voluntarios para llevar a niños enfermos a un recorrido por las luces navideñas de la ciudad",
+      "fullStory": "Durante tan solo unas horas, 28 taxis negros de Londres se transformaron en trineos festivos mientras los conductores llevaban a niños enfermos por la ciudad para ver sus famosas luces navideñas.\n\nLos taxistas ofrecieron su tiempo como voluntarios a mediados de noviembre para llevar a los pacientes jóvenes del Great Ormond Street Hospital (GOSH) y a sus familias a un recorrido turístico especial por las decoraciones navideñas de Londres.\n\nEnvueltos en oropel, luces navideñas y uno o dos cuernos, los taxis llevaron a las familias a través de deslumbrantes exhibiciones a lo largo de Regent Street y otros lugares famosos, incluido el London Eye, brindando a los niños la oportunidad de disfrutar de la temporada más allá de los muros del hospital.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -42,120 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-11-30T16:30:27.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-ia--rubik-s-cube-molecule-promise",
-      "title": "La 'molécula del cubo de Rubik' promete semiconductores que cambian de forma para la biotecnología",
-      "summary": "El resultado es la creación de un semiconductor de próxima generación que mejoraría significativamente la eficiencia de las soluciones biotecnológicas.",
-      "fullStory": "En un posible momento eureka, los científicos canadienses han identificado una molécula que es buena para conducir electricidad y lo suficientemente flexible como para doblarse como tejidos naturales.\n\nEl resultado es la creación de un semiconductor de próxima generación que puede reorganizar su forma (de ahí el apodo del cubo de Rubik) y mejorar significativamente la eficiencia de las soluciones biotecnológicas.\n\n\"Si queremos crear productos electrónicos que podamos colocar dentro del cuerpo humano (para cosas como marcapasos o prótesis), necesitamos materiales que sean más suaves y elásticos y que puedan adaptarse al tejido biológico\", afirmó Shine Huang, estudiante de doctorado que investiga sobre plásticos conductores en la Universidad de Toronto.",
-      "whyGoodNews": "Muestra cómo la innovación científica y el ingenio humano colaboran para resolver desafíos ambientales y sociales concretos.",
-      "category": "ia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-30T14:00:20.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "INNOVACIÓN",
-        "CIENCIA"
-      ]
-    },
-    {
-      "id": "rss-mundo-hotel-redevelopment-will-spare",
-      "title": "La remodelación del hotel evitará la decadencia de la icónica planta de energía en las Cataratas del Niágara",
-      "summary": "Una histórica central eléctrica de las Cataratas del Niágara se salvará del deterioro y se convertirá en un hotel de lujo con espectaculares vistas de las cataratas.",
-      "fullStory": "Una histórica central eléctrica de las Cataratas del Niágara se salvará del deterioro y se convertirá en un hotel de lujo con espectaculares vistas de las cataratas a sólo unos cientos de metros de distancia.\n\nEs el último capítulo de una encantadora historia de sitios del patrimonio industrial de América del Norte que encuentran nuevas oportunidades de vida como lugares de hospitalidad en lugar de ser derribados.\n\nEl 12 de noviembre, el Ministro de Turismo, Cultura y Juegos de Ontario, Zee Hamid, presidió la ceremonia de inauguración de la estación generadora de energía de Toronto, con vistas a la parte superior del río Niágara.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-rendering-of-the-Toronto-Power-Generating-Station-as-a-hotel-credit-Pearle-Hospitality-released.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-30T12:30:59.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-november-",
-      "title": "Buenas noticias en la historia, 30 de noviembre",
-      "summary": "Thriller todavía ostenta el récord de ventas, sencillos y premios Grammy: puede que nunca vuelva a haber un álbum tan GRANDE...",
-      "fullStory": "Hoy hace 150 años, el arqueólogo Heimlich Schliemann extrajo la \"Máscara funeraria de Agamenón\" dorada de los restos de una tumba en Micenas en uno de los hallazgos arqueológicos más famosos de la historia, sobre todo porque el debate sobre la autenticidad de la máscara permaneció acalorado durante la mayor parte del siglo XX. Hoy en día, la máscara como artefacto de oro martillado de la antigua Micenas es bien aceptada; sin embargo, se cree que es anterior al período de la Guerra de Troya en unos 400 años, lo que la convierte en la máscara de otra persona; Schliemann empezó a llamarlo \"Schulze\". LEER más... (1876)\n\nLa máscara fue una de las cinco descubiertas en las tumbas reales de Micenas. Los rostros y las manos de dos niños en la Tumba III estaban cubiertos con pan de oro, y uno de ellos tenía agujeros para los ojos. No todos los rostros de los hombres están cubiertos con máscaras. La presencia de armas en sus tumbas sugería que eran hombres y guerreros. Las cantidades de oro y artefactos cuidadosamente trabajados indicaban honor, riqueza y estatus.\n\nSchliemann tenía una reputación bastante alta, según se cuenta, después de su descubrimiento de los restos arqueológicos de Troya. Consideró el descubrimiento de la máscara de oro como prueba de que la Guerra de Troya fue un acontecimiento histórico. En cualquier caso, los \"problemas\" relacionados con el comportamiento sin escrúpulos en las excavaciones de Troya hicieron que se eligiera a un arqueólogo griego como director de las expediciones a las tumbas del pozo de Micenas, entre cuyas responsabilidades se encontraba la de vigilar de cerca a Schilemann.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061130/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/11/MaskOfAgamemnon.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-tiny-vibrations-harnessed-insi",
-      "title": "Pequeñas vibraciones aprovechadas dentro de las alas de un avión podrían reducir 'dramáticamente' el consumo de combustible",
-      "summary": "Los investigadores de UC Boulder tienen como objetivo prevenir las turbulencias con vibraciones microscópicas diseñadas que pueden mejorar drásticamente la eficiencia del combustible.",
-      "fullStory": "Un avión de pasajeros surca el cielo a 640 mph, con sus alas azotadas por el viento y la turbulencia, desafiando el funcionamiento y la eficiencia del avión.\n\nAhora, una investigación de la Universidad de Colorado Boulder tiene como objetivo prevenir esa turbulencia con vibraciones microscópicas diseñadas que pueden mejorar drásticamente la eficiencia del combustible.\n\nLos aviones comerciales consumen más de 10.000 galones de combustible para aviones en un solo viaje a través del país, por lo que las mejoras en la economía de combustible podrían generar grandes ahorros para las aerolíneas y mejores resultados ambientales. (Continuar leyendo a continuación…)",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/02/WestJet-cc-Lord-of-the-Wings.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-29T23:08:14.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-iconic-tree-honored-in-gingerb",
-      "title": "Árbol icónico honrado en la versión de pan de jengibre del Muro de Adriano donde los vándalos derribaron el sicomoro",
-      "summary": "David Foster construyó el Muro de Adriano con pan de jengibre, en el punto exacto donde generaciones fotografiaron un icónico sicomoro.",
-      "fullStory": "Un artístico hombre de 71 años pasó semanas diseñando, horneando y construyendo el Muro de Adriano con pan de jengibre, el punto exacto donde generaciones han fotografiado un icónico árbol sicómoro.\n\nEl mundialmente famoso \"árbol Sycamore Gap\" creció en el fondo de una espectacular caída en la geografía junto al Muro de Adriano en Northumberland, Inglaterra. La depresión, tallada naturalmente por el agua de deshielo del glaciar, y su ubicación justo al lado de la muralla romana, lo convirtió en uno de los árboles más fotografiados del Reino Unido. (Continuar leyendo a continuación…)\n\nEl emblemático sicomoro, que apareció en una escena memorable de la película de Kevin Costner Robin Hood, fue talado con una motosierra en 2023.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Gingerbread-model-of-Sycamore-Gap-tree-and-Hadrians-Wall-SWNS.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-29T21:02:45.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-shedeur-sanders-pays-for-every",
-      "title": "Shedeur Sanders paga los comestibles de todos los que esperan en la fila de la tienda de Cleveland para el Día de Acción de Gracias (MIRAR)",
-      "summary": "Antes del Día de Acción de Gracias, cuando el carrito de todos los compradores estaba lleno, el mariscal de campo de la NFL Shedeur Sanders los sorprendió pagando las compras de todos.",
-      "fullStory": "El martes antes del Día de Acción de Gracias, cuando el carrito de cada comprador estaba lleno de pavo, relleno y panecillos, el mariscal de campo de la NFL, Shedeur Sanders, entró en la tienda de Cleveland, Ohio, y pagó las compras de todos.\n\nEl famoso hijo de Deion Sanders y actual mariscal de campo suplente de los Browns se hizo cargo del carril central de salida en Dave's Market y canalizó a la gente hacia allí, diciendo \"allí están regalando alimentos gratis\".\n\nSanders caminó por la tienda agregando más personas a la fila y difundiendo el aviso sobre alimentos gratis, para poder pagar la comida de tantas personas como pudiera.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Shadeur-Sanders-YouTube-channel.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-29T15:42:22.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
