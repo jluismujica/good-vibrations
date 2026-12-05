@@ -1,13 +1,13 @@
 {
-  "lastUpdated": "2026-12-05T04:10:46.414Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-05T19:10:24.693Z",
+  "totalCount": 4,
   "categories": {
     "musica": 1,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 6
+    "mundo": 3
   },
   "news": [
     {
@@ -80,63 +80,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-13th-century-Virgin-pictured-during-its-handover-in-London-at-the-Embassy-of-Spain-Courtesy-Ministry-of-Foreign-Affairs-European-Union.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-11-25T19:30:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-roman-glass-among-the-silk-roa",
-      "title": "Vidrio romano entre los tesoros de la Ruta de la Seda desenterrados en la tumba de un noble nómada",
-      "summary": "El carácter legendario de la Ruta de la Seda estuvo recientemente en pleno foco de atención en Mongolia, donde las excavaciones de la tumba de un nómada desenterraron objetos romanos.",
-      "fullStory": "El carácter legendario de la Ruta de la Seda estuvo en pleno foco recientemente en Mongolia, donde las excavaciones de la tumba de un nómada desenterraron objetos que datan de la Roma clásica.\n\nSin duda, la tumba perteneció a un individuo de élite del pueblo Xiongnu, un grupo nómada que controló grandes extensiones de Asia Central, Mongolia y Manchuria durante unos cinco siglos.\n\nAdemás de una copa hecha de vidrio romano, un colgante de plata y cristal en forma de calabaza, probablemente usado para adornar el arnés de un caballo, se parece mucho a los accesorios encontrados en tumbas de la península de Corea que datan del mismo período.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/An-aerial-view-of-the-tomb-credit-National-Museum-of-Korea.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-25T16:30:05.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo--autos-for-love-owners-delight",
-      "title": "Los propietarios de 'Autos for Love' se deleitan al regalar autos a vecinos necesitados",
-      "summary": "Al restaurar autos poco usados ​​donados por miembros de la comunidad, el objetivo de los Bailey era regalar uno por año.",
-      "fullStory": "Una vez al año, los propietarios de un taller de reparación de automóviles de Texas reparaban un automóvil donado y luego entregaban las llaves a un miembro de su comunidad necesitado.\n\nPero gracias a su generosidad y la generosidad de los demás, han podido potenciar sus donaciones, con la salida de varios vehículos cada año.\n\n\"Uno no era suficiente\", dice su esposa Cathy Bailey. \"Una vez que lo experimentamos, quieres más\", añade su marido Dane.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/texas-auto-shop-couple-is-hungry-to-keep-giving-cars-away-to-neighbors-in-need/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Cathy-and-Dane-Bailey-from-Auto-Experts-of-Colleyville-credit-Autos-for-Love.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-25T14:00:36.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-land-returned-to-native-americ",
-      "title": "Tierra devuelta a propiedad de nativos americanos 400 años después del primer Día de Acción de Gracias",
-      "summary": "Más de 400 años después del primer encuentro, 126 acres cerca de First Encounter Beach en Cape Cod han sido devueltos al cuidado indígena.",
-      "fullStory": "Más de 400 años después de que los peregrinos exploraran por primera vez la zona de Cape Cod, las tierras pertenecientes a los nativos americanos volvieron a ser propiedad indígena.\n\nEl 30 de octubre, The Nature Conservancy entregó aproximadamente 126 acres de marismas y hábitat natural en Eastham, Massachusetts, a Native Land Conservancy, una organización sin fines de lucro liderada por indígenas con sede en Mashpee. El terreno se encuentra justo al lado de un 20. Parcela de 4 acres que TNC compró a principios de año por $3 millones, uniéndolas a un área protegida más grande con vista a First Encounter Beach. ⁠\n\n\"Este lugar contiene muchas historias que fueron enterradas y están listas para ser desenterradas\", dijo en un comunicado publicado Ramona Peters, fundadora y presidenta de la junta directiva de Native Land Conservancy y miembro de la tribu Mashpee Wampanoag. \"Mucho antes del primer encuentro, los nativos vivían aquí y cuidaban esta tierra\".",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/land-returned-indigenous-care-first-encounter-beach/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/1280px-Waiting_for_Sunset_14287123165.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-25T12:59:08.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
