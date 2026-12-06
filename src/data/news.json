@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-05T19:10:24.693Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-06T03:46:32.638Z",
+  "totalCount": 3,
   "categories": {
     "musica": 1,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 3
+    "mundo": 2
   },
   "news": [
     {
       "id": "rss-mundo-texans-work-for-free-on-farms-",
       "title": "Los tejanos trabajan gratis en granjas que no son suyas para enviar a los hijos de otros a la universidad",
       "summary": "Tan fiel al espíritu del Día de Acción de Gracias como cualquier cosa que leas esta semana, la tradición de 15 años ha pagado $3 millones en becas.",
-      "fullStory": "Los residentes de Texas están cultivando tierras que no son suyas de forma gratuita para recaudar dinero y ayudar a que los niños, que tampoco son suyos, vayan a la universidad.\n\nTan fiel al espíritu del Día de Acción de Gracias como cualquier cosa que leas esta semana, la tradición de 15 años ha pagado $3 millones en becas a cientos de estudiantes de secundaria.\n\n“Simplemente lo tratamos como si fuera nuestro, como si fuera otra de nuestras granjas”, dijo el granjero local Derik Grotegut, refiriéndose a los 640 acres del distrito escolar donde casi 1.000 residentes trabajan pro bono en un cultivo de maíz de primavera y otro de trigo de invierno.",
+      "fullStory": "Los residentes de Texas están cultivando tierras que no son suyas de forma gratuita para recaudar dinero y ayudar a que los niños, que tampoco son suyos, vayan a la universidad.\n\nTan fiel al espíritu del Día de Acción de Gracias como cualquier cosa que leas esta semana, la tradición de 15 años ha pagado $3 millones en becas a cientos de estudiantes de secundaria.\n\n“Simplemente lo tratamos como si fuera nuestro, como si fuera otra de nuestras granjas”, dijo el agricultor local Derik Grotegut, refiriéndose a los 640 acres del distrito escolar donde casi 1.000 residentes trabajan pro bono en un cultivo de maíz de primavera y otro de trigo de invierno.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -66,25 +66,6 @@
       "tags": [
         "MÚSICA",
         "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-mundo-detectives-recover-13th-centur",
-      "title": "Detectives recuperan una escultura del siglo XIII robada por el famoso \"caballero ladrón\" Erik el Belga",
-      "summary": "El sospechoso era René Alphonse van den Berghe, más conocido como Erik el Belga, uno de los ladrones de arte más prolíficos de la historia moderna.",
-      "fullStory": "Otro de los atracos del famoso ladrón de arte \"Erik el Belga\" ha sido resuelto.\n\nDurante casi medio siglo, una talla de la Virgen María del siglo XIII permaneció en una base de datos de la policía española como un caso sin resolver.\n\nLa escultura románica desapareció en 1979 de la iglesia de San Pedro de Meoz, una pequeña parroquia de Navarra, arrastrada por una ola de robos de iglesias que afectó duramente a la España rural, donde el rico patrimonio se combinaba con casi ninguna seguridad.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/The-13th-century-Virgin-pictured-during-its-handover-in-London-at-the-Embassy-of-Spain-Courtesy-Ministry-of-Foreign-Affairs-European-Union.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-11-25T19:30:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
       ]
     }
   ]
