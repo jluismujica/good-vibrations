@@ -1,18 +1,38 @@
 {
-  "lastUpdated": "2026-12-06T19:08:14.241Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-07T04:07:57.466Z",
+  "totalCount": 8,
   "categories": {
     "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 1,
     "chile": 0,
-    "mundo": 6
+    "mundo": 7
   },
   "news": [
     {
+      "id": "rss-mundo-father-joe-s-villages-breaks-g",
+      "title": "Father Joe's Villages inicia la construcción de 124 viviendas asequibles en el centro de San Diego",
+      "summary": "Una organización sin fines de lucro lanzó un desarrollo de $47 millones que traerá cientos de viviendas asequibles a San Diego para solteros y familias de bajos ingresos.",
+      "fullStory": "En noviembre, los funcionarios iniciaron la construcción de un desarrollo de $47 millones que traerá 124 viviendas asequibles al centro de San Diego para solteros y familias de bajos ingresos que a menudo están a un aumento de alquiler de perder su vivienda.\n\nEl edificio de ocho pisos es parte de un compromiso de una organización sin fines de lucro, Father Joe's Villages, para crear 2,000 nuevas viviendas asequibles en San Diego.\n\nEl elegante edificio en 16th & Island atenderá a personas y familias que ganan entre el 30% y el 60% del ingreso medio de la ciudad.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-rendering-of-the-mass-timber-affordable-housing-project-16th-Street-and-Island-–Image-courtesy-of-Father-Joes-Villages.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-06T22:11:27.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
       "id": "rss-mundo-amazon-delivery-driver-who-san",
-      "title": "El conductor de entrega de Amazon que cantó un saludo navideño a la cámara del timbre recibe una gran sorpresa (DEBE VER)",
+      "title": "El conductor de reparto de Amazon que cantó un saludo navideño a la cámara del timbre recibe una gran sorpresa (DEBE VER)",
       "summary": "Una familia colocó un cartel afuera invitando a los repartidores a cantar para la cámara, y un conductor ahora recibe una gran recompensa por su alegre saludo.",
       "fullStory": "Richard Dunn y su familia en Canton, Georgia, decidieron obsequiar a sus repartidores navideños con barras de granola y dulces en su porche delantero, pero también llevaron la amabilidad navideña a un nivel de alegría completamente diferente.\n\nPusieron un cartel festivo junto a los bocadillos invitando a los repartidores a cantar o bailar frente a la cámara del timbre, y un conductor de Amazon derritió sus corazones.\n\nPublicaron el video de la hermosa voz del conductor anónimo en Facebook con la esperanza de identificarlo para poder darle un bono de vacaciones de $500.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
@@ -27,14 +47,13 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-teen-makes-20k-repairing-and-r",
       "title": "Adolescente gana 20.000 dólares reparando y revendiendo consolas de juegos, y lo aprendió todo en YouTube",
       "summary": "Un adolescente autodidacta ganó 20.000 dólares en un par de meses reparando y revendiendo consolas de juegos antiguas.",
-      "fullStory": "Un adolescente autodidacta ganó 20.000 dólares en un par de meses reparando y revendiendo consolas de juegos antiguas.\n\nZeeshan Naveed estaba buscando un controlador para él cuando se dio cuenta de cuánto ganaban los revendedores reparando tecnología defectuosa después de algunas correcciones simples.\n\nNunca había visto el interior de una consola, pero aprendió por sí mismo todo lo que necesitaba en YouTube.",
+      "fullStory": "Un adolescente autodidacta ganó 20.000 dólares en un par de meses reparando y revendiendo consolas de juegos antiguas.\n\nZeeshan Naveed estaba buscando un controlador para él cuando se dio cuenta de cuánto ganaban los revendedores con tecnología rota después de algunas correcciones simples.\n\nNunca había visto el interior de una consola, pero aprendió por sí mismo todo lo que necesitaba en YouTube.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -66,9 +85,6 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "categories": [
-        "mundo"
       ]
     },
     {
