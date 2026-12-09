@@ -1,13 +1,167 @@
 {
-  "lastUpdated": "2026-12-08T22:16:40.160Z",
-  "totalCount": 0,
+  "lastUpdated": "2026-12-09T07:34:43.451Z",
+  "totalCount": 8,
   "categories": {
     "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 0
+    "mundo": 8
   },
-  "news": []
+  "news": [
+    {
+      "id": "rss-mundo-nearly-200-000-acorns-collecte",
+      "title": "Se recolectan casi 200.000 bellotas para reconstruir los bosques de los Apalaches devastados por el huracán Helene",
+      "summary": "Las semillas se enviarán a viveros estatales en Tennessee y Georgia, donde se convertirán en plántulas a lo largo de 2027.",
+      "fullStory": "Se han recolectado 193,664 bellotas en los Apalaches del sur para ayudar a restaurar los bosques de robles nativos destruidos durante el huracán Helene de 2024.\n\nEn la campaña de recolección de octubre, decenas de manos recorrieron bosques estatales, parques y propiedades privadas en busca de semillas que pudieran ayudar a cultivar la próxima generación de árboles.\n\nEl esfuerzo reunió a empleados del Servicio Forestal de EE. UU., organizaciones conservacionistas y voluntarios, incluidos miembros de Appalachian Trail Conservancy y EcoForesters.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Volunteers-gather-acorns-with-mechanical-rolling-harvesters-credit-US-Forest-Service.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T19:30:55.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-celebrity-designer-for-bravo-s",
+      "title": "La famosa diseñadora de Bravo Stars, Taylor Swift y Beyoncé intervienen después de que una pareja viral pierde su anillo de compromiso",
+      "summary": "Un joyero famoso reemplaza gratis un anillo de compromiso perdido después de que una ola lo arrastrara al océano durante una propuesta de matrimonio en la playa de San Clemente.",
+      "fullStory": "Una propuesta de matrimonio perfecta al atardecer se convirtió en lo que el futuro novio llamó más tarde “nuestro desastre perfecto” cuando una poderosa ola impulsada por El Niño arrastró el anillo de compromiso de diamantes de 4 quilates hacia el Pacífico. Pero esa historia tiene un brillante final feliz, gracias a la generosidad del famoso diseñador de joyas de Los Ángeles, Kyle Chan.\n\nEn la noche del 15 de noviembre de 2026, Jace Harrick se arrodilló en el lugar donde él y Zoey Mattinson habían compartido su primer beso en Calafia State Beach en San Clemente, California. Mattinson, que debía volar de regreso a Utah horas después, dijo que sí.\n\nMomentos después, mientras la pareja se abrazaba y Harrick la levantaba para mantenerla alejada del agua, la caja del anillo, con el diamante talla esmeralda todavía dentro, se le escapó de la mano y desapareció entre las olas.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/celebrity-jeweler-replaces-lost-engagement-ring/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-9.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T17:19:16.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-after-child-called-911-saying-",
+      "title": "Después de que una niña llamó al 911 diciendo que tenía hambre, los agentes de policía juntan dinero para comprar alimentos",
+      "summary": "Las autoridades dijeron a Fox que los oficiales aprovecharon la ocasión para conectar a la madre con servicios sociales que podrían ser útiles en su situación.",
+      "fullStory": "Los agentes de policía de la ciudad de Oklahoma fueron de compras para una familia necesitada después de que una niña llamara al 911 diciendo que tenía hambre.\n\n\"Ella sabía que se supone que debes llamar al 911 cuando necesitas ayuda, así que eso es exactamente lo que hizo\", informó Fox 25 que dijeron los involucrados.\n\nFue la semana pasada cuando llegó la llamada: la niña no había comido desde el día anterior. Ella era una de los cinco hijos criados por una madre soltera que acababa de perder su trabajo.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/244522-2/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-OKCPD.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T16:30:17.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-farmers-and-wildlife-alike-flo",
+      "title": "Tanto los agricultores como la vida silvestre prosperan con las tendencias climáticas que combaten la sequía en el norte de África",
+      "summary": "Está muy lejos de las noticias sobre catástrofes climáticas y tormentas centenarias que inundan las ondas cada año,",
+      "fullStory": "La región del Sahel, que se extiende a lo largo de África a lo largo del borde sur del Sahara, ha sido durante mucho tiempo sinónimo de sequía, hambruna y avance de las arenas del desierto.\n\nPero décadas de aumento de las precipitaciones anuales han catalizado una notable reactivación de la hidrología de la región, reponiendo los suministros de agua en ríos, lagos y reservas subterráneas.\n\nLa vida silvestre en peligro de extinción se está beneficiando de la transformación, los agricultores están ampliando sus campos y millones de árboles están floreciendo en tierras que alguna vez estuvieron severamente degradadas, lo que demuestra que los patrones climáticos cambiantes pueden no ser del todo malos.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Rainfall-in-North-Africa-credit-Andrew-Corbley-©-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T14:00:29.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-local-farmers-volunteer-to-har",
+      "title": "Agricultores locales se ofrecen como voluntarios para cosechar cebada de un bombero que resultó herido luchando contra incendios de cultivos",
+      "summary": "Decenas de agricultores se han ofrecido como voluntarios para recoger la cebada de un bombero que resultó herido luchando contra las llamas en su ciudad natal.",
+      "fullStory": "Una increíble historia de bondad y comunidad llega ahora desde Australia, donde decenas de agricultores se han ofrecido como voluntarios para recoger la cebada de un bombero que resultó herido luchando contra los incendios en su ciudad natal.\n\nPhil Down, granjero, bombero y padre de cuatro hijos, respondió a un gran incendio en un cultivo en el estado de Queensland, en el norte de Australia. En medio de las operaciones, Down quedó atrapado en su camión cuando fue envuelto por las llamas que él y sus colegas intentaban contener.\n\nAunque llevaba equipo de protección completo, sufrió quemaduras intensas y tuvo que ser trasladado en avión al cercano Hospital Alfred, donde lo pusieron en coma inducido. Mientras luchaba por su vida, el incendio fue contenido.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-Phil-Down-e1796715123311.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T12:30:08.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 8 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 8 de diciembre.",
+      "fullStory": "Hoy hace 800 años se completó la construcción del templo budista Daitoku-ji en Kioto. Esta colección de 23 templos, además de estar consagrada como Tesoro Nacional de Japón, jugó un papel importante en el pasado religioso y político del país. Albergó a un gran maestro de la ceremonia del té japonesa y es el lugar de descanso final del poderoso señor de la guerra Oda Nobunaga. LEA sobre lo que contiene… (1326)\n\nDaitoku-ji se vinculó estrechamente con Sen no Rikyu, el hombre al que se le atribuye la mayor influencia en toda la historia nacional en la ceremonia del té. Además, Daitoku-ji alberga algunas obras del artista y monje chino Mu Qi del siglo XIII, considerado el mayor pintor zen de la dinastía Song. Sus obras Six Persimmons y Monkeys and Crane se pueden encontrar aquí.\n\nDaitoku-ji adquirió especial importancia en el siglo XVI, cuando contaba predominantemente con el apoyo de miembros del establishment militar, que patrocinaban la construcción de templos subsidiarios como oraciones por sus antepasados ​​o en preparación para su propia desaparición. En 1582, Toyotomi Hideyoshi enterró a su predecesor, Oda Nobunaga, en Daitoku-ji.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061208/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/1024px-Daitokuji_Kyoto03ns4272.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-neighbors-spend-20-000-to-pave",
+      "title": "Vecinos gastan $20,000 para pavimentar una carretera para que mamá en silla de ruedas finalmente pueda llegar a la parada del autobús escolar",
+      "summary": "Los vecinos gastan $20,000 para pavimentar una carretera del condado de Travis para que Danielle Tyler, que usa una silla de ruedas eléctrica, pueda finalmente llegar a la parada del autobús escolar de sus hijos.",
+      "fullStory": "Cuando los baches y las grietas hicieron intransitable una carretera local para una mujer de Texas, los vecinos pagaron 20.000 dólares de sus propios bolsillos para convertir en realidad un sueño que la mayoría de los padres dan por sentado.\n\nDanielle Tyler, que usa una silla de ruedas eléctrica, simplemente quería encontrarse con sus hijos en la parada del autobús escolar, pero las condiciones de la carretera en Sutton Drive en el condado de Travis, Texas, la hacían insegura. El problema de los baches se había ido acumulando durante algún tiempo y el condado los había designado para su reparación, según la estación local KVUE.\n\nAdrienne Lusk, vecina de toda la vida, que ha vivido en la zona más de 12 años, señaló que los esfuerzos anteriores para mejorar la carretera habían sido insuficientes. \"Es simplemente mucho tiempo y esos padres no tienen tiempo. Están viendo crecer a sus hijos\", dijo a KVUE.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-8.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-07T18:32:32.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-she-s-helped-rehab-and-adopt-o",
+      "title": "Ha ayudado a rehabilitar y adoptar a más de 2000 gatos callejeros. Ahora es la heroína del año de CNN",
+      "summary": "La fundadora de Cats of San Bernardino, Jaina Spagis, ganó el premio CNN al Héroe del Año 2026.",
+      "fullStory": "Sorprendida por la cantidad de gatos salvajes en su nuevo vecindario, una residente de San Bernardino fundó una organización sin fines de lucro que desde entonces ha alojado a 2,000 de ellos en hogares.\n\nJaina Spagis y Cats of San Bernardino han ayudado, rehabilitado y encontrado hogares para más de 2000 gatos. El sábado, Spagis fue nombrado Héroe del Año 2026 de CNN.\n\nTodo comenzó en 2013, cuando Spagis y su esposa, Ivy, comenzaron a cuidar a un gato callejero y su camada que vivían en su patio trasero de Los Ángeles.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jaina-credit-released-via-CNN-Pressroom.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-07T17:30:27.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    }
+  ]
 }
