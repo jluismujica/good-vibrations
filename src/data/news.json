@@ -1,13 +1,167 @@
 {
-  "lastUpdated": "2026-12-12T04:01:07.327Z",
-  "totalCount": 0,
+  "lastUpdated": "2026-12-13T02:39:50.728Z",
+  "totalCount": 8,
   "categories": {
     "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 0
+    "mundo": 8
   },
-  "news": []
+  "news": [
+    {
+      "id": "rss-mundo-freshwater-fish-populations-in",
+      "title": "Las poblaciones de peces de agua dulce aumentaron durante el último cuarto de siglo, cifras \"alentadoras\" en los ríos de Inglaterra",
+      "summary": "Las poblaciones de peces de agua dulce en los ríos de Inglaterra han aumentado en las últimas dos décadas, según muestra un nuevo estudio.",
+      "fullStory": "Las poblaciones de peces de agua dulce en los ríos de Inglaterra han aumentado en las últimas dos décadas, según muestra un nuevo estudio.\n\nA pesar de las continuas preocupaciones sobre la contaminación del agua, los investigadores descubrieron que la variedad de especies de peces también ha aumentado desde el año 2000.\n\nLos hallazgos del estudio, dirigido por investigadores de la Universidad Queen Mary de Londres, sugieren que las condiciones en los hábitats pueden estar mejorando.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-12T19:00:25.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-blind-boy-creates-first-track-",
+      "title": "Un niño ciego crea los primeros récords para un grupo de edad de 8 años para que otros niños puedan establecer una meta",
+      "summary": "Un niño, Balthazar Winter, se ha convertido en el niño ciego de 8 años más rápido al organizar las primeras pruebas cronometradas de este tipo.",
+      "fullStory": "Un niño se ha convertido en el niño ciego de ocho años más rápido del mundo al organizar los primeros eventos cronometrados de este tipo.\n\nBalthazar Winter, registrado como ciego, corrió cuatro carreras el fin de semana pasado estableciendo los primeros récords para niños ciegos o con discapacidad visual de su edad en 400 metros, 800 m, 1,5 km y 2 km.\n\n“Nos dimos cuenta de que Balthazar no tenía ningún récord mundial que batir porque nunca se habían establecido para niños ciegos”, dijo su madre, Kedra Winter, que vive con su marido y otros cuatro hijos en Kent, Inglaterra.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-12T16:00:46.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-instead-of-breast-cancer-surge",
+      "title": "En lugar de una cirugía para el cáncer de mama, los tumores se pueden congelar: el ensayo de fase III es 100% exitoso",
+      "summary": "Se ha demostrado que congelar tumores de mama para eliminar las células cancerosas es 100% efectivo y tiene menos riesgos y problemas que la cirugía.",
+      "fullStory": "La cirugía ha sido el tratamiento estándar para el cáncer de mama en etapa temprana durante muchos años, pero el procedimiento puede ser invasivo, conlleva algunos riesgos y requiere anestesia y recuperación.\n\nSin embargo, existe un procedimiento ambulatorio menos invasivo que puede congelar los tumores cancerosos, privando a sus células de oxígeno y destruyendo así el tejido canceroso.\n\nUn nuevo estudio del procedimiento conocido como crioablación mamaria proporciona evidencia de que la estrategia ambulatoria es factible, segura y está asociada con resultados favorables a los 7 meses.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/instead-of-breast-cancer-surgery-tumors-can-be-frozen-phase-iii-trial-is-100-successful/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Breast-exam-mammogram-National-Cancer-Institute-0izFVmwJ5pw-unsplash.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-12T13:00:14.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-your-positive-weekly-horoscope",
+      "title": "Su horóscopo semanal positivo: 'Astrología del libre albedrío' de Rob Brezsny",
+      "summary": "Rob Brezsny defiende un enfoque positivo de la vida a través de horóscopos con sabiduría semanal en esta columna semanal de Astrología del libre albedrío.",
+      "fullStory": "Nuestro socio Rob Brezsny, cuyo último libro es Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, brinda su sabiduría semanal para iluminar nuestro pensamiento y motivar nuestro estado de ánimo. Rob's Free Will Astrology es una columna semanal sindicada que aparece en más de cien publicaciones. También es autor de Pronoia es el antídoto para la paranoia: cómo toda la creación conspira para colmarte de bendiciones. (Una vista previa gratuita del libro está disponible aquí).\n\nSAGITARIO (del 22 de noviembre al 21 de diciembre): Esta es su tarea: descubra al menos tres nuevas experiencias que lo sorprendan y deleiten. No confíe en las comodidades familiares y no se conforme con distracciones que simplemente lo ayuden a huir del aburrimiento. Busca con inventiva placeres que te hagan sentir tremendamente despierto y vivo. Lo creas o no, esta podría ser una tarea desafiante. Es posible que tengas que ignorar a las personas que se burlan de tu entusiasmo y disuelven patrones de pensamiento que te llevan a estados de ánimo perezosos. Pero si lo logras, obtendrás una gran dosis nueva de poder sobre tu mente habitual. Además, atraerá una corriente de empujones catalíticos.\n\nCAPRICORNIO (del 22 de diciembre al 19 de enero): Me estremezco cuando los astrólogos reciclan el cliché de que los Capricornio son pragmáticos severos, preocupados por sus posesiones e indiferentes al misterio sagrado. Quizás ustedes, las Cabras, no sean, en promedio, los clientes más frecuentes de iglesias, sinagogas o mezquitas. Pero eso puede deberse a que muchos de ustedes prefieren encarnar sus convicciones espirituales en un servicio práctico en lugar de una piedad conspicua o declaraciones exaltadas. También vale la pena recordar que Martin Luther King Jr. y Paramahansa Yogananda, dos influyentes maestros espirituales, eran Capricornio. En ese contexto, agregaré esto: estás en una fase en la que las insinuaciones de reinos más allá de lo ordinario pueden estar más disponibles para ti. Manténgase alerta por al menos un milagro radiante.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-12-2026/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-12T11:00:54.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 12 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 12 de diciembre.",
+      "fullStory": "Hoy hace 163 años que nacía Edvard Munch. El mayor pintor noruego, que arruinó y deleitó la conciencia del mundo con El grito, viviría una vida larga y problemática que se manifestó en docenas de impresionantes obras en pasteles, óleos, lienzos y cartones, una de las cuales alcanzaría la cifra más alta jamás solicitada por una pintura en subasta cuando se vendió por 119 millones de dólares en 2012. Su familiaridad con la muerte y la tragedia y su incapacidad para amar sanamente a una mujer eran sentimientos que se arraigaban profundamente en su subconsciente. Encontraron la salida a través de su maleza, y el mundo ha retrocedido y se ha maravillado ante ellos desde entonces. LEER más sobre Munch… (1863)\n\nAl llegar a la mayoría de edad en la moralmente rígida ciudad noruega de Oslo, entonces llamada Kristiana, Munch vio morir a su madre y a su hermana favorita de tuberculosis. Fue criado por su tía y su padre y, a menudo, padecía enfermedades y dibujaba para mantenerse ocupado. Hablando de su infancia, Munch escribió...\n\n\"Mi padre era temperamentalmente nervioso y obsesivamente religioso, hasta el punto de la psiconeurosis. De él heredé las semillas de la locura. Los ángeles del miedo, el dolor y la muerte estuvieron a mi lado desde el día en que nací. \"",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061212/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/The-Scream.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-12T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-goodbye-punch-the-orphaned-mon",
+      "title": "Adiós, Punch: el mono huérfano que se ganó el corazón del mundo deja un legado de bondad",
+      "summary": "Punch, el bebé macaco huérfano que se ganó los corazones de todo el mundo al aferrarse a un orangután de peluche, ha muerto. Los fanáticos que donaron cientos de miles de dólares durante su corta vida ahora están donando en su memoria.",
+      "fullStory": "Punch, el bebé macaco huérfano que se ganó los corazones de todo el mundo al aferrarse a un orangután de peluche, ha muerto. Los fanáticos que donaron cientos de miles de dólares durante su corta vida ahora están donando en su memoria.\n\nEl alcalde de la ciudad de Ichikawa, Koh Tanaka, anunció la muerte de Punch el 11 de diciembre. Tenía sólo 16 meses. La causa de la muerte aún está bajo investigación, pero las pruebas mostraron signos de balantidiasis, una infección parasitaria.\n\nEl alcalde dijo que el querido orangután de peluche de Punch fue colocado a su lado después de su muerte.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-14.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-11T16:51:40.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-rescuers-spend-3-hours-pulling",
+      "title": "Los rescatistas pasan 3 horas sacando a una manada de bisontes del barro que se hunde: “El bienestar animal es siempre una prioridad”",
+      "summary": "Haciendo exactamente lo que se supone que no se debe hacer en tal situación, el bisonte luchó después de quedar atrapado en el barro que se hundía.",
+      "fullStory": "Imágenes increíbles de los socorristas rescatando a una manada de bisontes europeos hasta los cuernos en el barro se volvieron virales durante la noche del lunes.\n\nA los bomberos y silvicultores se unieron miembros de un grupo conservacionista llamado Sociedad Natural de Pomerania Occidental (ZTP) para llevar a cabo la agotadora operación de rescate, que requirió el uso de cabrestantes para sacar a los animales del pantano uno por uno.\n\nEn total, 9 animales se quedaron atrapados mientras vagaban por el pantano de Mirosławiec, en el oeste de Polonia. Un transeúnte vio su situación y llamó a la ZTP, que acudió a investigar. El equipo de campo de la organización llamó inmediatamente a las autoridades locales para pedir ayuda.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-13.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-11T16:30:49.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-two-lifesaving-kidney-transpla",
+      "title": "Dos trasplantes de riñón que salvan vidas provocados por una sola publicación en Facebook",
+      "summary": "Una sola publicación en Facebook de un maestro de Seminole High School condujo a un intercambio de riñones emparejados que resultará en dos trasplantes que salvarán vidas en lugar de uno.",
+      "fullStory": "Una sola publicación en Facebook de un maestro de Florida desató una reacción en cadena que resultó en dos trasplantes de riñón que salvaron vidas.\n\nKathy DeBellis, profesora de Historia AP de Seminole High School, tiene enfermedad renal poliquística y sabía que eventualmente sería necesario un trasplante. Al enfrentarse a diálisis sin uno, compartió su historia en Facebook a principios de este año, según informes locales.\n\nCaley Forbes, que trabaja en administración y apoyo de orientación K-12 en el mismo distrito escolar, vio la publicación. Sin apenas conocer a DeBellis, Forbes se hizo la prueba y resultó ser una pareja compatible.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-11.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-11T14:36:22.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    }
+  ]
 }
