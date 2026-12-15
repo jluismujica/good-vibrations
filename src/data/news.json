@@ -1,13 +1,167 @@
 {
-  "lastUpdated": "2026-12-14T02:24:11.140Z",
-  "totalCount": 0,
+  "lastUpdated": "2026-12-15T08:24:57.585Z",
+  "totalCount": 8,
   "categories": {
-    "musica": 0,
+    "musica": 1,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 0
+    "mundo": 7
   },
-  "news": []
+  "news": [
+    {
+      "id": "rss-mundo-tennessee-mom-gets-new-car-and",
+      "title": "Mamá de Tennessee obtiene un auto nuevo y un año de alquiler después de aprobar la prueba de bondad del motivador de MD (MIRAR)",
+      "summary": "Una madre de Tennessee le ofreció agua y direcciones a un extraño. Luego vino un coche nuevo, 1.000 dólares y un año de alquiler. Mira la sorpresa.",
+      "fullStory": "¿Qué sucede cuando un creador de contenido viral sale a la calle en busca de un simple acto de bondad? Cuando encontró a una madre de Tennessee, significó $1,000 en efectivo, un año de alquiler, un auto nuevo y un gran apoyo.\n\nEl creador Zachery Dereniowski, conocido como MD Motivator, centra su contenido en la amabilidad y, a menudo, se acerca a extraños, a menudo con el pretexto de que necesita ayuda. Según su respuesta, los sorprende con obsequios que incluyen dinero en efectivo, automóviles y ayuda con el alquiler.\n\nDespués de ser rechazado por varias personas cuando fingía que su auto estaba averiado en Millersville, Tennessee, Dereniowski conoció a Genevieve Chicas.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/110894253_1796746954657808_r.webp",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T22:58:44.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-squirrel-s-sneak-attack-on-an-",
+      "title": "El ataque furtivo de una ardilla a un búho gana los premios Comedy Wildlife Photo Awards 2026 (MIRAR)",
+      "summary": "Además de ofrecer a los lectores un poco de deleite, la organización matriz del concurso, Comedy Wildlife, lo utiliza para canalizar fondos hacia la conservación real.",
+      "fullStory": "Un búho cornudo de 7 meses de edad fue derribado de su percha por una ardilla, y un fotógrafo ganó los premios Comedy Wildlife Photography Awards por capturar una imagen increíble del momento.\n\n\"Había estado visitando un parque local dos veces al día durante un par de semanas, observando dos jóvenes búhos cornudos que recientemente habían abandonado su nido y comenzado a ramificarse\", dijo el fotógrafo ganador Kevin Lohman. \"¡No tenía idea de que la ardilla estaba allí hasta que de repente saltó al encuadre! \"\n\nDividido en varias categorías, el concurso patrocinado por Nikon lleva años funcionando y aprovecha la comedia para ayudar a apoyar la conservación.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/244772-2/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T21:02:41.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-historic-hawaiian-land-once-de",
+      "title": "La tierra histórica hawaiana que alguna vez fue designada para un resort de lujo es ahora una reserva permanente",
+      "summary": "Una vez pensado para un complejo de lujo, 122 acres en la bahía Hanalei de Kaua'i, con un estanque de peces de 600 años de antigüedad, son ahora una reserva terrestre permanente en Hawai.",
+      "fullStory": "Una cresta verde sobre la bahía de Hanalei, Hawaii, que alguna vez fue el sitio de un complejo turístico propuesto de 86 unidades, ahora es una reserva permanente. Bajo el cuidado de una organización local sin fines de lucro, mantendrá un estanque hawaiano centenario, aves acuáticas en peligro de extinción y el sendero costero que los residentes usan para pescar y recolectar.\n\nEl multimillonario fundador de eBay, Pierre Omidyar, y su esposa, Pam, donaron los 122 acres de sus propiedades en Hanalei al Hawai'i Land Trust (HILT), que anunció la donación el jueves 10 de diciembre. El fideicomiso evaluó el terreno en $91. 9 millones, la propiedad de mayor valor jamás donada a la organización.\n\nLa pareja también proporcionó financiación inicial y otras contribuciones financieras y en especie para apoyar el cuidado de la tierra a perpetuidad.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T17:02:06.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-off-duty-plow-driver-leads-amb",
+      "title": "Conductor de quitanieves fuera de servicio lidera una ambulancia que transporta a un recién nacido 50 millas a través de una tormenta de nieve en Idaho (MIRAR)",
+      "summary": "“No podemos darnos el lujo de detenernos o quedarnos varados”, le dijo el personal médico de emergencia al veterano conductor quitanieves Deloy Kunz mientras se preparaban para llevar a una niña recién nacida a través de una tormenta de nieve en Idaho. Según Cowboy State Daily, Kunz no tenía previsto trabajar el 20 de noviembre. Pero cuando su supervisor llamó, no dudó. La niña había sido […]",
+      "fullStory": "“No podemos darnos el lujo de detenernos o quedarnos varados”, le dijo el personal médico de emergencia al veterano conductor quitanieves Deloy Kunz mientras se preparaban para llevar a una niña recién nacida a través de una tormenta de nieve en Idaho.\n\nSegún Cowboy State Daily, Kunz no tenía previsto trabajar el 20 de noviembre. Pero cuando su supervisor llamó, no dudó.\n\nLa niña había nacido en Montpelier, en la esquina sureste de Idaho, y necesitaba atención especializada en otro hospital en Pocatello a unas 100 millas de distancia. Preocupados por la tormenta, el equipo de la ambulancia llamó al Departamento de Transporte de Idaho para pedir ayuda. Kunz, un capataz de mantenimiento, recibió la llamada de emergencia de su jefe en su día libre, informó KIVI.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/snowplow_driver_tight_16x9_12_11_26.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T16:30:04.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-musica-one-of-gta6-s-biggest-fans-is-",
+      "title": "Una de las mayores fans de GTA6 tiene 82 años y vive en una casa de retiro francesa",
+      "summary": "Sentada en su silla de juego en su casa al este de París, Bogais está \"completamente atraída\" por nada menos que Grand Theft Auto VI.",
+      "fullStory": "Hace 8 meses, Jacqueline Bogais, residente en una residencia de ancianos, perdió a su marido. Ahora, sus días se ven reconfortados por una entrada inesperada: la sensación de los videojuegos que está arrasando en todo el mundo.\n\nSentada en su silla de juego en su casa al este de París, Bogais está \"completamente atraída\" por nada menos que Grand Theft Auto VI.\n\nEsta tan esperada entrega de la franquicia de juegos sandbox de larga duración ha adoptado un enfoque más equilibrado en la jugabilidad a partir de su historia de violencia extrema y libertinaje.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-16.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T14:26:34.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-mundo-koalas-flourish-in-brisbane-pa",
+      "title": "Los koalas vuelven a florecer en el parque de Brisbane, después de que se les diera “un hábitat seguro con algunos niños alrededor”",
+      "summary": "\"Si les das un hábitat seguro con algunos niños alrededor, no tienes que hacer mucho más\", afirmó el organizador del programa.",
+      "fullStory": "Los informes noticiosos calificaron el programa de la Universidad de Queensland que ha ampliado las poblaciones de koalas en una reserva natural de Brisbane como \"sorprendentemente simple\".\n\n\"Si les das un hábitat seguro con algunos niños alrededor, no tienes que hacer mucho más\", afirmó el organizador del programa.\n\nDe hecho, de las cinco hembras de koala introducidas en la reserva después de que comenzaran los preparativos en 2022, ahora hay más de 25 animales. Son 25 más de los que se habían registrado en la Reserva Pooh Corner durante décadas.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chandler-a-koala-rescued-and-released-into-Pooh-Corner-Reserve-supplied-to-ABC-News-AU-by-Sean-FitzGibbon.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-14T13:40:55.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-she-planted-a-front-yard-garde",
+      "title": "Plantó un jardín en el patio delantero y terminó haciendo crecer una comunidad",
+      "summary": "En 2023, planté un jardín en el jardín delantero de mi casa en Grand Rapids, Michigan, simplemente porque quería más flores en mi vida. Lo que no esperaba era cuánto cambiaría mi relación con las personas que me rodean. Los vecinos que previamente habían pasado con un rápido movimiento de la mano comenzaron a detenerse para hablar. […]",
+      "fullStory": "En 2023, planté un jardín en el jardín delantero de mi casa en Grand Rapids, Michigan, simplemente porque quería más flores en mi vida.\n\nLo que no esperaba era cuánto cambiaría mi relación con las personas que me rodean.\n\nLos vecinos que previamente habían pasado con un rápido movimiento de la mano comenzaron a detenerse para hablar.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Kristen-Freeland-with-front-flower-garden-submitted.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-13T18:00:08.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-california-opens-world-s-large",
+      "title": "California abre el cruce de vida silvestre más grande del mundo sobre una autopista de 10 carriles para dar paso a los leones",
+      "summary": "California abrió el cruce de vida silvestre Wallis Annenberg, que abarca 10 carriles de la autopista 101 en el densamente poblado condado de Los Ángeles.",
+      "fullStory": "Durante décadas, las carreteras han dividido los paisajes naturales, aislando la vida silvestre y amenazando la seguridad de los conductores cuando los animales intentan migrar.\n\nPara mitigar el problema de manera sensacional, California inauguró oficialmente el cruce de vida silvestre Wallis Annenberg, que abarca 10 carriles de la autopista 101 en el densamente poblado condado de Los Ángeles.\n\nSe trata del paso elevado más grande del mundo y se construyó para salvar a la población de leones de montaña de California (y para ayudar a muchas otras especies de la zona), cuyo hábitat se ha fragmentado en las colinas de Los Ángeles.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wallis-Annenberg-Wildlife-Crossing-CA-governors-office.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-13T15:00:18.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    }
+  ]
 }
