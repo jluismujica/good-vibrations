@@ -1,15 +1,111 @@
 {
-  "lastUpdated": "2026-12-16T04:59:20.341Z",
+  "lastUpdated": "2026-12-16T20:13:44.583Z",
   "totalCount": 8,
   "categories": {
-    "musica": 1,
+    "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 7
+    "mundo": 8
   },
   "news": [
+    {
+      "id": "rss-mundo-first-responders-execute-darin",
+      "title": "Los socorristas ejecutan un atrevido rescate en un túnel de carretera momentos antes de una enorme bola de fuego",
+      "summary": "Como por un acto divino, el choque quedó vacío de vida humana cuando una reacción desencadenó una enorme bola de fuego que quemó todo lo que había en el túnel.",
+      "fullStory": "Los socorristas ejecutaron un audaz y exitoso rescate de conductores atrapados en un choque de 15 autos dentro de un túnel en Nevada.\n\nFinalmente, nueve personas fueron atendidas por heridas leves, ya que acababan de ser sacadas del túnel momentos antes de que fuera completamente consumido por una bola de fuego de un extremo a otro.\n\nCBS News, que informó sobre la historia, dijo que el incidente tuvo lugar el viernes pasado a lo largo de un tramo de la I-80 en Carlin, donde la policía estatal se apresuró a entrar en el túnel después de que un camión que transportaba propano y gasolina se viera involucrado en un accidente.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-16T16:44:29.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-food-banks-nationwide-see-mill",
+      "title": "Los bancos de alimentos de todo el país reciben millones de dólares después de la donación récord de mil millones de dólares de Mackenzie Scott",
+      "summary": "Los bancos de alimentos de todo el país están compartiendo la donación récord de mil millones de dólares de MacKenzie Scott a Feeding America, planificando más alimentos, entregas y comidas.",
+      "fullStory": "Los bancos de alimentos de todo el país están aprendiendo qué parte de la donación récord de mil millones de dólares de MacKenzie Scott a Feeding America está llegando a sus manos, y muchos ya están planeando más alimentos, entregas y comidas para los vecinos.\n\nFeeding America, la red de grupos de alivio del hambre más grande del país, anunció la donación el martes 15 de diciembre. Los mil millones de dólares en fondos sin restricciones se están distribuyendo entre todos los bancos de alimentos asociados elegibles en su red de más de 250 bancos de alimentos, y la organización nacional recibió otros 75 millones de dólares por separado. Es la donación más grande en la historia de Feeding America.\n\nHasta ahora, el Banco Regional de Alimentos Channel One en Rochester, Minnesota, está recibiendo $3. 1 millón, mientras que City Harvest en Nueva York y el Banco Regional de Alimentos de Los Ángeles recibirán 8 dólares cada uno. 5 millones.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/grocery-shelf-featured-16x9-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-16T16:05:41.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-food-allergy-rates-have-fallen",
+      "title": "Las tasas de alergias alimentarias han disminuido en un tercio 10 años después de las nuevas directrices para bebés",
+      "summary": "Esas directrices recomendaban introducir alimentos alergénicos comunes, como el maní y el huevo, durante el primer año de vida.",
+      "fullStory": "Las tasas de alergias alimentarias infantiles han disminuido en casi un tercio en Australia tras los cambios en las directrices de alimentación infantil hace una década.\n\nEsas directrices recomendaban introducir alimentos alergénicos comunes, como el maní y el huevo, durante el primer año de vida.\n\n\"Durante muchos años, se recomendó a las familias que retrasaran la administración de alimentos como maní y huevo a los bebés hasta después de los 1 a 3 años de edad debido a la preocupación de que pudieran desencadenar alergias alimentarias\", dijo la profesora asociada Rachel Peters.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jess-and-her-baby-Elsie-who-has-benefited-from-the-new-infant-feeding-guidelines-credit-MCRI.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-16T14:00:25.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-australian-outback-ranch-to-be",
+      "title": "El rancho del interior de Australia se convertirá en un gran santuario de vida silvestre después de la donación de una familia con sede en el Reino Unido",
+      "summary": "Wooleen es un extraordinario refugio para la vida silvestre, con su arena roja, afloramientos rocosos, pastizales y humedales estacionales que albergan 222 especies de aves.",
+      "fullStory": "Un antiguo rancho del interior repleto de vida silvestre en peligro de extinción se convertirá en un vasto santuario de vida silvestre.\n\nLa conversión fue posible gracias a la mayor suma de dinero jamás donada por un filántropo del Reino Unido a un proyecto de conservación australiano, destacando no sólo la importancia del rancho para el ecosistema circundante, sino también un mayor enfoque en la conservación a escala del paisaje en Australia por parte de filántropos internacionales.\n\nLa donación, que asciende a unos 25 millones de dólares, provino de la Luckock Family Foundation, establecida por el financiero australiano Nick Luckock, que ahora vive en el Reino Unido. Habiendo desarrollado un amor por las aves cuando era niño, Luckock dijo que quería que las generaciones futuras disfrutaran de la misma vida salvaje que lo cautivó mientras crecía.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-16T12:30:31.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 16 de diciembre",
+      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 16 de diciembre.",
+      "fullStory": "Hoy hace 1.493 años, el emperador Justiniano I de Bizancio, hizo un gran favor a la posteridad de Europa y ordenó recopilar en 50 libros todos los escritos jurídicos romanos desde los inicios del Imperio. Conservado hasta el día de hoy gracias a manuscritos monásticos y llamado Digest o Pandectas, es simplemente uno de los textos legales existentes más extraordinarios de la Humanidad tanto por su inmensidad como por su totalidad. LEER más sobre el Digest… (533)\n\nEl Digesto fue parte de una reducción y codificación de todas las leyes romanas hasta ese momento, que más tarde llegó a conocerse como Corpus Juris Civilis. Las otras dos partes fueron una colección de estatutos, el Codex (Código), que sobrevive en una segunda edición, y un libro de texto introductorio, los Institutos; a las tres partes se les dio fuerza de ley.\n\nEl principal manuscrito superviviente es la Littera Florentina de finales del siglo VI o principios del VII. En la Edad Media, el Digesto se dividía en tres partes y la mayoría de los manuscritos contienen sólo una de estas partes.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061216/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/A-section-of-the-Digest-contained-in-the-Littera-Fiorentina-pub-domain.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-teen-cancer-survivor-gives-awa",
       "title": "Un adolescente sobreviviente de cáncer regala un deseo que pidió para ayudar a las personas sin hogar, inspirando a otros a pagarlo",
@@ -27,14 +123,13 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-scientists-help-tobacco-turn-o",
       "title": "Los científicos ayudan al tabaco a dar un nuevo paso como productor de un fármaco de quimioterapia fundamental",
       "summary": "Un nuevo estudio ofrece a la planta del tabaco la oportunidad de pasar una nueva hoja ayudando a combatir el cáncer en lugar de causarlo.",
-      "fullStory": "En la raíz de más diagnósticos de cáncer que quizás cualquier otra fuente, un nuevo estudio ofrece a la planta del tabaco la oportunidad de pasar página ayudando a combatir el cáncer en lugar de causarlo.\n\nUn equipo de la Universidad de Copenhague ha diseñado con éxito un pariente del tabaco para producir paclitaxel, uno de los fármacos de quimioterapia más importantes utilizados para tratar el cáncer. Al refinar las instrucciones genéticas de la planta, aumentaron la producción del fármaco más de 500 veces.\n\nPaclitaxel, también conocido por la marca Taxol, se descubrió originalmente en la corteza del tejo del Pacífico. Pero el compuesto se produce naturalmente en cantidades muy pequeñas y su elaborada estructura química hace que su fabricación sea difícil y costosa.",
+      "fullStory": "En el origen de más diagnósticos de cáncer que quizás cualquier otra causa, un nuevo estudio ofrece a la planta del tabaco la oportunidad de pasar página y ayudar a combatir el cáncer en lugar de provocarlo.\n\nUn equipo de la Universidad de Copenhague ha diseñado con éxito un pariente del tabaco para producir paclitaxel, uno de los fármacos de quimioterapia más importantes utilizados para tratar el cáncer. Al refinar las instrucciones genéticas de la planta, aumentaron la producción del fármaco más de 500 veces.\n\nPaclitaxel, también conocido por la marca Taxol, se descubrió originalmente en la corteza del tejo del Pacífico. Pero el compuesto se produce naturalmente en cantidades muy pequeñas y su elaborada estructura química hace que su fabricación sea difícil y costosa.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -51,9 +146,9 @@
     },
     {
       "id": "rss-mundo-archeologists-follow-old-loote",
-      "title": "Los arqueólogos siguen los antiguos túneles de los saqueadores hasta un par de tumbas mayas sin abrir y un gran descubrimiento",
+      "title": "Los arqueólogos siguen los túneles de los antiguos saqueadores hasta un par de tumbas mayas sin abrir y un gran descubrimiento",
       "summary": "El descubrimiento brinda a los académicos la oportunidad de resolver potencialmente el largo debate sobre la relación entre las ciudades mayas y Teotihuacán.",
-      "fullStory": "Arqueólogos en Guatemala están viendo por primera vez un par de tumbas mayas vírgenes y recién descubiertas que podrían cambiar la forma en que ven la relación de esa antigua civilización con la poderosa ciudad-estado de Teotihuacán.\n\nLos saqueadores parecían haber pasado por alto estas tumbas a las que un equipo de investigación internacional accedió a través de túneles excavados para asaltar los lugares de entierro adyacentes. En el interior, el equipo encontró artículos que incluían joyas de conchas marinas, adornos de jade, 13 vasijas de cerámica y un pequeño plato plano para cocinar conocido como comal.\n\nSe cree que este comal es uno de los primeros ejemplos de plancha para tortillas y el más antiguo jamás descubierto en las tierras bajas mayas. Lo que resulta intrigante para los arqueólogos es que las tortillas eran un alimento básico en Teotihuacán, mientras que los mayas en ese momento comían principalmente tamales de maíz al vapor.",
+      "fullStory": "Arqueólogos en Guatemala están viendo por primera vez un par de tumbas mayas vírgenes y recién descubiertas que podrían cambiar la forma en que ven la relación de esa antigua civilización con la poderosa ciudad-estado de Teotihuacán.\n\nLos saqueadores parecían haber pasado por alto estas tumbas a las que un equipo de investigación internacional accedió a través de túneles excavados para asaltar los lugares de enterramiento adyacentes. En el interior, el equipo encontró artículos que incluían joyas de conchas marinas, adornos de jade, 13 vasijas de cerámica y un pequeño plato plano para cocinar conocido como comal.\n\nSe cree que este comal es uno de los primeros ejemplos de plancha para tortillas y el más antiguo jamás descubierto en las tierras bajas mayas. Lo que resulta intrigante para los arqueólogos es que las tortillas eran un alimento básico en Teotihuacán, mientras que los mayas comían principalmente tamales de maíz al vapor en ese momento.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -61,101 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/j-9lsZ3w.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-15T14:30:33.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-mother-dingo-flags-down-motori",
-      "title": "Madre Dingo avisa a un automovilista para que la ayude a rescatar a su cachorro, enterrado vivo",
-      "summary": "Para salvar a su cachorro de ser enterrado vivo, una madre dingo en un desierto australiano tuvo que convertirse en la mejor amiga del hombre.",
-      "fullStory": "Para salvar a su cachorro de ser enterrado vivo, una madre dingo en un desierto australiano tuvo que interpretar a la mejor amiga del hombre.\n\nAl volante de su vehículo, Chris Wallace notó que el animal se comportaba de manera extraña. Lo que él no sabía era que ella estaba tratando deliberadamente de hacerle señas.\n\nLlevó a Wallace hasta ella una corta distancia hacia el monte, donde su cachorro había quedado enterrado vivo cuando su guarida arenosa se derrumbó, con solo el hocico, las orejas y los ojos asomando.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Chris-Wallace@lakemaczoo.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-15T12:38:42.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-musica-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 15 de diciembre",
-      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 15 de diciembre.",
-      "fullStory": "Hoy hace 71 años, la estrella del country estadounidense Johnny Cash lanzó el sencillo \"Folsom Prison Blues\". La canción combina elementos de dos estilos folk populares que Cash usó a menudo en sus composiciones y ocupó el puesto 51 en las 100 mejores canciones country de la revista Rolling Stone. Cash estaba sirviendo en el ejército en Alemania cuando se le ocurrió la frase icónica \"Le disparé a un hombre en Reno sólo para verlo morir\", y admitió más tarde que estaba tratando de encontrar la razón de asesinato más repugnante que se le ocurrió. LEER más sobre la famosa canción… (1955)\n\nAl ingresar a un estudio de Tennessee en julio para grabar la canción, Cash no tenía baterista en el estudio, pero replicó el sonido de la caja insertando un trozo de papel (como un billete de un dólar) debajo de las cuerdas de la guitarra y rasgueando el ritmo de la caja en su guitarra.\n\nCash abrió casi todos sus conciertos con \"Folsom Prison Blues\" después de saludar al público con su característica introducción, \"Hello, I'm Johnny Cash\", durante décadas. Cash interpretó la canción en la prisión estatal de Folsom el 13 de enero de 1968, que fue grabada y luego lanzada como un álbum en vivo titulado At Folsom Prison.",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061215/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Johnny-Cash-and-Sun-Records-Folsom-Prison-Blues-single-fair-use.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-mundo-tennessee-mom-gets-new-car-and",
-      "title": "Mamá de Tennessee obtiene un auto nuevo y un año de alquiler después de aprobar la prueba de bondad del motivador de MD (MIRAR)",
-      "summary": "Una madre de Tennessee le ofreció agua y direcciones a un extraño. Luego vino un coche nuevo, 1.000 dólares y un año de alquiler. Mira la sorpresa.",
-      "fullStory": "¿Qué sucede cuando un creador de contenido viral sale a la calle en busca de un simple acto de bondad? Cuando encontró a una madre de Tennessee, significó $1,000 en efectivo, un año de alquiler, un auto nuevo y un gran apoyo.\n\nEl creador Zachery Dereniowski, conocido como MD Motivator, centra su contenido en la amabilidad y, a menudo, se acerca a extraños, a menudo con el pretexto de que necesita ayuda. Según su respuesta, los sorprende con obsequios que incluyen dinero en efectivo, automóviles y ayuda con el alquiler.\n\nDespués de ser rechazado por varias personas cuando fingía que su auto estaba averiado en Millersville, Tennessee, Dereniowski conoció a Genevieve Chicas.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/tennessee-mom-gets-new-car-rent-kindness/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/110894253_1796746954657808_r.webp",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-14T22:58:44.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-squirrel-s-sneak-attack-on-an-",
-      "title": "El ataque furtivo de una ardilla a un búho gana los premios Comedy Wildlife Photo Awards 2026 (MIRAR)",
-      "summary": "Además de ofrecer a los lectores un poco de deleite, la organización matriz del concurso, Comedy Wildlife, lo utiliza para canalizar fondos hacia la conservación real.",
-      "fullStory": "Un búho cornudo de 7 meses de edad fue derribado de su percha por una ardilla, y un fotógrafo ganó los premios Comedy Wildlife Photography Awards por capturar una imagen increíble del momento.\n\n\"Había estado visitando un parque local dos veces al día durante un par de semanas, observando dos jóvenes búhos cornudos que recientemente habían abandonado su nido y comenzado a ramificarse\", dijo el fotógrafo ganador Kevin Lohman. \"¡No tenía idea de que la ardilla estaba allí hasta que de repente saltó al encuadre! \"\n\nDividido en varias categorías, el concurso patrocinado por Nikon lleva años funcionando y aprovecha la comedia para ayudar a apoyar la conservación.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/244772-2/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/6783-e1797269656982.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-14T21:02:41.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-historic-hawaiian-land-once-de",
-      "title": "La histórica tierra hawaiana que alguna vez fue designada para un resort de lujo es ahora una reserva permanente",
-      "summary": "Una vez pensado para un complejo de lujo, 122 acres en la bahía Hanalei de Kaua'i, con un estanque de peces de 600 años de antigüedad, son ahora una reserva terrestre permanente en Hawai.",
-      "fullStory": "Una cresta verde sobre la bahía de Hanalei, Hawaii, que alguna vez fue el sitio de un complejo turístico propuesto de 86 unidades, ahora es una reserva permanente. Bajo el cuidado de una organización local sin fines de lucro, mantendrá un estanque hawaiano centenario, aves acuáticas en peligro de extinción y el sendero costero que los residentes usan para pescar y recolectar.\n\nEl multimillonario fundador de eBay, Pierre Omidyar, y su esposa, Pam, donaron los 122 acres de sus propiedades en Hanalei al Hawai'i Land Trust (HILT), que anunció la donación el jueves 10 de diciembre. El fideicomiso evaluó el terreno en $91. 9 millones, la propiedad de mayor valor jamás donada a la organización.\n\nLa pareja también proporcionó financiación inicial y otras contribuciones financieras y en especie para apoyar el cuidado de la tierra a perpetuidad.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/hawaiian-land-preserve-hanalei/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/960px-Hanalei_Bay_Princeville_-_panoramio-1.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-14T17:02:06.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
