@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T02:00:52.672Z",
+  "lastUpdated": "2026-12-18T16:40:56.232Z",
   "totalCount": 8,
   "categories": {
     "musica": 0,
@@ -11,10 +11,106 @@
   },
   "news": [
     {
+      "id": "rss-mundo--built-by-galileo-the-newly-di",
+      "title": "'Construido por Galileo': las palabras recién descubiertas que cambian la historia del telescopio",
+      "summary": "Se descubre una descripción del siglo XVII previamente desconocida de un telescopio terrestre de 4 lentes atribuido a Galileo",
+      "fullStory": "Un hallazgo de investigadores que podría alterar la historia sugiere que el famoso astrónomo Galileo Galilei construyó, o al menos concibió, el telescopio de cuatro lentes décadas antes de su eventual adopción en toda Europa.\n\nEl hallazgo se produce en forma de una descripción del siglo XVII previamente desconocida de un telescopio de cuatro lentes atribuido a Galileo, descubierto en los Archivos Nacionales de España.\n\nEl Dr. José María Moreno Madrid, investigador de la Universidad de Limerick, hizo el fascinante descubrimiento mientras estudiaba un manuscrito de 1666 escrito por un fraile dominico español llamado Ignacio Muñoz. En un documento titulado De Tellescopiis Stellarum, Muñoz proporcionó una descripción componente por componente de un telescopio de 4 lentes que describió como \"fabricado por Galileo\".",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/tasc_a_2661195_f0001_oc-Copy.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-18T16:30:28.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-critically-endangered-crocodil",
+      "title": "La reintroducción de cocodrilos en peligro crítico de extinción se celebra como un “milagro en el Orinoco”",
+      "summary": "Fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras.",
+      "fullStory": "Uno de los reptiles más amenazados del mundo ha tenido una gran oportunidad de restablecerse en la naturaleza, ya que las autoridades colombianas han liberado a 19 cocodrilos adultos del Orinoco en el caudaloso río.\n\nLlamándolo el \"Milagro del Orinoco\", fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras, y marcó 15 años desde que este magnífico cocodrilo se convirtió en una prioridad de conservación.\n\n\"Hemos hecho realidad un milagro en el Orinoco con la liberación de los primeros 19 cocodrilos, y muchos más están por venir\", dijo el Ministro de Medio Ambiente de Colombia, Fabio Arjona.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-18T14:00:32.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-christmas-lights-were-this-pes",
+      "title": "Las luces navideñas fueron la oportunidad de este jefe de control de plagas de mantener a su equipo empleado en invierno",
+      "summary": "El propietario Bryan Carbone, quien habló por primera vez con GNN sobre su nueva línea de trabajo instalando luces navideñas municipales en el condado de Bergen.",
+      "fullStory": "El propietario de una empresa de control de plagas de Nueva Jersey cambió las luces contra insectos por luces navideñas en un intento por mantener a sus empleados ganando durante la temporada baja.\n\nDurante aproximadamente 7 años, el control de plagas de Ticked Off Mosquito ha cerrado entre noviembre y marzo, \"y cada año les decía a mis muchachos: 'Espero que puedan regresar'\".\n\nSe trataba del propietario, Bryan Carbone, que ha hablado por primera vez con GNN sobre su nueva línea de trabajo: la instalación de luces navideñas municipales en el condado de Bergen.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-Bryan-Carbone-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-18T12:30:50.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-she-received-500-000-christmas",
+      "title": "Recibió 500.000 tarjetas navideñas como último deseo y luego vivió para contar la historia 66 años después",
+      "summary": "La niña que recibió 500.000 tarjetas de Navidad en 1960 tiene ahora 75 años y todavía le encanta recibirlas. Aquí es donde enviarle una tarjeta a Dorothy Ridgeway este año.",
+      "fullStory": "En 1960, se pensaba que Dorothy Ridgeway, de 9 años, se estaba muriendo y dijo que quería tarjetas de Navidad. Llegaron más de medio millón de todo el mundo.\n\nSesenta y seis años después, el presentador de Virginia WSLS 10, John Carlin, se preguntó qué había sido de Dorothy y preguntó a los espectadores en Facebook si lo sabían.\n\nSu hermana mayor, Polly Vincent, se acercó y Carlin se sentó con las dos hermanas para recordar aquella Navidad de 1960.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-18T11:30:12.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 18 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 18 de diciembre.",
+      "fullStory": "Hoy hace 31 años, se descubrieron las cuevas de Chauvet-Pont-d'Arc en el sur de Francia y contienen notables pinturas rupestres que tienen aproximadamente 32.000 años de antigüedad, el arte rupestre y los grabados más antiguos y mejor conservados del mundo. El lugar, situado en un acantilado de piedra caliza sobre el antiguo lecho del río Ardèche, fue explorado por primera vez unos meses después de que se descubriera una abertura en la cueva Chauvet. Además de las pinturas de leones, ciervos, caballos y rinocerontes, se descubrieron otras evidencias humanas del Paleolítico, incluidos restos fosilizados, huellas y marcas de una variedad de animales, algunos de los cuales ahora están extintos. LEER Sobre las pinturas y su descubrimiento… (1995)\n\nTres espeleólogos (incluido Jean-Marie Chauvet, de quien recibió su nombre) encontraron evidencia de ocupación humana hace unos 26.000 años dejada por las huellas de un niño, que pueden ser las huellas humanas más antiguas que pueden fecharse con precisión. Después de la visita del niño a la cueva, la evidencia sugiere que un deslizamiento de tierra cubrió su entrada histórica y la cueva permaneció intacta hasta que fue descubierta en los tiempos modernos.\n\nEl suelo blando, parecido a la arcilla, de la cueva conserva las huellas de las patas de los osos de las cavernas junto con grandes depresiones redondeadas que se cree que son los \"nidos\" donde dormían los osos. Los huesos fosilizados son abundantes e incluyen cráneos de osos de las cavernas y el cráneo con cuernos de un íbice. El conjunto de huellas de niños estaba junto a un lobo o un perro que caminaba junto a él, lo que sugiere que el origen del perro doméstico podría remontarse a antes de la última edad de hielo.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061218/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/01/Chauvet-horses-cave-painting-pubdomain.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
       "id": "rss-mundo-key-missing-link-now-connects-",
-      "title": "El \"eslabón perdido\" clave ahora conecta un área del hábitat del jaguar del tamaño de Bélgica, que contiene más de 1.000 gatos",
+      "title": "El 'eslabón perdido' clave ahora conecta un área del hábitat del jaguar del tamaño de Bélgica, que contiene más de 1.000 gatos",
       "summary": "La reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.",
-      "fullStory": "Aunque pequeña en sí misma, la creación de una reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.\n\nSe estima que aquí viven 1.000 jaguares, y ahora tendrán la libertad de deambular desde la frontera suroeste de Brasil, donde toca con Paraguay, a través de un área del tamaño de Bélgica que avanza hacia Bolivia.\n\nEl gobierno del estado brasileño de Mato Grosso anunció la creación del Refugio de Vida Silvestre Jaguar en diciembre, un proyecto impulsado por muchos socios, en particular la organización conservacionista Panthera, Rainforest Trust y la principal institución financiera de conservación en Brasil, FUNBIO.",
+      "fullStory": "Aunque pequeña en sí misma, la creación de una reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.\n\nSe estima que aquí viven 1.000 jaguares, y ahora tendrán la libertad de deambular desde la frontera suroeste de Brasil, donde toca Paraguay, a través de un área del tamaño de Bélgica que avanza hacia Bolivia.\n\nEl gobierno del estado brasileño de Mato Grosso anunció la creación del Refugio de Vida Silvestre Jaguar en diciembre, un proyecto impulsado por muchos socios, en particular la organización conservacionista Panthera, Rainforest Trust y la principal institución financiera de conservación en Brasil, FUNBIO.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -27,8 +123,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-meet-the-105-year-old-prom-que",
@@ -61,101 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-17T14:00:31.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo--sistine-chapel-of-the-andes-a",
-      "title": "La 'Capilla Sixtina de los Andes' y sus suntuosos murales reabren sus puertas tras años de restauración",
-      "summary": "Entre sus detalles más inusuales se encuentra una representación de la Última Cena en la que se sirve un cuy en una fuente en el centro de la mesa.",
-      "fullStory": "Una iglesia del siglo XVII adornada con espectaculares murales de escenas bíblicas infundidas con imágenes indígenas andinas ha reabierto en Bolivia luego de una extensa restauración.\n\nConocida como la “Capilla Sixtina de los Andes”, la Iglesia de Curahuara de Carangas es uno de los ejemplos de arte religioso colonial más preciados del país, con elaboradas pinturas que cubren sus paredes y techos bajo un techo de paja.\n\nLa reapertura se celebró con una misa a la que asistieron feligreses locales, acompañada de música tradicional de flauta andina.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Curahuara-de-Carangas-church-by-U.S.-Embassy-and-Jose-Ignacio-Camacho-CC-BY-SA-3.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-17T12:30:08.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-first-responders-execute-darin",
-      "title": "Los socorristas ejecutan un atrevido rescate en un túnel de carretera momentos antes de una enorme bola de fuego",
-      "summary": "Como por un acto divino, el choque quedó vacío de vida humana cuando una reacción desencadenó una enorme bola de fuego que quemó todo lo que había en el túnel.",
-      "fullStory": "Los socorristas ejecutaron un audaz y exitoso rescate de conductores atrapados en un choque de 15 autos dentro de un túnel en Nevada.\n\nFinalmente, nueve personas fueron atendidas por heridas leves, ya que acababan de ser sacadas del túnel momentos antes de que fuera completamente consumido por una bola de fuego de un extremo a otro.\n\nCBS News, que informó sobre la historia, dijo que el incidente tuvo lugar el viernes pasado a lo largo de un tramo de la I-80 en Carlin, donde la policía estatal se apresuró a entrar en el túnel después de que un camión que transportaba propano y gasolina se viera involucrado en un accidente.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-16T16:44:29.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-food-banks-nationwide-see-mill",
-      "title": "Los bancos de alimentos de todo el país reciben millones de dólares después de la donación récord de mil millones de dólares de Mackenzie Scott",
-      "summary": "Los bancos de alimentos de todo el país están compartiendo la donación récord de mil millones de dólares de MacKenzie Scott a Feeding America, planificando más alimentos, entregas y comidas.",
-      "fullStory": "Los bancos de alimentos de todo el país están aprendiendo qué parte de la donación récord de mil millones de dólares de MacKenzie Scott a Feeding America está llegando a sus manos, y muchos ya están planeando más alimentos, entregas y comidas para los vecinos.\n\nFeeding America, la red de grupos de alivio del hambre más grande del país, anunció la donación el martes 15 de diciembre. Los mil millones de dólares en fondos sin restricciones se están distribuyendo entre todos los bancos de alimentos asociados elegibles en su red de más de 250 bancos de alimentos, y la organización nacional recibió otros 75 millones de dólares por separado. Es la donación más grande en la historia de Feeding America.\n\nHasta ahora, el Banco Regional de Alimentos Channel One en Rochester, Minnesota, está recibiendo $3. 1 millón, mientras que City Harvest en Nueva York y el Banco Regional de Alimentos de Los Ángeles recibirán 8 dólares cada uno. 5 millones.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/grocery-shelf-featured-16x9-1.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-16T16:05:41.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-food-allergy-rates-have-fallen",
-      "title": "Las tasas de alergias alimentarias han disminuido en un tercio 10 años después de las nuevas directrices para bebés",
-      "summary": "Esas directrices recomendaban introducir alimentos alergénicos comunes, como el maní y el huevo, durante el primer año de vida.",
-      "fullStory": "Las tasas de alergias alimentarias infantiles han disminuido en casi un tercio en Australia tras los cambios en las directrices de alimentación infantil hace una década.\n\nEsas directrices recomendaban introducir alimentos alergénicos comunes, como el maní y el huevo, durante el primer año de vida.\n\n\"Durante muchos años, se recomendó a las familias que retrasaran la administración de alimentos como maní y huevo a los bebés hasta después de los 1 a 3 años de edad debido a la preocupación de que pudieran desencadenar alergias alimentarias\", dijo la profesora asociada Rachel Peters.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/food-allergy-rates-have-fallen-by-one-third-10-years-after-new-infant-guidelines/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Jess-and-her-baby-Elsie-who-has-benefited-from-the-new-infant-feeding-guidelines-credit-MCRI.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-16T14:00:25.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-australian-outback-ranch-to-be",
-      "title": "El rancho del interior de Australia se convertirá en un gran santuario de vida silvestre después de la donación de una familia con sede en el Reino Unido",
-      "summary": "Wooleen es un extraordinario refugio para la vida silvestre, con su arena roja, afloramientos rocosos, pastizales y humedales estacionales que albergan 222 especies de aves.",
-      "fullStory": "Un antiguo rancho del interior repleto de vida silvestre en peligro de extinción se convertirá en un vasto santuario de vida silvestre.\n\nLa conversión fue posible gracias a la mayor suma de dinero jamás donada por un filántropo del Reino Unido a un proyecto de conservación australiano, destacando no sólo la importancia del rancho para el ecosistema circundante, sino también un mayor enfoque en la conservación a escala del paisaje en Australia por parte de filántropos internacionales.\n\nLa donación, que asciende a unos 25 millones de dólares, provino de la Luckock Family Foundation, establecida por el financiero australiano Nick Luckock, que ahora vive en el Reino Unido. Habiendo desarrollado un amor por las aves cuando era niño, Luckock dijo que quería que las generaciones futuras disfrutaran de la misma vida salvaje que lo cautivó mientras crecía.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Wooleen-stations-wetlands-are-a-haven-for-birds-credit-Brad-Leue-AWC-released-e1797425465965.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-16T12:30:31.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
