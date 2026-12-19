@@ -1,15 +1,38 @@
 {
-  "lastUpdated": "2026-12-19T01:58:15.145Z",
-  "totalCount": 8,
+  "lastUpdated": "2026-12-19T15:45:16.740Z",
+  "totalCount": 7,
   "categories": {
     "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 8
+    "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 19 de diciembre",
+      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 19 de diciembre.",
+      "fullStory": "Hoy hace 250 años, Thomas Paine publicó su primer ensayo bajo el seudónimo de Common Sense, para inspirar a los colonos estadounidenses en un lenguaje que el hombre común pudiera entender. Paine sabía que los colonos no iban a apoyar la Guerra Revolucionaria Americana sin una razón adecuada para hacerlo, por lo que se propuso persuadirlos. Titulado por primera vez The American Crisis, tuvo el efecto deseado. LEA las famosas primeras líneas... (1776)\n\nLa serie de folletos comenzaba: \"Estos son los tiempos que ponen a prueba las almas de los hombres: el soldado de verano y el patriota del sol, en esta crisis, se alejarán del servicio a su país; pero el que lo soporta ahora, merece el amor y el agradecimiento del hombre y la mujer\".\n\nSe leyó en voz alta ante el Ejército Continental esa misma semana, antes de la Batalla de Trenton, para elevar la moral entre los patriotas, así como para avergonzar a los neutrales y leales a la causa. Con fuertes creencias deístas, Paine afirmó que cree que Dios apoya la causa estadounidense, \"que Dios Todopoderoso no entregará a un pueblo a la destrucción militar, ni dejará que perezca sin apoyo, que tan seria y repetidamente han tratado de evitar las calamidades de la guerra, por todos los métodos decentes que la sabiduría pueda inventar\".",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061219/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Thomas-Paine-Common-Sense.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-19T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "categories": [
+        "mundo"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-mundo--built-by-galileo-the-newly-di",
       "title": "'Construido por Galileo': las palabras recién descubiertas que cambian la historia del telescopio",
@@ -27,8 +50,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-critically-endangered-crocodil",
@@ -88,25 +110,6 @@
       ]
     },
     {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 18 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 18 de diciembre.",
-      "fullStory": "Hoy hace 31 años, se descubrieron las cuevas de Chauvet-Pont-d'Arc en el sur de Francia y contienen notables pinturas rupestres que tienen aproximadamente 32.000 años de antigüedad, el arte rupestre y los grabados más antiguos y mejor conservados del mundo. El lugar, situado en un acantilado de piedra caliza sobre el antiguo lecho del río Ardèche, fue explorado por primera vez unos meses después de que se descubriera una abertura en la cueva Chauvet. Además de las pinturas de leones, ciervos, caballos y rinocerontes, se descubrieron otras evidencias humanas del Paleolítico, incluidos restos fosilizados, huellas y marcas de una variedad de animales, algunos de los cuales ahora están extintos. LEER Sobre las pinturas y su descubrimiento… (1995)\n\nTres espeleólogos (incluido Jean-Marie Chauvet, de quien recibió su nombre) encontraron evidencia de ocupación humana hace unos 26.000 años dejada por las huellas de un niño, que pueden ser las huellas humanas más antiguas que pueden fecharse con precisión. Después de la visita del niño a la cueva, la evidencia sugiere que un deslizamiento de tierra cubrió su entrada histórica y la cueva permaneció intacta hasta que fue descubierta en los tiempos modernos.\n\nEl suelo blando, parecido a la arcilla, de la cueva conserva las huellas de las patas de los osos de las cavernas junto con grandes depresiones redondeadas que se cree que son los \"nidos\" donde dormían los osos. Los huesos fosilizados son abundantes e incluyen cráneos de osos de las cavernas y el cráneo con cuernos de un íbice. El conjunto de huellas de niños estaba junto a un lobo o un perro que caminaba junto a él, lo que sugiere que el origen del perro doméstico podría remontarse a antes de la última edad de hielo.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061218/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/01/Chauvet-horses-cave-painting-pubdomain.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
       "id": "rss-mundo-key-missing-link-now-connects-",
       "title": "El \"eslabón perdido\" clave ahora conecta un área del hábitat del jaguar del tamaño de Bélgica, que contiene más de 1.000 gatos",
       "summary": "La reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.",
@@ -137,25 +140,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-22.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-17T15:22:24.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-congress-clears-way-for-pet-sh",
-      "title": "El Congreso despeja el camino para que los refugios para mascotas reciban donaciones que de otro modo serían desechadas",
-      "summary": "La ley garantizará protecciones de responsabilidad para quienes deseen realizar donaciones de buena fe de productos vencidos o de segunda mano.",
-      "fullStory": "Los refugios para animales están celebrando la aprobación de un proyecto de ley que elimina los obstáculos legales para la donación de alimentos y otros suministros para mascotas.\n\nLa ley federal garantizará protecciones de responsabilidad para quienes deseen hacer donaciones de buena fe de productos vencidos o de segunda mano, y empoderará particularmente a las grandes empresas para desviar productos vencidos a quienes los necesitan.\n\nLlamada Ley BARK, el proyecto de ley se presentó en junio y obtuvo un fuerte apoyo en todos los partidos. Aprobada por el Senado el 9 de diciembre, espera la firma del ejecutivo para convertirse en ley.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/20261009_HWA_071-Andy-Manis_Original-file-2.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-17T14:00:31.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
