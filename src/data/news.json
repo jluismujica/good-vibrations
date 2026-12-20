@@ -1,15 +1,35 @@
 {
-  "lastUpdated": "2026-12-20T01:45:30.302Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-20T16:01:34.487Z",
+  "totalCount": 8,
   "categories": {
     "musica": 0,
     "ia": 0,
     "psicologia": 1,
-    "liderazgo": 0,
+    "liderazgo": 1,
     "chile": 0,
     "mundo": 6
   },
   "news": [
+    {
+      "id": "rss-liderazgo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 20 de diciembre",
+      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 20 de diciembre.",
+      "fullStory": "Hoy hace 23 años que Gangs of New York se estrenó en los cines. La colorida y cruda descripción de Martin Scorsese de la violencia de las mafias entre los residentes inmigrantes pobres de Five Points en la ciudad de Nueva York recibió 10 nominaciones al Premio de la Academia. Aunque no ganó ninguno, la fascinante interpretación de Daniel Day Lewis del líder de una pandilla callejera Bill el Carnicero le valió varios otros premios. El proyecto, que recaudó casi 200 millones de dólares en todo el mundo, le llevó a Scorsese casi 20 años desarrollarlo después de leer un libro llamado Gangs of New York: An Informal History of the Underworld. LEER más… (2002)\n\nCentrada libremente en la vida y la época de las oleadas de inmigrantes irlandeses que llegaron a Estados Unidos durante la Guerra Civil y después de la hambruna de la papa, la película fue elogiada repetidamente por su precisión histórica. El profesor de la Universidad de Washington, Tyler Anbinder, dijo que Scorsese \"no podría haberlo hecho mucho mejor\".\n\nHoy hace 79 años se estrenó en Nueva York Es una vida maravillosa, la película de Hollywood dirigida por Frank Capra y protagonizada por James Stewart y Donna Reed.",
+      "whyGoodNews": "Demuestra que la confianza, la empatía y la comunicación abierta son las herramientas más eficaces para inspirar y liderar equipos humanos.",
+      "category": "liderazgo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061220/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Gangs-of-New-York-Fair-Use-Copy-e1671458586179.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "LIDERAZGO",
+        "EQUIPOS"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-psicologia-hearing-test-may-detect-deadly",
       "title": "Una prueba de audición puede detectar enfermedades mortales como el cáncer antes de que aparezcan otros síntomas",
@@ -27,8 +47,7 @@
       "tags": [
         "PSICOLOGÍA",
         "SALUD MENTAL"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-your-positive-weekly-horoscope",
@@ -53,7 +72,7 @@
       "id": "rss-mundo-good-news-in-history-december-",
       "title": "Buenas noticias en la historia, 19 de diciembre",
       "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 19 de diciembre.",
-      "fullStory": "Hoy hace 250 años, Thomas Paine publicó su primer ensayo bajo el seudónimo de Common Sense, para inspirar a los colonos estadounidenses en un lenguaje que el hombre común pudiera entender. Paine sabía que los colonos no iban a apoyar la Guerra Revolucionaria Americana sin una razón adecuada para hacerlo, por lo que se propuso persuadirlos. Titulado por primera vez The American Crisis, tuvo el efecto deseado. LEA las famosas primeras líneas... (1776)\n\nLa serie de folletos comenzaba: \"Estos son los tiempos que ponen a prueba las almas de los hombres: el soldado de verano y el patriota del sol, en esta crisis, se alejarán del servicio a su país; pero el que lo soporta ahora, merece el amor y el agradecimiento del hombre y la mujer\".\n\nSe leyó en voz alta ante el Ejército Continental esa misma semana, antes de la Batalla de Trenton, para elevar la moral entre los patriotas, así como para avergonzar a los neutrales y leales a la causa. Con fuertes creencias deístas, Paine afirmó que cree que Dios apoya la causa estadounidense, \"que Dios Todopoderoso no entregará a un pueblo a la destrucción militar, ni dejará que perezca sin apoyo, que tan seria y repetidamente han tratado de evitar las calamidades de la guerra, por todos los métodos decentes que la sabiduría pueda inventar\".",
+      "fullStory": "Hoy hace 250 años, Thomas Paine publicó su primer ensayo bajo el seudónimo de Common Sense, para inspirar a los colonos estadounidenses en un lenguaje que el hombre común pudiera entender. Paine sabía que los colonos no iban a apoyar la Guerra Revolucionaria Americana sin una razón adecuada para hacerlo, por lo que se propuso persuadirlos. Titulado por primera vez The American Crisis, tuvo el efecto deseado. LEA las famosas primeras líneas... (1776)\n\nLa serie de folletos comenzaba: \"Estos son los tiempos que ponen a prueba las almas de los hombres: el soldado de verano y el patriota del sol, en esta crisis, se alejarán del servicio a su país; pero el que resiste ahora, merece el amor y el agradecimiento del hombre y la mujer\".\n\nSe leyó en voz alta ante el Ejército Continental esa misma semana, antes de la Batalla de Trenton, para elevar la moral entre los patriotas, así como para avergonzar a los neutrales y leales a la causa. Con fuertes creencias deístas, Paine afirmó que cree que Dios apoya la causa estadounidense, \"que Dios Todopoderoso no entregará a un pueblo a la destrucción militar, ni dejará que perezca sin apoyo, que tan seria y repetidamente han tratado de evitar las calamidades de la guerra, por todos los métodos decentes que la sabiduría pueda inventar\".",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -66,9 +85,6 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "categories": [
-        "mundo"
       ]
     },
     {
@@ -94,7 +110,7 @@
       "id": "rss-mundo-critically-endangered-crocodil",
       "title": "La reintroducción de cocodrilos en peligro crítico de extinción se celebra como un “milagro en el Orinoco”",
       "summary": "Fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras.",
-      "fullStory": "Uno de los reptiles más amenazados del mundo ha tenido una gran oportunidad de restablecerse en la naturaleza, ya que las autoridades colombianas han liberado a 19 cocodrilos adultos del Orinoco en el caudaloso río.\n\nLlamándolo el \"Milagro del Orinoco\", fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras, y marcó 15 años desde que este magnífico cocodrilo se convirtió en una prioridad de conservación.\n\n\"Hemos hecho realidad un milagro en el Orinoco con la liberación de los primeros 19 cocodrilos, y muchos más están por venir\", dijo el Ministro de Medio Ambiente de Colombia, Fabio Arjona.",
+      "fullStory": "Uno de los reptiles más amenazados del mundo ha tenido una gran oportunidad de restablecerse en la naturaleza, ya que las autoridades colombianas liberaron a 19 cocodrilos adultos del Orinoco en el caudaloso río.\n\nLlamándolo el \"Milagro del Orinoco\", fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras, y marcó 15 años desde que este magnífico cocodrilo se convirtió en una prioridad de conservación.\n\n\"Hemos hecho realidad un milagro en el Orinoco con la liberación de los primeros 19 cocodrilos, y muchos más están por venir\", dijo el Ministro de Medio Ambiente de Colombia, Fabio Arjona.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
