@@ -1,15 +1,54 @@
 {
-  "lastUpdated": "2026-12-19T15:45:16.740Z",
+  "lastUpdated": "2026-12-20T01:45:30.302Z",
   "totalCount": 7,
   "categories": {
     "musica": 0,
     "ia": 0,
-    "psicologia": 0,
+    "psicologia": 1,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 7
+    "mundo": 6
   },
   "news": [
+    {
+      "id": "rss-psicologia-hearing-test-may-detect-deadly",
+      "title": "Una prueba de audición puede detectar enfermedades mortales como el cáncer antes de que aparezcan otros síntomas",
+      "summary": "Según una nueva investigación, una prueba de audición puede ayudar a detectar enfermedades potencialmente mortales, incluido el cáncer, antes de que aparezcan otros síntomas.",
+      "fullStory": "Según una nueva investigación, una prueba de audición puede ayudar a detectar enfermedades potencialmente mortales, incluido el cáncer, antes de que aparezcan otros síntomas.\n\nEl ingeniero estadounidense que desarrolló el sistema dice que la sensibilidad al ruido puede ser un \"indicador temprano\" de varias condiciones de salud, como tumores cerebrales y latidos cardíacos irregulares.\n\nCuando Bonnie Schnitta era ingeniera acústica y ayudaba a clientes residenciales a resolver quejas por ruido, se dio cuenta de que existía un vínculo entre algunos de ellos que se sometían a ciertos tratamientos médicos y su capacidad de escuchar frecuencias que otros no podían.",
+      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
+      "category": "psicologia",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Audio-hearing-test-detects-diseaase-by-Bonnie-Schnitta-SWNS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-19T21:24:54.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PSICOLOGÍA",
+        "SALUD MENTAL"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-your-positive-weekly-horoscope",
+      "title": "Su horóscopo semanal positivo: 'Astrología del libre albedrío' de Rob Brezsny",
+      "summary": "Rob Brezsny defiende un enfoque positivo de la vida a través de horóscopos con sabiduría semanal en esta columna semanal de Astrología del libre albedrío.",
+      "fullStory": "Nuestro socio Rob Brezsny, cuyo último libro es Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, brinda su sabiduría semanal para iluminar nuestro pensamiento y motivar nuestro estado de ánimo. Rob's Free Will Astrology es una columna semanal sindicada que aparece en más de cien publicaciones. También es autor de Pronoia es el antídoto para la paranoia: cómo toda la creación conspira para colmarte de bendiciones. (Una vista previa gratuita del libro está disponible aquí).\n\nSAGITARIO (del 22 de noviembre al 21 de diciembre): Uno de los privilegios de consultar mis oráculos es que recibe informes confidenciales sobre los estados de ánimo de los dioses. Como ahora, les diré que Saturno, a. k. a. El Padre Tiempo está dispuesto a concederles una generosa asignación de horas espaciosas. Hay una condición: no debes desperdiciarlos en distracciones vacías. Espero que utilices este respiro para satisfacer el apetito de tu alma por una libertad estimulante. Bendice tu ocio con la misma devota atención que prestas a tus obligaciones. Si le demuestras a Saturno que puedes utilizar su don con imaginación y cuidado, sospecho que se inclinará a conceder más exenciones en el futuro. ¿Estaría dispuesto a planificar sus placeres reparadores con el mismo rigor que aplica a su agenda laboral?\n\nCAPRICORNIO (del 22 de diciembre al 19 de enero): \"Querido astrólogo: Juro que he olvidado cómo descansar. Incluso mis pasatiempos son proyectos con métricas. Cuando trato de relajarme, una voz en mi cabeza me molesta diciendo que me estoy quedando atrás y que el ascenso nunca termina. Estoy cansado pero parece que no puedo detenerme. ¿Ayuda? -Demasiada. Querido Demasiado: Mi tarea para ti es exigente: participar en un juego deliberado, improductivo y gloriosamente inútil. Cúrate a través de la magia de este mantra: “Por el momento, me libero de la tiranía de la utilidad. O alternativamente: “Me niego a escalar cualquier montaña a menos que haya una fuente termal y un centro turístico en la cima. \"",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-19T20:54:38.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-good-news-in-history-december-",
       "title": "Buenas noticias en la historia, 19 de diciembre",
@@ -30,8 +69,7 @@
       ],
       "categories": [
         "mundo"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo--built-by-galileo-the-newly-di",
@@ -102,44 +140,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-18T11:30:12.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-key-missing-link-now-connects-",
-      "title": "El \"eslabón perdido\" clave ahora conecta un área del hábitat del jaguar del tamaño de Bélgica, que contiene más de 1.000 gatos",
-      "summary": "La reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.",
-      "fullStory": "Aunque pequeña en sí misma, la creación de una reserva de vida silvestre de 110.000 acres en Brasil ha unido repentinamente un corredor de vida silvestre de 8,6 millones de acres a través del humedal más grande del mundo.\n\nSe estima que aquí viven 1.000 jaguares, y ahora tendrán la libertad de deambular desde la frontera suroeste de Brasil, donde toca Paraguay, a través de un área del tamaño de Bélgica que avanza hacia Bolivia.\n\nEl gobierno del estado brasileño de Mato Grosso anunció la creación del Refugio de Vida Silvestre Jaguar en diciembre, un proyecto impulsado por muchos socios, en particular la organización conservacionista salvaje Panthera, Rainforest Trust y la principal institución financiera de conservación en Brasil, FUNBIO.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Steve-WinterPanthera.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-17T19:30:42.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-meet-the-105-year-old-prom-que",
-      "title": "Conozca a la reina del baile de 105 años. Vea cómo su comunidad se unió para celebrar su gran día",
-      "summary": "Un asilo de ancianos de Filadelfia le organizó a Lucy Taylor, de 105 años, una fiesta de graduación en el paraíso invernal después de que no se celebrara su cumpleaños número 103.",
-      "fullStory": "Cuando el personal de un asilo de ancianos de Pensilvania se dio cuenta de que nadie había celebrado el cumpleaños número 103 de Lucy Taylor, decidieron compensarla. Para su cumpleaños número 105, le organizaron un baile de graduación en el paraíso invernal, completo con una tiara, un DJ en vivo y amigos vestidos de punta en blanco.\n\nTaylor cumplió 105 años el 13 de diciembre y ha vivido en el Centro de Enfermería y Rehabilitación Maplewood en Filadelfia durante 17 años, según la estación local FOX 29. Dos días después, el martes 15 de diciembre, el personal celebró una fiesta de cumpleaños y un baile de graduación para ella y sus compañeros residentes.\n\nCuando la subdirectora de enfermería del centro, Kalima Johnson, comenzó en Maplewood, Taylor cumplió 103 años y Johnson se sorprendió de que nadie lo celebrara.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-22.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-17T15:22:24.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
