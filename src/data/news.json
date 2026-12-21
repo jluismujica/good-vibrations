@@ -1,15 +1,73 @@
 {
-  "lastUpdated": "2026-12-20T16:01:34.487Z",
+  "lastUpdated": "2026-12-21T01:56:37.989Z",
   "totalCount": 8,
   "categories": {
     "musica": 0,
-    "ia": 0,
-    "psicologia": 1,
+    "ia": 1,
+    "psicologia": 2,
     "liderazgo": 1,
     "chile": 0,
-    "mundo": 6
+    "mundo": 4
   },
   "news": [
+    {
+      "id": "rss-mundo-human-jawbone-found-on-the-bea",
+      "title": "Se cree que una mandíbula humana encontrada en la playa pertenece a un vikingo",
+      "summary": "Un paseador de perros encontró una mandíbula humana arrastrada a una playa escocesa y se cree que perteneció a un vikingo.",
+      "fullStory": "Un paseador de perros encontró una mandíbula humana arrastrada a la playa y se cree que perteneció a un vikingo.\n\nDavid Shand estaba paseando por el lado este del arroyo costero conocido como Dunnet Burn cuando vio una mandíbula con cinco dientes sentada en la arena.\n\nEl hombre de 66 años caminaba junto a la marea alta a lo largo de la costa de Caithness, en el noreste de Escocia, cuando se detuvo en seco.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/human-jawbone-by-David-Shand-via-SWNS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-20T22:08:26.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-ia-seasons-greetings-earthlings-n",
+      "title": "¡Saludos navideños, terrícolas! La NASA presenta renos, ángeles y árboles de Navidad hechos de estrellas",
+      "summary": "Una nueva y festiva colección de imágenes reveladas por el Chandra de la NASA y otros telescopios brinda un alegre saludo a la temporada.",
+      "fullStory": "Una nueva y festiva colección de imágenes reveladas por el Chandra de la NASA y otros telescopios brinda un alegre saludo a la temporada.\n\nEl escaparate de temporada publicado el miércoles presenta cuatro regiones del universo de formación de estrellas que se asemejan a lugares familiares de Navidad.\n\nLas cuatro imágenes cósmicas evocan un ángel de nieve, un reno de nariz roja y un árbol de Navidad, con sus formas inusuales reveladas a través de observaciones en diferentes longitudes de onda de luz.",
+      "whyGoodNews": "Muestra cómo la innovación científica y el ingenio humano colaboran para resolver desafíos ambientales y sociales concretos.",
+      "category": "ia",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-20T19:26:50.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "INNOVACIÓN",
+        "CIENCIA"
+      ]
+    },
+    {
+      "id": "rss-psicologia-eating-walnuts-can-lower-chole",
+      "title": "Comer nueces puede reducir el colesterol, el riesgo de Alzheimer, el estrés cardíaco y ahora la diabetes",
+      "summary": "Las nueces se han relacionado con la reducción del colesterol, la mejora de la salud del corazón e incluso pueden prevenir la enfermedad de Alzheimer. Ahora, un nuevo estudio muestra que comer nueces puede reducir el riesgo de diabetes. Investigadores de Harvard descubrieron que comer regularmente el favorito festivo está relacionado con microbios intestinales particulares, que, a su vez, están fuertemente relacionados […]",
+      "fullStory": "Las nueces se han relacionado con la reducción del colesterol, la mejora de la salud del corazón e incluso pueden prevenir la enfermedad de Alzheimer. Ahora, un nuevo estudio muestra que comer nueces puede reducir el riesgo de diabetes.\n\nInvestigadores de Harvard descubrieron que comer regularmente el favorito festivo está relacionado con microbios intestinales particulares, que, a su vez, están fuertemente relacionados con un menor aumento de peso, una actividad metabólica favorable y un menor riesgo de desarrollar diabetes tipo 2.\n\nLos hallazgos, publicados en la revista Gut, muestran que ocho especies bacterianas asociadas con la ingesta de frutos secos están relacionadas con un perfil metabólico favorable en personas sanas, indican los hallazgos.",
+      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
+      "category": "psicologia",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-20T17:21:55.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PSICOLOGÍA",
+        "SALUD MENTAL"
+      ]
+    },
     {
       "id": "rss-liderazgo-good-news-in-history-december-",
       "title": "Buenas noticias en la historia, 20 de diciembre",
@@ -27,8 +85,7 @@
       "tags": [
         "LIDERAZGO",
         "EQUIPOS"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-psicologia-hearing-test-may-detect-deadly",
@@ -99,63 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/tasc_a_2661195_f0001_oc-Copy.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-18T16:30:28.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-critically-endangered-crocodil",
-      "title": "La reintroducción de cocodrilos en peligro crítico de extinción se celebra como un “milagro en el Orinoco”",
-      "summary": "Fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras.",
-      "fullStory": "Uno de los reptiles más amenazados del mundo ha tenido una gran oportunidad de restablecerse en la naturaleza, ya que las autoridades colombianas liberaron a 19 cocodrilos adultos del Orinoco en el caudaloso río.\n\nLlamándolo el \"Milagro del Orinoco\", fue la primera reintroducción en el río de animales grandes y sexualmente maduros que pesaban más de 550 libras, y marcó 15 años desde que este magnífico cocodrilo se convirtió en una prioridad de conservación.\n\n\"Hemos hecho realidad un milagro en el Orinoco con la liberación de los primeros 19 cocodrilos, y muchos más están por venir\", dijo el Ministro de Medio Ambiente de Colombia, Fabio Arjona.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Cocodrilo-74-scaled-1.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-18T14:00:32.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-christmas-lights-were-this-pes",
-      "title": "Las luces navideñas fueron la oportunidad de este jefe de control de plagas de mantener a su equipo empleado en invierno",
-      "summary": "El propietario Bryan Carbone, quien habló por primera vez con GNN sobre su nueva línea de trabajo instalando luces navideñas municipales en el condado de Bergen.",
-      "fullStory": "El propietario de una empresa de control de plagas de Nueva Jersey cambió las luces contra insectos por luces navideñas en un intento por mantener a sus empleados ganando durante la temporada baja.\n\nDurante aproximadamente 7 años, el control de plagas de Ticked Off Mosquito ha cerrado entre noviembre y marzo, \"y cada año les decía a mis muchachos: 'Espero que puedan regresar'\".\n\nEse fue el propietario Bryan Carbone, quien habló por primera vez con GNN sobre su nueva línea de trabajo instalando luces navideñas municipales en el condado de Bergen.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-Bryan-Carbone-1.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-18T12:30:50.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-she-received-500-000-christmas",
-      "title": "Recibió 500.000 tarjetas navideñas como último deseo y luego vivió para contar la historia 66 años después",
-      "summary": "La niña que recibió 500.000 tarjetas de Navidad en 1960 tiene ahora 75 años y todavía le encanta recibirlas. Aquí es donde enviarle una tarjeta a Dorothy Ridgeway este año.",
-      "fullStory": "En 1960, se pensaba que Dorothy Ridgeway, de 9 años, se estaba muriendo y dijo que quería tarjetas de Navidad. Llegaron más de medio millón de todo el mundo.\n\nSesenta y seis años después, el presentador de Virginia WSLS 10, John Carlin, se preguntó qué había sido de Dorothy y preguntó a los espectadores en Facebook si lo sabían.\n\nSu hermana mayor, Polly Vincent, se acercó y Carlin se sentó con las dos hermanas para recordar aquella Navidad de 1960.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-20.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-18T11:30:12.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
