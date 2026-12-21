@@ -1,15 +1,130 @@
 {
-  "lastUpdated": "2026-12-21T01:56:37.989Z",
+  "lastUpdated": "2026-12-21T20:08:53.814Z",
   "totalCount": 8,
   "categories": {
-    "musica": 0,
+    "musica": 1,
     "ia": 1,
-    "psicologia": 2,
-    "liderazgo": 1,
+    "psicologia": 0,
+    "liderazgo": 0,
     "chile": 0,
-    "mundo": 4
+    "mundo": 6
   },
   "news": [
+    {
+      "id": "rss-mundo-solar-panels-power-ohio-water-",
+      "title": "Paneles solares alimentan la planta de tratamiento de agua de Ohio mientras flotan en su depósito",
+      "summary": "Al generar la misma cantidad de energía en la mitad del terreno que una granja solar convencional, la matriz de 2 megavatios también ahorró a la ciudad 3,5 acres.",
+      "fullStory": "Superando dos obstáculos de un solo salto, una ciudad de Ohio ha controlado el consumo de energía de una empresa de agua con un conjunto de paneles solares flotantes en su depósito.\n\nAl generar la misma cantidad de energía en la mitad del terreno que una granja solar convencional, la matriz de 2 megavatios también ahorró a la ciudad 3,5 acres para otros proyectos inmobiliarios.\n\nConstruidos por D3Energy en el depósito de agua potable de Lima, Ohio, los paneles solares fotovoltaicos flotantes también ayudan a reducir la evaporación y, al mismo tiempo, mantienen temperaturas estables del agua en el depósito durante el verano. Se espera que el proyecto ayude a ahorrar $10 millones en costos de energía de su instalación de tratamiento de agua sedienta, cuyo diseño, construcción e instalación cuestan solo $2 millones.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T19:30:28.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-musica-singing-amazon-driver-receives",
+      "title": "Conductor cantante de Amazon recibe más de 5.000 dólares tras vídeo viral",
+      "summary": "El conductor de Mazon, Amos Jackson, recibió 5.170 dólares de una familia de Georgia y de desconocidos después de que su villancico con cámara en el timbre se volviera viral.",
+      "fullStory": "El conductor de Amazon cuyo villancico sonó desde la cámara del timbre de una familia de Georgia recibió más de $5,170 de familiares y extraños que se sintieron conmovidos por su canción.\n\nRichard y Natasha Dunn, junto con su hija, Bailey, habían colocado bocadillos en su porche en Canton, Georgia, junto a un cartel que desafiaba a los repartidores a interpretar una canción o bailar para su cámara Ring, como informó GNN a principios de este mes.\n\nEl repartidor de Amazon, Amos Jackson, aceptó el desafío y entregó \"Have Yourself a Merry Little Christmas\", y la familia inmediatamente quiso darle más que bocadillos.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T16:40:35.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-mundo-barber-s-custom-hairpieces-hel",
+      "title": "Los postizos personalizados de Barber ayudan a más de 200 niños a recuperar la confianza después de lesiones",
+      "summary": "\"Lo hago porque he visto a estos niños sonreír otra vez\", le dice a GNN. \"Sin un postizo, muchos de ellos no podrían salir en público\",",
+      "fullStory": "Un barbero de Brasil está ayudando a los niños a encontrar la confianza para enfrentarse al mundo nuevamente, un postizo personalizado a la vez.\n\nDetrás de la silla y las tijeras, desde 2018, en São Paulo, Francisco Oliveira crea prótesis capilares personalizadas para niños que han sufrido quemaduras, alopecia u otras lesiones y afecciones que les han provocado la caída del cabello.\n\n\"Lo hago porque he visto a estos niños sonreír otra vez\", le dice a GNN. \"Sin un postizo, muchos de ellos no podrían salir en público porque sufren mucho acoso. El postizo les da el valor para seguir adelante. \"",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-by-Francisco-Oliveira.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T16:30:17.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-prague-reproduces-kindergarten",
+      "title": "Praga reproduce dibujos navideños del jardín de infancia como luces festivas: 12 en total",
+      "summary": "También se invitó a los residentes a participar en la selección de los diseños a través de la página de Facebook de la administración del distrito y de grupos comunitarios locales.",
+      "fullStory": "Los adornos navideños que reproducen fielmente los dibujos de los niños de la guardería iluminan las calles del tercer distrito de Praga.\n\nSiete nuevos diseños se unieron a cinco instalaciones introducidas el año pasado, continuando un proyecto que brinda a los residentes más jóvenes del distrito la oportunidad de ayudar a dar forma a la apariencia de su vecindario en los años venideros.\n\nCada diseño fue seleccionado de un jardín de infantes local diferente y se tuvo especial cuidado en reproducir sus dibujos originales lo más fielmente posible. Los temas incluyen un reno, un muñeco de nieve, Papá Noel y un regalo, junto con una iglesia, un ángel, una estrella, una campana y un sacerdote.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T14:00:49.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-non-verbal-autistic-man-recycl",
+      "title": "Un hombre autista no verbal recicla 1 millón de latas y botellas y recauda 32.000 dólares para organizaciones benéficas",
+      "summary": "Con su empresa social \"RecycleAbilities\", Ryan Gilligan ha demostrado que cualquiera puede hacer una contribución valiosa a su comunidad.",
+      "fullStory": "Un residente autista de la capital de Australia ha reciclado más de 1 millón de botellas de vidrio y latas de metal para recaudar fondos para obras de caridad.\n\nA través de su empresa social \"RecycleAbilities\", Ryan Gilligan ha demostrado que cualquiera puede hacer una contribución valiosa a su comunidad, independientemente de las circunstancias de su nacimiento.\n\nLas noticias nacionales describieron a Gilligan como \"autista, no verbal y con discapacidad intelectual\". Sin embargo, desde la adolescencia temprana quedó claro que necesitaba algún tipo de propósito y que era bueno para llevar a cabo proyectos hasta su finalización, ya sea ensamblando un juego de LEGO o tallando tablas de cortar en madera recuperada en su grupo de hombres local.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T12:00:56.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 21 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia, el solsticio de invierno, el 21 de diciembre.",
+      "fullStory": "Hoy es el mágico solsticio de invierno, que trae la noche más larga del año al hemisferio norte y marca el inicio de más luz diurna todos los días durante el resto de la temporada, hasta el 20 de junio. Las culturas antiguas conocían la trayectoria del Sol a través del cielo, la duración del día y la ubicación del amanecer y el atardecer, que cambiaban de manera regular a lo largo del año, por lo que la gente construyó monumentos, como Stonehenge en Inglaterra y el Torreón en Machu Picchu, Perú, para seguir el progreso anual del Sol y predecir sus movimientos. LEER más de esto día…\n\nHoy celebramos el solsticio como un evento astronómico causado por la inclinación de la Tierra sobre su eje y su movimiento en órbita alrededor del Sol. No importa en qué parte del mundo se encuentre: este es su momento para celebrar este esperanzador cambio estacional.\n\nHoy hace 231 años nació Leopold von Ranke, el famoso historiador alemán. La historia como ciencia blanda comienza en gran medida con su libro de 1824, Historias de los pueblos latinos y teutónicos de 1494 a 1514, donde, por primera vez, se compiló un texto histórico basado casi en su totalidad en cosas como diarios, documentos gubernamentales, misivas y correspondencias personales de personas que vivieron en ese momento.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061221/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/12/yellowstone-park-river-sunset-winter-solstice-public-domain-NPS.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-human-jawbone-found-on-the-bea",
       "title": "Se cree que una mandíbula humana encontrada en la playa pertenece a un vikingo",
@@ -27,8 +142,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-ia-seasons-greetings-earthlings-n",
@@ -47,120 +161,6 @@
       "tags": [
         "INNOVACIÓN",
         "CIENCIA"
-      ]
-    },
-    {
-      "id": "rss-psicologia-eating-walnuts-can-lower-chole",
-      "title": "Comer nueces puede reducir el colesterol, el riesgo de Alzheimer, el estrés cardíaco y ahora la diabetes",
-      "summary": "Las nueces se han relacionado con la reducción del colesterol, la mejora de la salud del corazón e incluso pueden prevenir la enfermedad de Alzheimer. Ahora, un nuevo estudio muestra que comer nueces puede reducir el riesgo de diabetes. Investigadores de Harvard descubrieron que comer regularmente el favorito festivo está relacionado con microbios intestinales particulares, que, a su vez, están fuertemente relacionados […]",
-      "fullStory": "Las nueces se han relacionado con la reducción del colesterol, la mejora de la salud del corazón e incluso pueden prevenir la enfermedad de Alzheimer. Ahora, un nuevo estudio muestra que comer nueces puede reducir el riesgo de diabetes.\n\nInvestigadores de Harvard descubrieron que comer regularmente el favorito festivo está relacionado con microbios intestinales particulares, que, a su vez, están fuertemente relacionados con un menor aumento de peso, una actividad metabólica favorable y un menor riesgo de desarrollar diabetes tipo 2.\n\nLos hallazgos, publicados en la revista Gut, muestran que ocho especies bacterianas asociadas con la ingesta de frutos secos están relacionadas con un perfil metabólico favorable en personas sanas, indican los hallazgos.",
-      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
-      "category": "psicologia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Walnuts-in-bowl-SWNS.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-20T17:21:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PSICOLOGÍA",
-        "SALUD MENTAL"
-      ]
-    },
-    {
-      "id": "rss-liderazgo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 20 de diciembre",
-      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 20 de diciembre.",
-      "fullStory": "Hoy hace 23 años que Gangs of New York se estrenó en los cines. La colorida y cruda descripción de Martin Scorsese de la violencia de las mafias entre los residentes inmigrantes pobres de Five Points en la ciudad de Nueva York recibió 10 nominaciones al Premio de la Academia. Aunque no ganó ninguno, la fascinante interpretación de Daniel Day Lewis del líder de una pandilla callejera Bill el Carnicero le valió varios otros premios. El proyecto, que recaudó casi 200 millones de dólares en todo el mundo, le llevó a Scorsese casi 20 años desarrollarlo después de leer un libro llamado Gangs of New York: An Informal History of the Underworld. LEER más… (2002)\n\nCentrada libremente en la vida y la época de las oleadas de inmigrantes irlandeses que llegaron a Estados Unidos durante la Guerra Civil y después de la hambruna de la papa, la película fue elogiada repetidamente por su precisión histórica. El profesor de la Universidad de Washington, Tyler Anbinder, dijo que Scorsese \"no podría haberlo hecho mucho mejor\".\n\nHoy hace 79 años se estrenó en Nueva York Es una vida maravillosa, la película de Hollywood dirigida por Frank Capra y protagonizada por James Stewart y Donna Reed.",
-      "whyGoodNews": "Demuestra que la confianza, la empatía y la comunicación abierta son las herramientas más eficaces para inspirar y liderar equipos humanos.",
-      "category": "liderazgo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061220/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Gangs-of-New-York-Fair-Use-Copy-e1671458586179.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-20T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "LIDERAZGO",
-        "EQUIPOS"
-      ]
-    },
-    {
-      "id": "rss-psicologia-hearing-test-may-detect-deadly",
-      "title": "Una prueba de audición puede detectar enfermedades mortales como el cáncer antes de que aparezcan otros síntomas",
-      "summary": "Según una nueva investigación, una prueba de audición puede ayudar a detectar enfermedades potencialmente mortales, incluido el cáncer, antes de que aparezcan otros síntomas.",
-      "fullStory": "Según una nueva investigación, una prueba de audición puede ayudar a detectar enfermedades potencialmente mortales, incluido el cáncer, antes de que aparezcan otros síntomas.\n\nEl ingeniero estadounidense que desarrolló el sistema dice que la sensibilidad al ruido puede ser un \"indicador temprano\" de varias condiciones de salud, como tumores cerebrales y latidos cardíacos irregulares.\n\nCuando Bonnie Schnitta era ingeniera acústica y ayudaba a clientes residenciales a resolver quejas por ruido, se dio cuenta de que existía un vínculo entre algunos de ellos que se sometían a ciertos tratamientos médicos y su capacidad de escuchar frecuencias que otros no podían.",
-      "whyGoodNews": "Aporta evidencia valiosa para cuidar el bienestar emocional, reducir el estrés cotidiano y construir hábitos de vida más saludables.",
-      "category": "psicologia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Audio-hearing-test-detects-diseaase-by-Bonnie-Schnitta-SWNS.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-19T21:24:54.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PSICOLOGÍA",
-        "SALUD MENTAL"
-      ]
-    },
-    {
-      "id": "rss-mundo-your-positive-weekly-horoscope",
-      "title": "Su horóscopo semanal positivo: 'Astrología del libre albedrío' de Rob Brezsny",
-      "summary": "Rob Brezsny defiende un enfoque positivo de la vida a través de horóscopos con sabiduría semanal en esta columna semanal de Astrología del libre albedrío.",
-      "fullStory": "Nuestro socio Rob Brezsny, cuyo último libro es Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, brinda su sabiduría semanal para iluminar nuestro pensamiento y motivar nuestro estado de ánimo. Rob's Free Will Astrology es una columna semanal sindicada que aparece en más de cien publicaciones. También es autor de Pronoia es el antídoto para la paranoia: cómo toda la creación conspira para colmarte de bendiciones. (Una vista previa gratuita del libro está disponible aquí).\n\nSAGITARIO (del 22 de noviembre al 21 de diciembre): Uno de los privilegios de consultar mis oráculos es que recibe informes confidenciales sobre los estados de ánimo de los dioses. Como ahora, les diré que Saturno, a. k. a. El Padre Tiempo está dispuesto a concederles una generosa asignación de horas espaciosas. Hay una condición: no debes desperdiciarlos en distracciones vacías. Espero que utilices este respiro para satisfacer el apetito de tu alma por una libertad estimulante. Bendice tu ocio con la misma devota atención que prestas a tus obligaciones. Si le demuestras a Saturno que puedes utilizar su don con imaginación y cuidado, sospecho que se inclinará a conceder más exenciones en el futuro. ¿Estaría dispuesto a planificar sus placeres reparadores con el mismo rigor que aplica a su agenda laboral?\n\nCAPRICORNIO (del 22 de diciembre al 19 de enero): \"Querido astrólogo: Juro que he olvidado cómo descansar. Incluso mis pasatiempos son proyectos con métricas. Cuando trato de relajarme, una voz en mi cabeza me molesta diciendo que me estoy quedando atrás y que el ascenso nunca termina. Estoy cansado pero parece que no puedo detenerme. ¿Ayuda? -Demasiada. Querido Demasiado: Mi tarea para ti es exigente: participar en un juego deliberado, improductivo y gloriosamente inútil. Cúrate a través de la magia de este mantra: “Por el momento, me libero de la tiranía de la utilidad. O alternativamente: “Me niego a escalar cualquier montaña a menos que haya una fuente termal y un centro turístico en la cima. \"",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-19T20:54:38.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 19 de diciembre",
-      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 19 de diciembre.",
-      "fullStory": "Hoy hace 250 años, Thomas Paine publicó su primer ensayo bajo el seudónimo de Common Sense, para inspirar a los colonos estadounidenses en un lenguaje que el hombre común pudiera entender. Paine sabía que los colonos no iban a apoyar la Guerra Revolucionaria Americana sin una razón adecuada para hacerlo, por lo que se propuso persuadirlos. Titulado por primera vez The American Crisis, tuvo el efecto deseado. LEA las famosas primeras líneas... (1776)\n\nLa serie de folletos comenzaba: \"Estos son los tiempos que ponen a prueba las almas de los hombres: el soldado de verano y el patriota del sol, en esta crisis, se alejarán del servicio a su país; pero el que resiste ahora, merece el amor y el agradecimiento del hombre y la mujer\".\n\nSe leyó en voz alta ante el Ejército Continental esa misma semana, antes de la Batalla de Trenton, para elevar la moral entre los patriotas, así como para avergonzar a los neutrales y leales a la causa. Con fuertes creencias deístas, Paine afirmó que cree que Dios apoya la causa estadounidense, \"que Dios Todopoderoso no entregará a un pueblo a la destrucción militar, ni dejará que perezca sin apoyo, que tan seria y repetidamente han tratado de evitar las calamidades de la guerra, por todos los métodos decentes que la sabiduría pueda inventar\".",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061219/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Thomas-Paine-Common-Sense.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-19T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo--built-by-galileo-the-newly-di",
-      "title": "'Construido por Galileo': las palabras recién descubiertas que cambian la historia del telescopio",
-      "summary": "Se descubre una descripción del siglo XVII previamente desconocida de un telescopio terrestre de 4 lentes atribuido a Galileo",
-      "fullStory": "Un hallazgo de investigadores que podría alterar la historia sugiere que el famoso astrónomo Galileo Galilei construyó, o al menos concibió, el telescopio de cuatro lentes décadas antes de su eventual adopción en toda Europa.\n\nEl hallazgo se produce en forma de una descripción del siglo XVII previamente desconocida de un telescopio de cuatro lentes atribuido a Galileo, descubierto en los Archivos Nacionales de España.\n\nEl Dr. José María Moreno Madrid, investigador de la Universidad de Limerick, hizo el fascinante descubrimiento mientras estudiaba un manuscrito de 1666 escrito por un fraile dominico español llamado Ignacio Muñoz. En un documento titulado De Tellescopiis Stellarum, Muñoz proporcionó una descripción componente por componente de un telescopio de 4 lentes que describió como \"fabricado por Galileo\".",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/tasc_a_2661195_f0001_oc-Copy.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-18T16:30:28.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
       ]
     }
   ]
