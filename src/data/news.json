@@ -1,15 +1,111 @@
 {
-  "lastUpdated": "2026-12-22T03:45:02.780Z",
+  "lastUpdated": "2026-12-22T17:55:31.044Z",
   "totalCount": 8,
   "categories": {
-    "musica": 1,
-    "ia": 1,
+    "musica": 3,
+    "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 6
+    "mundo": 5
   },
   "news": [
+    {
+      "id": "rss-mundo-gold-coins-clinking-into-salva",
+      "title": "Monedas de oro tintineando en teteras del Ejército de Salvación: Moneda de $1,000 en Springfield, $2,000 en PA",
+      "summary": "La tradición de arrojar monedas de oro en teteras rojas comenzó en el área de Chicago en 1982. Nadie sabe quién lo hizo ni por qué, pero permaneció.",
+      "fullStory": "Con el precio del oro subiendo un 50% desde 2024, la tradición de este año de arrojar monedas de oro de forma anónima en teteras del Ejército de Salvación es particularmente inspiradora.\n\nLos voluntarios del ejército en una tetera afuera de un Hobby Lobby en Cranberry Township, Pensilvania, notaron que alguien dejó caer una moneda de oro de la Libertad en su interior.\n\nCon un valor de 10 dólares cuando se acuñó, su valor de mercado se tasaba en 2.000 dólares.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Salvation-Army-of-Springfield.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T16:30:48.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-musica-a-faint-cry-led-rescuers-to-lo",
+      "title": "Un débil grito llevó a los rescatistas al niño perdido que sobrevivió a una noche helada en las montañas de Arizona",
+      "summary": "Genghis Ahmed se había separado de su familia durante una caminata cerca de Tucson vestido solo con un chándal.",
+      "fullStory": "Un niño de 6 años que pasó una noche gélida solo en las escarpadas montañas de Arizona fue encontrado vivo y sonriente por los rescatistas, luego de que más de 50 personas se unieran a una extensa búsqueda\n\nGenghis Ahmed se había separado de su familia durante una caminata cerca de Tucson vestido solo con un chándal, lo que dejó a los equipos de búsqueda recorrer el desierto rocoso mientras las temperaturas caían por debajo del punto de congelación.\n\nHasta bien entrada la noche buscaron, gritando el nombre de Genghis y luego tapándose los oídos en busca de una respuesta. Al día siguiente, un propietario informó haber escuchado lo que parecía un niño pidiendo ayuda.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Geghis-on-a-hiking-trip-to-France-with-his-family-credit-family-photo.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T14:00:55.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-musica-three-fifth-graders-raise-more",
+      "title": "Tres estudiantes de quinto grado recaudan más de $4,500 para su maestra después del diagnóstico de cáncer cerebral de su esposo",
+      "summary": "Tres estudiantes de quinto grado de Utah recaudaron más de $4,500 con un puesto de chocolate caliente para su maestra después del diagnóstico de cáncer cerebral de su esposo.",
+      "fullStory": "Tres estudiantes de quinto grado recaudaron más de $4,500 para la familia de su maestra con un puesto de chocolate caliente.\n\nEl primer día de clases en la escuela primaria Polk en Ogden, Utah, la maestra Melissa Port le dijo a su clase que a su esposo, Jeremie, le habían diagnosticado un astrocitoma de grado 3, una forma de cáncer cerebral, informó KSL.\n\nLa noticia conmovió a tres de sus alumnos: Danny Peterson, Ari Gemar y Devyn Schow.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T13:30:33.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-mundo-new-york-becomes-second-us-cit",
+      "title": "Nueva York se convierte en la segunda ciudad de EE. UU. en prohibir los precios de vigilancia",
+      "summary": "La ciudad de Nueva York se convirtió en la segunda ciudad del país en prohibir las prácticas de precios \"personalizados\" por parte de los minoristas en línea después de que se aprobara una legislación a mediados de diciembre. Los críticos a menudo se refieren a los precios personalizados o dinámicos como precios de \"vigilancia\", ya que se caracterizan por fijar los precios de los productos en línea o incluso en la tienda basándose en el historial de compra del comprador. […]",
+      "fullStory": "La ciudad de Nueva York se convirtió en la segunda ciudad del país en prohibir las prácticas de precios \"personalizados\" por parte de los minoristas en línea después de que se aprobara una legislación a mediados de diciembre.\n\nLos críticos a menudo se refieren a los precios personalizados o dinámicos como precios de \"vigilancia\", ya que se caracterizan por fijar los precios de los productos en línea o incluso en la tienda en función del historial de interés del comprador en ellos.\n\nCada día se recopilan grandes cantidades de datos cuando los usuarios de Internet navegan por motores de búsqueda, minoristas en línea o tiendas de aplicaciones. Luego, las herramientas de inteligencia artificial utilizan esto para fijar los precios individualmente al precio más alto posible que cualquier usuario esté dispuesto a pagar.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/04/Grocery-shopping-by-Ramses-Cervantes-For-Unsplash-ALJenyLIJXg.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T12:00:45.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 22 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 22 de diciembre.",
+      "fullStory": "Hoy hace 166 años nació Giacomo Puccini. Considerado como el mayor compositor de ópera italiana de la historia junto o quizás justo detrás de Verdi, su trabajo incluye muchos de los espectáculos más representados de la ópera italiana, incluidos La Boheme, Tosca, Turandot y Madame Butterfly. A menudo considerado como un romántico que honraba la tradición italiana del siglo XVIII, Puccini incorporaría diferentes temas y mecanismos en su música, entre ellos los motivos chinos de Turandot. LEER más… (1858)\n\nSu gran éxito fue Manon Lescaut ambientada en París, pero interpretada en italiano, y fue la primera dosis de una característica de Puccini: era difícil trabajar con él. Como no quería que ningún libretista interfiriera con su plan, finalmente contrató no menos de cinco en un reparto rotativo para terminar la ópera.\n\nDespués empezó a pasar a lo que se llama el estilo verissimo de contar historias en las que los personajes exploran problemas y pasiones del mundo real. De ahí surgieron La Boheme y Tosca, que siguen siendo piezas comúnmente interpretadas, y un personaje de Tosca que se ha convertido en un rito de iniciación para las sopranos famosas.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061222/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-solar-panels-power-ohio-water-",
       "title": "Paneles solares alimentan la planta de tratamiento de agua de Ohio mientras flotan en su depósito",
@@ -27,8 +123,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-musica-singing-amazon-driver-receives",
@@ -66,101 +161,6 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-prague-reproduces-kindergarten",
-      "title": "Praga reproduce dibujos navideños del jardín de infancia como luces festivas: 12 en total",
-      "summary": "También se invitó a los residentes a participar en la selección de los diseños a través de la página de Facebook de la administración del distrito y de grupos comunitarios locales.",
-      "fullStory": "Los adornos navideños que reproducen fielmente los dibujos de los niños de la guardería iluminan las calles del tercer distrito de Praga.\n\nSiete nuevos diseños se unieron a cinco instalaciones introducidas el año pasado, continuando un proyecto que brinda a los residentes más jóvenes del distrito la oportunidad de ayudar a dar forma a la apariencia de su vecindario en los años venideros.\n\nCada diseño fue seleccionado de un jardín de infantes local diferente y se tuvo especial cuidado en reproducir sus dibujos originales lo más fielmente posible. Los temas incluyen un reno, un muñeco de nieve, Papá Noel y un regalo, junto con una iglesia, un ángel, una estrella, una campana y un sacerdote.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/prague-reproduces-kindergarten-christmas-drawings-as-festive-lights-12-in-all/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Prague-3-municipal-district-e1797844078503.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T14:00:49.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-non-verbal-autistic-man-recycl",
-      "title": "Un hombre autista no verbal recicla 1 millón de latas y botellas y recauda 32.000 dólares para organizaciones benéficas",
-      "summary": "Con su empresa social \"RecycleAbilities\", Ryan Gilligan ha demostrado que cualquiera puede hacer una contribución valiosa a su comunidad.",
-      "fullStory": "Un residente autista de la capital de Australia ha reciclado más de 1 millón de botellas de vidrio y latas de metal para recaudar fondos para obras de caridad.\n\nA través de su empresa social \"RecycleAbilities\", Ryan Gilligan ha demostrado que cualquiera puede hacer una contribución valiosa a su comunidad, independientemente de las circunstancias de su nacimiento.\n\nLas noticias nacionales describieron a Gilligan como \"autista, no verbal y con discapacidad intelectual\". Sin embargo, desde la adolescencia temprana quedó claro que necesitaba algún tipo de propósito y que era bueno para llevar a cabo proyectos hasta su finalización, ya sea ensamblando un juego de LEGO o tallando tablas de cortar en madera recuperada en su grupo de hombres local.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-ABC-News-by-Ryan-Gilligan.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T12:00:56.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 21 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia, el solsticio de invierno, el 21 de diciembre.",
-      "fullStory": "Hoy es el mágico solsticio de invierno, que trae la noche más larga del año al hemisferio norte y marca el inicio de más luz diurna todos los días durante el resto de la temporada, hasta el 20 de junio. Las culturas antiguas conocían la trayectoria del Sol a través del cielo, la duración del día y la ubicación del amanecer y el atardecer, que cambiaban de manera regular a lo largo del año, por lo que la gente construyó monumentos, como Stonehenge en Inglaterra y el Torreón en Machu Picchu, Perú, para seguir el progreso anual del Sol y predecir sus movimientos. LEER más de esto día…\n\nHoy celebramos el solsticio como un evento astronómico causado por la inclinación de la Tierra sobre su eje y su movimiento en órbita alrededor del Sol. No importa en qué parte del mundo se encuentre: este es su momento para celebrar este esperanzador cambio estacional.\n\nHoy hace 231 años nació Leopold von Ranke, el famoso historiador alemán. La historia como ciencia blanda comienza en gran medida con su libro de 1824, Historias de los pueblos latinos y teutónicos de 1494 a 1514, donde, por primera vez, se compiló un texto histórico basado casi en su totalidad en cosas como diarios, documentos gubernamentales, misivas y correspondencias personales de personas que vivieron en ese momento.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061221/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2018/12/yellowstone-park-river-sunset-winter-solstice-public-domain-NPS.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-human-jawbone-found-on-the-bea",
-      "title": "Se cree que una mandíbula humana encontrada en la playa pertenece a un vikingo",
-      "summary": "Un paseador de perros encontró una mandíbula humana arrastrada a una playa escocesa y se cree que perteneció a un vikingo.",
-      "fullStory": "Un paseador de perros encontró una mandíbula humana arrastrada a la playa y se cree que perteneció a un vikingo.\n\nDavid Shand estaba paseando por el lado este del arroyo costero conocido como Dunnet Burn cuando vio una mandíbula con cinco dientes sentada en la arena.\n\nEl hombre de 66 años caminaba junto a la marea alta a lo largo de la costa de Caithness, en el noreste de Escocia, cuando se detuvo en seco.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/human-jawbone-by-David-Shand-via-SWNS.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-20T22:08:26.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-ia-seasons-greetings-earthlings-n",
-      "title": "¡Saludos navideños, terrícolas! La NASA presenta renos, ángeles y árboles de Navidad hechos de estrellas",
-      "summary": "Una nueva y festiva colección de imágenes reveladas por el Chandra de la NASA y otros telescopios brinda un alegre saludo a la temporada.",
-      "fullStory": "Una nueva y festiva colección de imágenes reveladas por el Chandra de la NASA y otros telescopios brinda un alegre saludo a la temporada.\n\nEl escaparate de temporada publicado el miércoles presenta cuatro regiones del universo de formación de estrellas que se asemejan a lugares familiares de Navidad.\n\nLas cuatro imágenes cósmicas evocan un ángel de nieve, un reno de nariz roja y un árbol de Navidad, con sus formas inusuales reveladas a través de observaciones en diferentes longitudes de onda de luz.",
-      "whyGoodNews": "Muestra cómo la innovación científica y el ingenio humano colaboran para resolver desafíos ambientales y sociales concretos.",
-      "category": "ia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-20T19:26:50.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "INNOVACIÓN",
-        "CIENCIA"
       ]
     }
   ]
