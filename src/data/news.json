@@ -1,15 +1,111 @@
 {
-  "lastUpdated": "2026-12-23T03:12:11.485Z",
+  "lastUpdated": "2026-12-23T17:48:36.037Z",
   "totalCount": 8,
   "categories": {
-    "musica": 3,
+    "musica": 1,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 5
+    "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-his-grandfather-represented-ml",
+      "title": "Su abuelo representó a MLK. Ahora este juez se está volviendo viral por liberar a un hombre condenado injustamente",
+      "summary": "El juez Javier Bailey II absolvió a Andrew Hayes, quien pasó casi 20 años tras las rejas, en el tribunal de Memphis que lleva el nombre de su abuelo, el abogado de derechos civiles Walter L. Bailey Jr.",
+      "fullStory": "El juez de Memphis Javier Bailey II se ha vuelto viral por el emotivo discurso que pronunció al anular la condena de Andrew Hayes, quien pasó casi 20 años tras las rejas por un asesinato que no cometió.\n\nEl vídeo de la audiencia del 18 de diciembre se está difundiendo por Internet. En él, Bailey reconoce los años que perdió Hayes y le cuenta cuánto ha cambiado el mundo desde 2007.\n\n\"No puedo devolverte los años que perdiste\", dijo Bailey. \"No puedo deshacer lo que ha sucedido, pero puedo hacer mi parte para asegurar que la injusticia reconocida en esta sala del tribunal no continúe definiendo el resto de su vida\".",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-28.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T16:30:13.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-santa-still-reaches-the-most-r",
+      "title": "Papá Noel aún llega a los lugares más remotos de la Tierra gracias a la misión humanitaria de mayor duración",
+      "summary": "Santa llega a remotas islas del Pacífico en paracaídas. En su 75º año, la Operación Christmas Drop entregó un récord de 300 paquetes a 63 islas.",
+      "fullStory": "Esta historia nos llegó de PassItOn. com, que forma parte de La Fundación para una Vida Mejor. Ofrecen mensajes inspiradores como contribución a la promoción de valores universales, buenos modelos a seguir y una vida mejor.\n\n¿Alguna vez te has preguntado cómo puede Papá Noel llevar un poco de magia navideña a los rincones más remotos del mundo? Resulta que un paracaídas funciona tan bien como una chimenea.\n\nDurante 75 Navidades, la Operación Christmas Drop ha cumplido de esa manera, y este año sus tripulaciones de C-130 arrojaron un récord de 300 paquetes de alimentos, suministros y regalos a 63 islas del Pacífico separadas por cientos de millas de océano abierto.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Photo-by-Airman-1st-Class-Kayla-Karelas-374th-Airlift-Wing-via-DVIDS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T16:00:04.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-102-year-old-mimmie-has-hand-s",
+      "title": "'Mimmie', de 102 años, ha cosido a mano alrededor de 129 adornos navideños para sus 9 bisnietos",
+      "summary": "Toni 'Mimmie' Tuttle, de 102 años, de Naples, Florida, ha cosido a mano alrededor de 129 adornos navideños para sus nueve bisnietos durante 22 años.",
+      "fullStory": "Cada diciembre llega un paquete desde Naples, Florida, para cada uno de los nueve bisnietos de Toni Tuttle. En el interior hay un adorno navideño que ella cosió a mano, uno de los 129 que la mujer de 102 años ha hecho para ellos durante 22 años.\n\nSu familia la llama Mimmie. Los bisnietos, que ahora tienen entre cuatro y 22 años, están repartidos en cuatro estados: Nueva Jersey, Georgia, New Hampshire y Massachusetts. Cada Navidad ha recibido uno de sus adornos bordados o petit point desde su nacimiento, informó el Naples Daily News.\n\nLa tradición comenzó con su primer bisnieto. Anteriormente, había cosido una media tejida para dar la bienvenida a cada uno de sus siete nietos.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/christmas-bell-featured-16x9-1.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T14:00:12.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-largest-wind-farm-in-the-world",
+      "title": "El parque eólico más grande del mundo comienza a alimentar a 1 millón de hogares en el Reino Unido",
+      "summary": "Masdar, la empresa de energía limpia de Abu Dabi, se asoció con ScottishEnergy en el proyecto, al que le faltan solo 200 megavatios para completarse.",
+      "fullStory": "El proyecto eólico East Anglia Three frente a la costa del Reino Unido está comenzando a alimentar sus 85 turbinas eólicas que suman un total de 1,2 gigavatios de generación de energía.\n\nCon un coste de 5.000 millones de dólares para un consorcio de empresas energéticas, cuando las 95 turbinas marinas previstas estén montadas y operativas, superará a Hornsea One para convertirse en el proyecto de energía eólica más grande del planeta y capaz de alimentar a 1,3 millones de hogares en el país con 1,4 GW.\n\nMasdar, la empresa de energía limpia de Abu Dabi, se asoció con ScottishEnergy en el proyecto, al que le faltan solo 200 megavatios para completarse.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/East-Anglia-Three-under-construction-credit-Masdar.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T12:30:38.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 23 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 23 de diciembre.",
+      "fullStory": "Hoy hace 40 años, la Voyager aterrizó después de 9 días, convirtiéndose en el primer avión en volar alrededor del mundo sin escalas y sin repostar combustible, estableciendo un récord mundial que sigue siendo indiscutible en la actualidad. Fue imaginado y esbozado en el reverso de una servilleta por los hermanos Dick y Burt Rutan, de Rutan Aircraft Factory, y la novia de Dick, Jeana Yeager, durante un almuerzo en 1981. LEER más… (1986)\n\nCon una cabina del tamaño de una bañera, Dick y Jeana pilotaron el avión a una altitud promedio de 11.000 pies, orinando en una bolsa a lo largo del camino. Esencialmente un tanque de combustible volador, el avión liviano fue construido en el desierto de Mojave durante cinco años, principalmente por un grupo de voluntarios, y logró despegar por poco desde la pista más larga de la base de la Fuerza Aérea Edwards.\n\n\"No pensé que lo lograrían\", recordó Burt, quien los siguió en un avión de persecución durante un tiempo. La circunnavegación del mundo de 25.000 millas marcó uno de los últimos hitos de la aviación en nueve días, tres minutos y 44 segundos, y Burt estaba entre decenas de miles de espectadores que aplaudían y esperaban su llegada de regreso a Edwards.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061223/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/12/Voyager-Rutan-Aircraft.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-ancient-forests-swallowed-by-t",
       "title": "Los bosques antiguos tragados por el océano se han convertido en \"arrecifes de turba\" repletos de vida marina",
@@ -27,8 +123,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-gold-coins-clinking-into-salva",
@@ -61,101 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Geghis-on-a-hiking-trip-to-France-with-his-family-credit-family-photo.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-22T14:00:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-musica-three-fifth-graders-raise-more",
-      "title": "Tres estudiantes de quinto grado recaudan más de $4,500 para su maestra después del diagnóstico de cáncer cerebral de su esposo",
-      "summary": "Tres estudiantes de quinto grado de Utah recaudaron más de $4,500 con un puesto de chocolate caliente para su maestra después del diagnóstico de cáncer cerebral de su esposo.",
-      "fullStory": "Tres estudiantes de quinto grado recaudaron más de $4,500 para la familia de su maestra con un puesto de chocolate caliente.\n\nEl primer día de clases en la escuela primaria Polk en Ogden, Utah, la maestra Melissa Port le dijo a su clase que a su esposo, Jeremie, le habían diagnosticado un astrocitoma de grado 3, una forma de cáncer cerebral, informó KSL.\n\nLa noticia conmovió a tres de sus alumnos: Danny Peterson, Ari Gemar y Devyn Schow.",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-21.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-22T13:30:33.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-mundo-new-york-becomes-second-us-cit",
-      "title": "Nueva York se convierte en la segunda ciudad de EE. UU. en prohibir los precios de vigilancia",
-      "summary": "La ciudad de Nueva York se convirtió en la segunda ciudad del país en prohibir las prácticas de precios \"personalizados\" por parte de los minoristas en línea después de que se aprobara una legislación a mediados de diciembre. Los críticos a menudo se refieren a los precios personalizados o dinámicos como precios de \"vigilancia\", ya que se caracterizan por fijar los precios de los productos en línea o incluso en la tienda basándose en el historial de compra del comprador. […]",
-      "fullStory": "La ciudad de Nueva York se convirtió en la segunda ciudad del país en prohibir las prácticas de precios \"personalizados\" por parte de los minoristas en línea después de que se aprobara una legislación a mediados de diciembre.\n\nLos críticos a menudo se refieren a los precios personalizados o dinámicos como precios de \"vigilancia\", ya que se caracterizan por fijar los precios de los productos en línea o incluso en la tienda en función del historial de interés del comprador en ellos.\n\nCada día se recopilan grandes cantidades de datos cuando los usuarios de Internet navegan por motores de búsqueda, minoristas en línea o tiendas de aplicaciones. Luego, las herramientas de inteligencia artificial utilizan esto para fijar los precios individualmente al precio más alto posible que cualquier usuario esté dispuesto a pagar.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/new-york-becomes-second-us-city-to-ban-surveillance-pricing/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/04/Grocery-shopping-by-Ramses-Cervantes-For-Unsplash-ALJenyLIJXg.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-22T12:00:45.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 22 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 22 de diciembre.",
-      "fullStory": "Hoy hace 166 años nació Giacomo Puccini. Considerado como el mayor compositor de ópera italiana de la historia junto o quizás justo detrás de Verdi, su trabajo incluye muchos de los espectáculos más representados de la ópera italiana, incluidos La Boheme, Tosca, Turandot y Madame Butterfly. A menudo considerado como un romántico que honraba la tradición italiana del siglo XVIII, Puccini incorporaría diferentes temas y mecanismos en su música, entre ellos los motivos chinos de Turandot. LEER más… (1858)\n\nSu gran éxito fue Manon Lescaut ambientada en París, pero interpretada en italiano, y fue la primera dosis de una característica de Puccini: era difícil trabajar con él. Como no quería que ningún libretista interfiriera con su plan, finalmente contrató no menos de cinco en un reparto rotativo para terminar la ópera.\n\nDespués empezó a pasar a lo que se llama el estilo verissimo de contar historias en las que los personajes exploran problemas y pasiones del mundo real. De ahí surgieron La Boheme y Tosca, que siguen siendo piezas comúnmente interpretadas, y un personaje de Tosca que se ha convertido en un rito de iniciación para las sopranos famosas.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061222/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/12/Giacomo-Puccini.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-solar-panels-power-ohio-water-",
-      "title": "Paneles solares alimentan la planta de tratamiento de agua de Ohio mientras flotan en su depósito",
-      "summary": "Al generar la misma cantidad de energía en la mitad del terreno que una granja solar convencional, la matriz de 2 megavatios también ahorró a la ciudad 3,5 acres.",
-      "fullStory": "Superando dos obstáculos de un solo salto, una ciudad de Ohio ha controlado el consumo de energía de una empresa de agua con un conjunto de paneles solares flotantes en su depósito.\n\nAl generar la misma cantidad de energía en la mitad del terreno que una granja solar convencional, la matriz de 2 megavatios también ahorró a la ciudad 3,5 acres para otros proyectos inmobiliarios.\n\nConstruidos por D3Energy en el depósito de agua potable de Lima, Ohio, los paneles solares fotovoltaicos flotantes también ayudan a reducir la evaporación y, al mismo tiempo, mantienen temperaturas estables del agua en el depósito durante el verano. Se espera que el proyecto ayude a ahorrar $10 millones en costos de energía de su instalación de tratamiento de agua sedienta, cuyo diseño, construcción e instalación cuestan solo $2 millones.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Limas-2MW-floating-solar-panel-array-credit-retrieved-from-D3Energy.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T19:30:28.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-musica-singing-amazon-driver-receives",
-      "title": "Conductor cantante de Amazon recibe más de 5.000 dólares tras vídeo viral",
-      "summary": "El conductor de Mazon, Amos Jackson, recibió 5.170 dólares de una familia de Georgia y de desconocidos después de que su villancico con cámara en el timbre se volviera viral.",
-      "fullStory": "El conductor de Amazon cuyo villancico sonó desde la cámara del timbre de una familia de Georgia recibió más de $5,170 de familiares y extraños que se sintieron conmovidos por su canción.\n\nRichard y Natasha Dunn, junto con su hija, Bailey, habían colocado bocadillos en su porche en Canton, Georgia, junto a un cartel que desafiaba a los repartidores a interpretar una canción o bailar para su cámara Ring, como informó GNN a principios de este mes.\n\nEl repartidor de Amazon, Amos Jackson, aceptó el desafío y entregó \"Have Yourself a Merry Little Christmas\", y la familia inmediatamente quiso darle más que bocadillos.",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-23.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T16:40:35.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
