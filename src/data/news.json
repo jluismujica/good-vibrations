@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:55:31.044Z",
+  "lastUpdated": "2026-12-23T03:12:11.485Z",
   "totalCount": 8,
   "categories": {
     "musica": 3,
@@ -10,6 +10,26 @@
     "mundo": 5
   },
   "news": [
+    {
+      "id": "rss-mundo-ancient-forests-swallowed-by-t",
+      "title": "Los bosques antiguos tragados por el océano se han convertido en \"arrecifes de turba\" repletos de vida marina",
+      "summary": "El descubrimiento plantea la pregunta de cuántos más de estos \"arrecifes de turba\" ocultos existen en las costas del mundo.",
+      "fullStory": "Se han encontrado bosques antiguos que crecieron en la costa de Mozambique hace miles de años bajo el mar, donde ahora abundan vida marina con niveles de biodiversidad similares a los de los arrecifes de coral.\n\nEl descubrimiento plantea la cuestión de cuántos más de estos \"arrecifes de turba\" ocultos existen alrededor de las costas del mundo, cómo evaluarlos como almacén de carbono y cómo desarrollar políticas para protegerlos a ellos y a su biodiversidad.\n\nLo que no está en duda, sin embargo, es su clara utilidad para la vida marina circundante, incluidos tiburones, tortugas, dugongos, langostas espinosas, ostras, una gran cantidad de percebes y muchos peces juveniles de una edad que sugiere que usan los arrecifes de turba para protegerse de los depredadores, al igual que los corales.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Peat-reef-habitat-fauna-with-a-bluebanded-snapper-credit-Bazaruto-Center-for-Scientific-Studies-BCSS-Ocean-Observatory.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-22T19:30:06.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-mundo-gold-coins-clinking-into-salva",
       "title": "Monedas de oro tintineando en teteras del Ejército de Salvación: Moneda de $1,000 en Springfield, $2,000 en PA",
@@ -27,8 +47,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-musica-a-faint-cry-led-rescuers-to-lo",
@@ -142,25 +161,6 @@
       "tags": [
         "MÚSICA",
         "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-mundo-barber-s-custom-hairpieces-hel",
-      "title": "Los postizos personalizados de Barber ayudan a más de 200 niños a recuperar la confianza después de lesiones",
-      "summary": "\"Lo hago porque he visto a estos niños sonreír otra vez\", le dice a GNN. \"Sin un postizo, muchos de ellos no podrían salir en público\",",
-      "fullStory": "Un barbero de Brasil está ayudando a los niños a encontrar la confianza para enfrentarse al mundo nuevamente, un postizo personalizado a la vez.\n\nDetrás de la silla y las tijeras, desde 2018, en São Paulo, Francisco Oliveira crea prótesis capilares personalizadas para niños que han sufrido quemaduras, alopecia u otras lesiones y afecciones que les han provocado la caída del cabello.\n\n\"Lo hago porque he visto a estos niños sonreír otra vez\", le dice a GNN. \"Sin un postizo, muchos de ellos no podrían salir en público porque sufren mucho acoso. El postizo les da el valor para seguir adelante. \"",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/barbers-custom-hairpieces-help-over-200-kids-reclaim-confidence-after-injuries/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-by-Francisco-Oliveira.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-21T16:30:17.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
       ]
     }
   ]
