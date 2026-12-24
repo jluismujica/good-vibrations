@@ -1,15 +1,35 @@
 {
-  "lastUpdated": "2026-12-23T17:48:36.037Z",
+  "lastUpdated": "2026-12-24T03:04:30.711Z",
   "totalCount": 8,
   "categories": {
-    "musica": 1,
+    "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 7
+    "mundo": 8
   },
   "news": [
+    {
+      "id": "rss-mundo-man-spent-7-years-picking-up-p",
+      "title": "Un hombre pasó 7 años recogiendo plástico en la costa de Portugal–1. 6 toneladas y un millón de cigarrillos",
+      "summary": "Andreas Noe comenzó el proyecto en 2019 con una caminata de 715 millas a lo largo de la costa continental de Portugal, recogiendo basura de las playas.",
+      "fullStory": "El viaje de siete años de un nómada por la costa y las islas de Portugal llegó a su fin con la noticia de que recogió aproximadamente 1,6 toneladas de residuos plásticos y 1,1 millón de colillas de cigarrillos a lo largo del camino.\n\nConocido como el Viajero de la Basura y originario de Alemania, Andreas Noe comenzó el proyecto en 2019 con una caminata de 715 millas a lo largo de la costa continental de Portugal, recogiendo basura de las playas y documentando la contaminación que encontró.\n\nPosteriormente, la empresa se expandió a Madeira, Porto Santo y las nueve islas habitadas de las Azores, incluido un viaje final de aproximadamente 635 millas a través del archipiélago este verano.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-The-Trash-Traveller.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-23T19:30:49.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-mundo-his-grandfather-represented-ml",
       "title": "Su abuelo representó a MLK. Ahora este juez se está volviendo viral por liberar a un hombre condenado injustamente",
@@ -27,8 +47,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-santa-still-reaches-the-most-r",
@@ -53,7 +72,7 @@
       "id": "rss-mundo-102-year-old-mimmie-has-hand-s",
       "title": "'Mimmie', de 102 años, ha cosido a mano alrededor de 129 adornos navideños para sus 9 bisnietos",
       "summary": "Toni 'Mimmie' Tuttle, de 102 años, de Naples, Florida, ha cosido a mano alrededor de 129 adornos navideños para sus nueve bisnietos durante 22 años.",
-      "fullStory": "Cada diciembre llega un paquete desde Naples, Florida, para cada uno de los nueve bisnietos de Toni Tuttle. En el interior hay un adorno navideño que ella cosió a mano, uno de los 129 que la mujer de 102 años ha hecho para ellos durante 22 años.\n\nSu familia la llama Mimmie. Los bisnietos, que ahora tienen entre cuatro y 22 años, están repartidos en cuatro estados: Nueva Jersey, Georgia, New Hampshire y Massachusetts. Cada Navidad ha recibido uno de sus adornos bordados o petit point desde su nacimiento, informó el Naples Daily News.\n\nLa tradición comenzó con su primer bisnieto. Anteriormente, había cosido una media tejida para dar la bienvenida a cada uno de sus siete nietos.",
+      "fullStory": "Cada diciembre llega un paquete desde Naples, Florida, para cada uno de los nueve bisnietos de Toni Tuttle. En el interior hay un adorno navideño que ella cosió a mano, uno de los 129 que la mujer de 102 años ha hecho para ellos durante 22 años.\n\nSu familia la llama Mimmie. Los bisnietos, que ahora tienen entre cuatro y 22 años, están repartidos en cuatro estados: Nueva Jersey, Georgia, New Hampshire y Massachusetts. Cada Navidad ha recibido uno de sus adornos bordados o petit point desde su nacimiento, informó el Naples Daily News.\n\nLa tradición comenzó con su primer bisnieto. Anteriormente, había cosido una media para dar la bienvenida a cada uno de sus siete nietos.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -142,25 +161,6 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-musica-a-faint-cry-led-rescuers-to-lo",
-      "title": "Un débil grito llevó a los rescatistas al niño perdido que sobrevivió a una noche helada en las montañas de Arizona",
-      "summary": "Genghis Ahmed se había separado de su familia durante una caminata cerca de Tucson vestido solo con un chándal.",
-      "fullStory": "Un niño de 6 años que pasó una noche gélida solo en las escarpadas montañas de Arizona fue encontrado vivo y sonriente por los rescatistas, luego de que más de 50 personas se unieran a una extensa búsqueda\n\nGenghis Ahmed se había separado de su familia durante una caminata cerca de Tucson vestido solo con un chándal, lo que dejó a los equipos de búsqueda recorrer el desierto rocoso mientras las temperaturas caían por debajo del punto de congelación.\n\nHasta bien entrada la noche buscaron, gritando el nombre de Genghis y luego tapándose los oídos en busca de una respuesta. Al día siguiente, un propietario informó haber escuchado lo que parecía un niño pidiendo ayuda.",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Geghis-on-a-hiking-trip-to-France-with-his-family-credit-family-photo.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-22T14:00:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
       ]
     }
   ]
