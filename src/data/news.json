@@ -1,20 +1,97 @@
 {
-  "lastUpdated": "2026-12-26T02:50:23.096Z",
+  "lastUpdated": "2026-12-26T16:49:27.958Z",
   "totalCount": 8,
   "categories": {
-    "musica": 0,
+    "musica": 1,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 8
+    "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-he-bought-a-pool-table-after-w",
+      "title": "Compró una mesa de billar después de ganar la lotería y ahora es campeón mundial",
+      "summary": "Un afortunado ganador de lotería que compró una mesa de billar con sus ganancias está celebrando nuevamente después de convertirse en campeón mundial de este deporte. Neil Jones ganó la final mundial de Blackball de la WPA en Sudáfrica el 28 de octubre. El ex comerciante de 62 años tenía menos de 20 dólares en el bolsillo cuando él y su socio ganaron 2,4 millones en […]",
+      "fullStory": "Un afortunado ganador de lotería que compró una mesa de billar con sus ganancias está celebrando nuevamente después de convertirse en campeón mundial de este deporte.\n\nNeil Jones ganó la final mundial de Blackball de la WPA en Sudáfrica el 28 de octubre.\n\nEl ex comerciante de 62 años tenía menos de 20 dólares en el bolsillo cuando él y su socio ganaron 2,4 millones en la Lotería Nacional del Reino Unido hace 16 años.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/billiard-pool-champion-Neil-Jones-by-Tom-Maddick-via-SWNS.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-26T16:18:55.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-eating-hard-cheeses-can-be-goo",
+      "title": "Comer quesos duros puede ser bueno para el corazón, según un nuevo estudio",
+      "summary": "Después de todo, comer cantidades moderadas de queso duro no es malo para el corazón, según muestra una nueva investigación que demuestra que puede ser parte de una dieta saludable.",
+      "fullStory": "Después de todo, comer cantidades moderadas de queso duro no es malo para el corazón, según una nueva investigación. Al contrario, el análisis demuestra que puede formar parte de una dieta saludable.\n\nAlgunas personas evitan los quesos porque tienen un alto contenido calórico y contienen grasas saturadas y sodio.\n\nPero una revisión de docenas de estudios previos concluyó que los quesos duros elaborados con leche de vaca no contribuyen al riesgo de enfermedades cardíacas o diabetes, siempre y cuando no se coma demasiado.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/cheddar-cheese-on-plate-released-by-Penn-State-via-SWNS.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-26T14:51:38.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-your-2027-weekly-horoscope-fre",
+      "title": "Su horóscopo semanal de 2027: 'Astrología del libre albedrío' por Rob Brezsny",
+      "summary": "Rob Brezsny defiende un enfoque positivo de la vida a través de horóscopos con sabiduría semanal en esta columna semanal de Astrología del libre albedrío.",
+      "fullStory": "Nuestro socio Rob Brezsny, cuyo último libro es Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, brinda su sabiduría semanal para iluminar nuestro pensamiento y motivar nuestro estado de ánimo. Rob's Free Will Astrology es una columna semanal sindicada que aparece en más de cien publicaciones. También es autor de Pronoia es el antídoto para la paranoia: cómo toda la creación conspira para colmarte de bendiciones. (Una vista previa gratuita del libro está disponible aquí).\n\nCAPRICORNIO (del 22 de diciembre al 19 de enero): Predigo que en 2027 será más hábil que nunca para descifrar los códigos de su mente subconsciente. Si lo deseas, puedes ser un explorador resistente y adentrarte más en lo salvaje y desconocido para descubrir más pistas sobre los grandes misterios de tu vida. ¿Le gustaría deshacer la represión, romper tabúes y deshacer uno o dos hechizos? Apuesto a que será mucho más divertido que espeluznante. Aquí está tu frase de poder: recuperación conmovedora.\n\nACUARIO (del 20 de enero al 18 de febrero): Una aparición parecida a la rapera de Acuario Megan Thee Stallion apareció junto a mi cama a las 3 a.m. metro. Emití un grito a medio tragar, tras lo cual ella espetó: \"¡Silencio! No estoy aquí para amenazarte. He venido con un oráculo para tus magníficos e inteligentes lectores de Acuario. Escríbelo. \" Busqué a tientas el cuaderno en mi mesita de noche y comencé a tomar el dictado. \"Dígales que sean más que un poco extraños y experimentales en 2027\", proclamó, deslizándose con serena locura. \"Ábrete camino hacia zonas prohibidas y áreas prohibidas. Salga a las fronteras. Deja claro que tienen el mandato sagrado de deambular libremente y, si no lo hacen, la Diosa se irritará gravemente. No más someterse a tabúes anticuados e irrelevantes basados ​​en el miedo. \"",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-26-2026/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/10/Freewill-Astrology-horoscope-logo.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-musica-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 26 de diciembre",
+      "summary": "Esta columna diaria presenta todas las buenas noticias, aniversarios y cumpleaños de este día de la historia: el 26 de diciembre.",
+      "fullStory": "Hoy hace 48 años, se celebró el Rally Dakar inaugural, cuyo recorrido se extendió desde París, Francia, hasta Dakar, Senegal. 182 vehículos tomaron la salida del rally inaugural en París, de los cuales 74 sobrevivieron al viaje de 10.000 kilómetros (6.200 millas) hasta Dakar mientras cruzaban terrenos como dunas de arena, barro, hierba de camello, desierto de rocas hamada y más. La carrera se divide en motos, coches, camiones y quads, y es mucho más dura que una pista de campeonato de rally normal, en la que normalmente se disputan coches de carretera modificados. LEER más sobre la historia de la competencia… (1978)\n\nDebido a varios factores, desde la disminución de la participación hasta el uso de GPS y el terrorismo, el Rally Dakar se ha celebrado en toda África y se ha expandido a América del Sur y Arabia Saudita.\n\nMuchos fabricantes de vehículos utilizan el duro entorno del rally como campo de pruebas y como oportunidad para mostrar la durabilidad de sus vehículos, aunque la mayoría de los vehículos están muy modificados con respecto a sus especificaciones de producción o están construidos específicamente. Muchos vehículos, como los Land Cruiser, los Range Rover y el Hilux, saldrán de la línea de montaje con modificaciones que se probaron en el rally y llevarán el logotipo de arriba estampado en el extremo del maletero del coche.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061226/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2022/12/Dakar_Rally-Copy.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-26T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
     {
       "id": "rss-mundo-gearheads-roll-into-community-",
       "title": "Los Gearheads llegan a la colecta comunitaria de juguetes en un trineo construido a partir de una ambulancia Ford reconvertida (MIRAR)",
       "summary": "Una empresa de tecnología compró recientemente una destartalada ambulancia Ford F-350 de 1990 y, al estilo de Top Gear, la convirtió en el trineo de Papá Noel.",
-      "fullStory": "Una empresa de tecnología compró recientemente una destartalada ambulancia Ford F-350 de 1990 y, al estilo de Top Gear, la convirtió en el trineo de Papá Noel y luego la usó para recolectar y entregar regalos de Navidad a familias necesitadas.\n\nLease End ayuda a los conductores a tomar grandes decisiones al final del arrendamiento de su automóvil, pero cuando llegó la Navidad decidieron volverse \"un poco locos\".\n\nLa F-350 ya estaba a más de la mitad de una conversión realizada por su propietario anterior en una camioneta camper, una conversión que tuvo que revertirse antes de que pudieran festivizarla.",
+      "fullStory": "Una empresa de tecnología compró recientemente una destartalada ambulancia Ford F-350 de 1990 y, al estilo de Top Gear, la convirtió en el trineo de Papá Noel y luego lo usó para recolectar y entregar regalos de Navidad a familias necesitadas.\n\nLease End ayuda a los conductores a tomar grandes decisiones al final del arrendamiento de su automóvil, pero cuando llegó la Navidad decidieron volverse \"un poco locos\".\n\nLa F-350 ya estaba a más de la mitad de una conversión realizada por su propietario anterior en una camioneta camper, una conversión que tuvo que revertirse antes de que pudieran festivizarla.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -27,8 +104,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-buddhist-kingdom-becomes-48th-",
@@ -80,82 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Paul-McCarthy-courtesy-of-Samuel-Weidenhofer-Nathan-Stafford-GoFundMe.webp",
       "imageSourceType": "official",
       "publishedAt": "2026-12-25T13:00:43.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 25 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 25 de diciembre.",
-      "fullStory": "Hoy hace 250 años, el general George Washington, con un grupo de soldados hambrientos y fríos, se dispuso a cruzar el río Delaware para sorprender a 1.400 soldados británicos en la Guerra Revolucionaria Americana. La desafiante logística y los peligrosos obstáculos no impidieron que Washington derrotara con éxito a los soldados de Hesse dormidos y con resaca en Trenton, Nueva Jersey, a la mañana siguiente. LEER más buenas noticias en Navidad… (1776)\n\nHoy en día, millones de personas celebran la Navidad en todo el mundo, la festividad que conmemora el nacimiento de Jesús de Nazaret en Belén, alrededor del año 1 a.C. Más de un milenio después, St. Francisco de Asís representó uno de los primeros belenes, inspirándose en una visita a Tierra Santa donde le mostraron el lugar tradicional de nacimiento de Jesús. (1223)\n\nLa popularidad de la escena inspiró a comunidades de todos los países católicos a representar pantomimas similares. Los belenes representan el lugar de nacimiento como un establo con animales cerca y una gran estrella en el cielo.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061225/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-25T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-seoul-sees-return-of-eurasian-",
-      "title": "Seúl ve el regreso de las nutrias euroasiáticas después de 30 años de ausencia en el río Han",
-      "summary": "Las personas que caminan junto al río Han ahora también pueden encontrarse con ciervos acuáticos, serpientes, perros mapaches que cazan insectos e incluso grullas en peligro de extinción.",
-      "fullStory": "Un superdepredador ha reclamado su lugar en la cima de la cadena alimentaria en un río lleno de gente en una de las metrópolis más grandes del mundo.\n\nDurante la última década, los científicos de Seúl han registrado el regreso gradual de la nutria de río euroasiática al río Han, con un individuo solitario en 2016 que creció hasta al menos 15 en 2022 y 27 en 2026.\n\nLa recuperación de la extinción localizada del animal en 1986 ha sido consecuencia de décadas de trabajo para restaurar la ribera del río Han, transformando secciones de sus orillas de terraplenes de concreto y terrenos industriales abandonados en corredores más verdes donde la vida silvestre puede encontrar alimento, refugio y espacio para moverse. Es prácticamente el único lugar en el corazón de la ciudad, lejos de las colinas boscosas de los suburbios del norte.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-pair-of-otters-in-the-Han-River-in-Seoul-Image-by-©-hangnamori-via-iNaturalist-CC-BY-NC-4.0.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-24T16:30:59.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-three-inmates-rush-into-burnin",
-      "title": "Tres reclusos se apresuran a entrar en una casa en llamas para rescatar a dos niños y a su abuela",
-      "summary": "Tres reclusos de Kentucky entraron corriendo a una casa en llamas de Russellville, rescataron a un niño de 2 años, a otro de 4 años y a su abuela, y les dieron sus chaquetas a los niños.",
-      "fullStory": "Tres reclusos en su viaje matutino al trabajo vieron humo saliendo de una casa y corrieron hacia adentro. Sacaron a un niño de 2 años, a otro de 4 años y a la abuela de los niños, y luego les dieron sus propias sudaderas a los niños que temblaban.\n\nKevin Dennis, George Ridener y Michael Talley están cumpliendo condena por delitos graves de bajo nivel en el Centro de Detención del Condado de Logan en Russellville, Kentucky y trabajan para el programa de reciclaje del condado. Era el 4 de diciembre, alrededor de las 7:40 a.m. metro. , y se dirigían al trabajo con su supervisor, Tim Pitts, cuando notaron un incendio en Peyton Street, informó el Bowling Green Daily News.\n\n\"Estaba conduciendo y notamos que la casa estaba en llamas. Y creo que Kevin dijo, alto\", dijo Pitts a la estación local WBKO. \"Así que saqué mi teléfono, llamé al 911, salí del camión. Y salieron corriendo por instinto y fueron directos a la puerta\".",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-27.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-24T15:00:26.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-twins-born-at-23-weeks-spend-f",
-      "title": "Gemelos nacidos a las 23 semanas pasan la primera Navidad juntos después de 509 días en la UCIN",
-      "summary": "Nacidos con 23 semanas y 1 libra y 9 onzas cada uno, los gemelos Katy, Case y Cooper, están en casa para pasar Navidad después de los 509 días de Cooper en la UCIN.",
-      "fullStory": "Los gemelos Case y Cooper Brown nacieron cuatro meses antes y pesaron 1 libra y 9 onzas cada uno. Después de una estadía de 509 días en la NICU para Cooper, los hermanos de Katy, Texas, están pasando su primera Navidad juntos bajo el mismo techo con su familia.\n\nLos niños llegaron el 27 de diciembre de 2024, a las 23 semanas y 4 días por cesárea de emergencia, según FOX 26 Houston. Los padres Jason y Heather Brown habían sido admitidos en Memorial Hermann TMC el día de Navidad después de una complicación en el embarazo de alto riesgo de Heather.\n\n\"Nunca se nos pasó por la cabeza que nuestros gemelos nacieran a las 23 semanas, y cuando lo hicieron, no teníamos idea de cómo sería el viaje\", dijo Jason a GNN.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Brown-family-at-home-courtesy-of-Jason-Brown.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-24T13:00:09.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
