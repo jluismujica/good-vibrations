@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T17:34:06.922Z",
+  "lastUpdated": "2026-12-26T02:50:23.096Z",
   "totalCount": 8,
   "categories": {
     "musica": 0,
@@ -10,6 +10,26 @@
     "mundo": 8
   },
   "news": [
+    {
+      "id": "rss-mundo-gearheads-roll-into-community-",
+      "title": "Los Gearheads llegan a la colecta comunitaria de juguetes en un trineo construido a partir de una ambulancia Ford reconvertida (MIRAR)",
+      "summary": "Una empresa de tecnología compró recientemente una destartalada ambulancia Ford F-350 de 1990 y, al estilo de Top Gear, la convirtió en el trineo de Papá Noel.",
+      "fullStory": "Una empresa de tecnología compró recientemente una destartalada ambulancia Ford F-350 de 1990 y, al estilo de Top Gear, la convirtió en el trineo de Papá Noel y luego la usó para recolectar y entregar regalos de Navidad a familias necesitadas.\n\nLease End ayuda a los conductores a tomar grandes decisiones al final del arrendamiento de su automóvil, pero cuando llegó la Navidad decidieron volverse \"un poco locos\".\n\nLa F-350 ya estaba a más de la mitad de una conversión realizada por su propietario anterior en una camioneta camper, una conversión que tuvo que revertirse antes de que pudieran festivizarla.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/screengrab-Lease-End-via-YouTube.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-25T19:00:31.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-mundo-buddhist-kingdom-becomes-48th-",
       "title": "El reino budista se convierte en la nación número 48 en erradicar la malaria",
@@ -27,8 +47,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-17-year-old-sock-kid-collects-",
@@ -80,25 +99,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2021/02/Washington_Crossing_the_Delaware_by_Emanuel_Leutze_MMA-NYC_1851-Copy.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-25T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-green-thumbed-coder-builds-app",
-      "title": "Un codificador de pulgar verde crea una aplicación para localizar árboles antiguos cercanos que \"merece la pena desviarse\"",
-      "summary": "Plantó esta semilla digital en las tiendas de aplicaciones del mundo no hace mucho, pero ya se ha convertido en una sensación.",
-      "fullStory": "Un nuevo pasatiempo está echando raíces en todo el mundo gracias a un diseñador de software al que le encantan los árboles viejos.\n\nAncient Trees es una aplicación que te permite ver qué árboles viejos o extravagantes hay cerca de tu zona y cuáles \"merece la pena desviarse\", como siempre dice el diseñador Hidde Burgmans.\n\nPlantó esta semilla digital en las tiendas de aplicaciones del mundo no hace mucho, pero ya se ha convertido en una especie de sensación, con miles de árboles ya listados por usuarios en docenas de países: 608 en 125 ciudades de EE. UU. solamente.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Harlington-Yew-of-London-credit-Ethan-Doyle-White-CC-BY-SA-4.0.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-24T20:00:59.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
