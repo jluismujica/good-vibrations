@@ -1,15 +1,130 @@
 {
-  "lastUpdated": "2026-12-30T03:21:12.336Z",
+  "lastUpdated": "2026-12-30T22:27:49.824Z",
   "totalCount": 8,
   "categories": {
-    "musica": 0,
-    "ia": 1,
+    "musica": 1,
+    "ia": 0,
     "psicologia": 0,
-    "liderazgo": 1,
+    "liderazgo": 0,
     "chile": 0,
-    "mundo": 6
+    "mundo": 7
   },
   "news": [
+    {
+      "id": "rss-mundo-moving-the-mormon-temple-and-b",
+      "title": "Mover el templo mormón y construir una nueva isla: nuestras cinco hazañas de ingeniería en 2026",
+      "summary": "Desde la construcción de una nueva isla en el Mar del Norte hasta el levantamiento del enorme techo de un estadio a 55 metros de altura, los ingenieros encontraron algunas soluciones notables.",
+      "fullStory": "Desde la construcción de una nueva isla en el Mar del Norte hasta el levantamiento del enorme techo de un estadio a 180 pies de altura, los ingenieros encontraron este año algunas soluciones notables para desafíos de construcción aparentemente imposibles.\n\nEsto incluyó un matrimonio, por primera vez en el mundo, en marzo, de dos formas de infraestructura que se creía completamente imposible de reconciliar.\n\nGNN ya ha informado sobre algunas misiones de ingeniería espeluznantes este año, como el túnel submarino “sumergido” más largo del mundo que comenzó a trabajar para sumergir enormes segmentos de carreteras y túneles ferroviarios de vía estrecha hasta el fondo del Báltico.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-©-SNAPePhoto-released-via-sbp.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T20:00:07.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-runner-prepares-for-365th-char",
+      "title": "Corredor se prepara para la 365ª media maratón benéfica en vísperas de Año Nuevo",
+      "summary": "Mark Allison está llegando al final de 365 medias maratones diarias, recaudando alrededor de $10,300 para un hospicio en memoria de sus padres.",
+      "fullStory": "Mark Allison ha estado corriendo media maratón todos los días desde el 1 de enero, recaudando alrededor de $10,300 para un hospicio en memoria de su familia. Planea completar su carrera número 365 consecutiva en la víspera de Año Nuevo.\n\nAllison, una corredora de resistencia de Bedlington en Northumberland, Inglaterra, es conocida como \"Run Geordie Run\". \"Ha estado corriendo y recaudando fondos durante décadas como una forma de llorar después de perder a tres miembros de su familia en siete años: su padre por cáncer en 1988, su hermano por una hemorragia cerebral en 1990 y su madre, Margery, por cáncer en St Benedict's Hospice en 1995.\n\nLa recaudación de fondos de este año beneficia directamente a St Benedict's Hospice, que brinda atención gratuita al final de la vida a los pacientes y apoyo a sus familias. \"Cada una de estas carreras ha sido para mi mamá y mi papá, y para las familias que cuida St Benedict's Hospice\", dijo Allison a GNN.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T16:46:42.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-rewilding-program-reintroduces",
+      "title": "El programa ReWilding reintroduce el raro gato montés Caracal en el desierto saudita",
+      "summary": "El caracal es visto como el primer paso hacia el regreso de los depredadores más grandes, incluidos el leopardo, el guepardo y el león.",
+      "fullStory": "Los conservacionistas han devuelto a una reserva en Arabia Saudita dos caracales árabes, una especie que no se registraba en el noroeste del país desde los años 90.\n\nEl gato montés de tamaño mediano es también el primer depredador recuperado bajo el programa ReWild Arabia del país, que busca restaurar poblaciones saludables de 23 grandes animales salvajes a escala de paisaje en los desiertos menos implacables del país.\n\nGNN ya ha informado sobre el regreso del avestruz, una vez extendido por la península, pero que había estado ausente durante 100 años, así como del asno salvaje asiático.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T16:30:14.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-deforestation-in-two-of-brazil",
+      "title": "La deforestación en dos de los ecosistemas críticos de Brasil se desacelera al nivel más bajo registrado en 2026",
+      "summary": "Brasil puede recibir el Año Nuevo sabiendo que nunca ha habido un período más alentador para estos dos ecosistemas críticos en los últimos tiempos.",
+      "fullStory": "Brasil ha registrado sus niveles más bajos de deforestación tanto en la selva amazónica como en la vecina sabana del Cerrado desde que comenzó el monitoreo.\n\nLa cuenca del Amazonas perdió solo 1.288 millas cuadradas de bosques entre julio de 2025 y 2026. Eso representa una reducción del 42% con respecto al período de 12 meses anterior y marca un hito importante para los esfuerzos de conservación del país y la tasa más baja de deforestación desde 1988.\n\nLa mejora se extendió también más allá del Amazonas. El Cerrado, una inmensa sabana tropical que bordea la selva tropical, vio caer la deforestación en un 24% a 2.130 millas cuadradas, también su cifra anual más baja registrada.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T14:00:39.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-musica-food-drive-started-at-abandone",
+      "title": "La colecta de alimentos iniciada en un Port-a-Potty abandonado celebra diez años de alimentación comunitaria",
+      "summary": "A medida que su popularidad creció, la familia agregó un contenedor para donaciones y los miembros de la comunidad agregaron más luces a los árboles circundantes.",
+      "fullStory": "Un baño portátil abandonado en Missouri se ha convertido en la improbable estrella de una tradición festiva de recolección de alimentos que ha recolectado más de cinco toneladas de alimentos para personas necesitadas.\n\nConocida como Magic Potty, la atracción celebrará su décima temporada en diciembre de 2026, habiendo pasado de ser un proyecto de decoración de padre e hija a una elaborada exhibición navideña con decenas de miles de luces.\n\nTodo comenzó en 2017, cuando los trabajadores de la construcción abandonaron un baño portátil luego de un proyecto de mejora de la carretera cerca de Blackwell Road y Blue Parkway en Lee's Summit.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T12:30:15.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 30 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 30 de diciembre.",
+      "fullStory": "Hoy hace 161 años nació el autor y poeta Rudyard Kipling. Amado por sus cuentos infantiles, escribió El libro de la selva a los 29 años tras establecerse en Vermont. Ocho años más tarde se convirtió en el premio Nobel de literatura más joven del mundo. Nacido de padres británicos en la India, su novela Kim está llena de una narrativa vívida sobre el país donde creció. LEA su poema Si… (1865)\n\nSe le considera un gran innovador en el arte del cuento, con obras como El hombre que quiso ser rey. Sus poemas incluyen Gunga Din y If. Entre sus citas famosas se incluyen: \"Dios no podía estar en todas partes, y por eso creó a las madres\" y \"Los jardines no se hacen cantando 'Oh, qué hermoso' y sentándose a la sombra\".\n\nSi puedes mantener la cabeza cuando todos a tu alrededor están perdiendo la suya y te culpan a ti, si puedes confiar en ti mismo cuando todos los hombres dudan de ti, pero también ten en cuenta sus dudas; Si puedes esperar y no cansarte esperando, O que te mientan, no mentir, O ser odiado, no cedas al odio, Y sin embargo, no te veas demasiado bien, ni hables demasiado sabio: … (Lea el resto de su poema, Si, en la Poetry Foundation",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061230/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-30T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-man-seeks-to-thank-the-vietnam",
       "title": "Un hombre busca agradecer a los niños vietnamitas que le enviaron tarjetas navideñas a su padre en tiempos de guerra",
@@ -27,8 +142,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-san-francisco-giants-outfielde",
@@ -42,120 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-29T19:00:55.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-new-low-cost-incubators-have-s",
-      "title": "Nuevas incubadoras de bajo costo han salvado a miles de recién nacidos en 37 países",
-      "summary": "Hasta la fecha, ONG, hospitales y redes de salud han distribuido 305 IncuNest en 37 países como Perú, Senegal e India.",
-      "fullStory": "Una nueva incubadora portátil y de bajo costo ha salvado a miles de bebés prematuros en países como India y Senegal desde que se comercializó el diseño hace algunos años.\n\nFue construido específicamente para abordar los tres mayores obstáculos que enfrentan los hospitales de países de ingresos bajos y medianos para obtener una incubadora: costo, uso de energía y portabilidad.\n\nLlamado IncuNest, fue desarrollado por la organización sin fines de lucro Medical Open World bajo el liderazgo de Pablo Sánchez Bergasa, quien se unió al proyecto original en 2017.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/hundreds-of-new-low-cost-incubators-have-saved-thousands-of-newborns-in-37-countries/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/A-bank-of-IncuNests-in-Togo-credit-Medical-Open-World-e1798536153982.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-29T14:00:45.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-liderazgo-they-helped-save-hundreds-of-l",
-      "title": "Ayudaron a salvar cientos de vidas en el ferry que se hundía y fueron los últimos en ser rescatados",
-      "summary": "Poco después de medianoche, el MV Trisha Kerstin 3 tuvo problemas técnicos y de repente se inclinó hacia un lado debido al viento.",
-      "fullStory": "Dos miembros de la guardia costera filipina han sido reconocidos por su \"valentía, liderazgo y determinación excepcionales\" al liderar la respuesta de evacuación de un ferry en el que estaban estacionados y que se hundió después del anochecer.\n\nPoco después de medianoche, el MV Trisha Kerstin 3 tuvo problemas técnicos y de repente se inclinó hacia un lado debido al viento y empezó a llenarse de agua.\n\nLos marineros de segunda clase Nick-Nick Udasan e Ian Glenn Morfe entraron en acción, yendo de cabina en cabina despertando a los pasajeros, distribuyendo chalecos salvavidas y dirigiendo a todos a las zonas más seguras del ferry y a los botes salvavidas.",
-      "whyGoodNews": "Demuestra que la confianza, la empatía y la comunicación abierta son las herramientas más eficaces para inspirar y liderar equipos humanos.",
-      "category": "liderazgo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-IMO-retrieved-from-Flickr-CC-2.0.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-29T12:30:13.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "LIDERAZGO",
-        "EQUIPOS"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 29 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 29 de diciembre.",
-      "fullStory": "Hoy hace 96 años, Fred P. Newton se convirtió en la primera persona en nadar a lo largo del imponente río Mississippi. La natación de 1.826 millas rompió el récord de ser la más larga jamás realizada. Le llevó unos seis meses terminar su viaje desde Ford Dam, cerca de Minneapolis, Minnesota, hasta Nueva Orleans. El vendedor de la época de la Depresión de Clinton, Oklahoma, estuvo en el agua durante 742 horas y protegió su cuerpo del frío con una capa de grasa para ejes. LEER más de este día… (1930)\n\nHoy hace 93 años, Fred Astaire y Ginger Rogers aparecieron en su primera producción juntos cuando Flying Down to Rio debutó en los cines de la ciudad de Nueva York. La famosa pareja de baile haría otras 9 apariciones cinematográficas en la pantalla grande, uno al lado del otro, con un total de 33 números de baile diferentes. En Flying Down to Rio, bailaron al ritmo de Carioca, nominado al Oscar, una mezcla de samba, rumba y foxtrot que se convirtió en un estándar del jazz latino.\n\nA pesar de no haber sido elegido como actor principal, Astaire fue aclamado y afirmó que \"es claramente simpático en la pantalla, el micrófono es amable con su voz y como bailarín es único en su clase\".",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061229/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Fred-Newton-swimmer-fair-use.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-29T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-ia-new-commercial-ct-scanner-desi",
-      "title": "El nuevo diseño de escáner CT comercial reduce la exposición del paciente a la radiación en un 90%",
-      "summary": "Los hospitales chinos han comenzado el uso comercial de escáneres CT con conteo de fotones, una forma sustancialmente mejorada de la tecnología que reduce la exposición a la radiación del paciente hasta en un 90%. Desarrollado por Neusoft Medical Systems después de una década de I+D, los hospitales del extremo norte y sureste de China recibieron el nuevo generador de imágenes médicas. […]",
-      "fullStory": "Los hospitales chinos han comenzado el uso comercial de escáneres CT con conteo de fotones, una forma sustancialmente mejorada de la tecnología que reduce la exposición a la radiación del paciente hasta en un 90%.\n\nDesarrollado por Neusoft Medical Systems después de una década de I+D, los hospitales del extremo norte y sureste de China recibieron el nuevo generador de imágenes médicas después de que recibiera la aprobación clínica de los reguladores estatales el año pasado.\n\nLlamado NeuViz P10, es el primer escáner CT con conteo de fotones desarrollado en China, que según los medios regionales chinos convirtió al país en el tercero del mundo en desarrollar esta tecnología de forma independiente.",
-      "whyGoodNews": "Muestra cómo la innovación científica y el ingenio humano colaboran para resolver desafíos ambientales y sociales concretos.",
-      "category": "ia",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/new-commercial-ct-scanner-design-cuts-patient-radiation-exposure-by-90/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-photon-counting-CT-machine-can-reveal.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-28T20:30:32.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "INNOVACIÓN",
-        "CIENCIA"
-      ]
-    },
-    {
-      "id": "rss-mundo-volunteering-in-america-surges",
-      "title": "El voluntariado en Estados Unidos aumenta a la tasa más alta registrada según un estudio de dos años",
-      "summary": "En conjunto, la fuerza laboral voluntaria de Estados Unidos contribuyó con 5,5 mil millones de horas de servicio, con un valor económico estimado de $198. 1 mil millones.",
-      "fullStory": "Al compilar una encuesta de dos años, los investigadores encontraron que 83,8 millones de estadounidenses se ofrecieron como voluntarios a través de una organización en 2025, el año más fuerte para el voluntariado formal en la historia registrada del país.\n\nCasi 1 de cada 3 estadounidenses dio su tiempo para ayudar a otros, ya sea en bancos de alimentos, escuelas, hospitales, refugios o en las innumerables organizaciones locales que dependen de voluntarios para mantener sus puertas abiertas.\n\nJuntos aportaron 5.500 millones de horas de servicio, con un valor económico estimado de 198 dólares. 1 mil millones.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/volunteer-volunteering-credit-unsplash.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-28T16:30:32.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-woman-and-her-dog-rescued-by-n",
-      "title": "Mujer y su perro rescatados por un vecino después de ser atacados por coyotes",
-      "summary": "\"Yo podría haber sido Jack el Destripador y ella estaba entrando\", dijo el automovilista que salvó a una mujer y a su perro de un inminente ataque de coyote.",
-      "fullStory": "\"Yo podría haber sido Jack el Destripador y ella estaba entrando\", dijo el automovilista que salvó a una mujer y a su perro de un inminente ataque de coyote.\n\nUn suburbio del estado de Washington fue el escenario de lo que podría haber sido una tragedia roja con garras y dientes, cuando una de las vecinas de Rose Adams se encontró sola, rodeada de coyotes.\n\nAdams había llegado a casa de la tienda alrededor de las 9 p.m. metro. cuando escuchó los aullidos de los cánidos salvajes mezclados con gritos de mujer. Al regresar a su automóvil, Adams condujo por la carretera de su vecindario de Kirkland en dirección al sonido.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-30.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-28T14:00:08.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
