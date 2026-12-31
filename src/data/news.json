@@ -1,15 +1,111 @@
 {
-  "lastUpdated": "2026-12-31T03:31:07.268Z",
+  "lastUpdated": "2026-12-31T18:32:17.226Z",
   "totalCount": 8,
   "categories": {
-    "musica": 1,
+    "musica": 0,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 7
+    "mundo": 8
   },
   "news": [
+    {
+      "id": "rss-mundo-private-landowners-in-south-af",
+      "title": "Los propietarios privados de tierras en el “Reino de las Flores” de Sudáfrica ofrecen voluntariamente sus propiedades para la conservación",
+      "summary": "Entre abril y diciembre se establecieron más de 18.000 acres de nuevas reservas, todas ellas tierras privadas.",
+      "fullStory": "Este año, los propietarios privados comprometieron voluntariamente sus propiedades para ayudar a crear un nuevo conjunto de áreas protegidas en uno de los lugares más bellos de África, donde el 70% de sus aproximadamente 9.500 especies de plantas no se encuentran en ningún otro lugar de la Tierra.\n\nLos científicos lo llaman \"Reino Floral\", un lugar donde cada año millones de flores silvestres cubren los pastizales costeros creando uno de los eventos de floración masiva más espectaculares del planeta.\n\nLa Región Floral del Cabo Occidental es la más pequeña de los 6 Reinos Florales, pero si se mide por tamaño es, con diferencia, la más diversa. Es uno de los lugares con mayor diversidad botánica del mundo según la UNESCO, que lo inscribió como Patrimonio Natural en 2004.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Countryside-in-Sewejaarskop-Nature-Reserve-part-of-the-Western-Cape-Floral-Region-credit-CapeNature-released.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-31T16:30:19.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-mundo-trees-are-absorbing-25-more-ca",
+      "title": "Los árboles están absorbiendo un 25% más de carbono ahora que hace un siglo, según muestra un análisis de 100 años",
+      "summary": "Los hallazgos hacen que el crecimiento y la preservación de los bosques sean aún más importantes para contrarrestar el aumento de los niveles de CO2.",
+      "fullStory": "Desde 1901, las especies de árboles de todo el mundo se han vuelto notablemente más eficientes en la realización de la fotosíntesis, el proceso mediante el cual el dióxido de carbono se absorbe a través de las hojas de una planta.\n\nAl medir más de 100 años de datos sobre anillos de árboles en 144 especies de árboles de 500 bosques diferentes de todo el mundo, un equipo internacional de investigadores ha determinado que los bosques absorben un 25% más de CO2 que a principios del siglo XIX.\n\nLos hallazgos hacen que el crecimiento y la preservación de los bosques sean aún más importantes para contrarrestar el aumento de los niveles de CO2.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Tree-rings-photo-by-Andrew-Merschel-OSU.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-31T14:00:15.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-lost-in-the-woods-a-hansel-and",
+      "title": "Perdido en el bosque, un rastro de perritos calientes de Hansel y Gretel trajo a casa al amado perro de una mujer",
+      "summary": "El perro perdido de una mujer capturó los corazones de sus rescatistas después de una búsqueda inútil de tres semanas en la que jugó a romper hogares entre una familia de coyotes.",
+      "fullStory": "El perro perdido de una mujer en los Adirondacks capturó los corazones de sus rescatistas después de una búsqueda inútil de tres semanas en la que jugó a romper hogares entre una familia de coyotes.\n\nTucker simplemente tiene eso: una mirada a los tiernos ojos de esta mezcla de border collie y labrador negro es todo lo que necesitas, ya seas un hombre o un canino.\n\nEl 11 de octubre, Tucker estaba haciendo lo que más amaba: caminar con su dueño Sam Talbot. Un veterano de 20 cumbres en la escarpada cordillera de Nueva York, estaban descansando en el sendero cuando algo llamó la atención de Tucker y salió corriendo hacia el bosque.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-31T12:30:33.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-the-year-people-showed-up-10-s",
+      "title": "El año en que apareció la gente: 10 historias de bondad de 2026",
+      "summary": "Estas 10 historias de bondad del año 2026 muestran a ayudantes comunes y donantes famosos que se presentan ante extraños, desde camas para niños hasta el deseo de un adolescente.",
+      "fullStory": "En 2026, la gente se presentó ante los demás en un centro de convenciones abarrotado, en una carretera nevada y frente a las puertas de la prisión. Estas 10 historias de bondad, entre las más populares del año en Good News Network, muestran a ayudantes comunes y donantes famosos que mejoran la vida de los demás.\n\nEn abril, los voluntarios se reunieron en Charlotte, Carolina del Norte, para un esfuerzo de 24 horas para construir camas para niños que no tenían ninguna. Unas 6.500 personas trabajaron en las líneas de montaje, transformando la madera en 10.027 camas. Las camas terminadas se enviaron a familias en 36 estados a través de Sleep in Heavenly Peace, que dice que más de 140.000 estadounidenses Los niños esperan una cama. “Estoy pensando en mis propios hijos”, dijo Jenna Restrepo, gerente de producto de Lowe's. \"Soy muy afortunada de poder ponerlos en sus propias camas. Espero que todos los niños se sientan tan seguros y cómodos como el mío\".\n\nCientos de estudiantes de Nueva Jersey reunieron más de 250,000 libras de alimentos para el Desafío de colecta de alimentos de 100 yardas, ahora en su segundo año y dirigido por la organización sin fines de lucro Dermer Dreams. Bolsas amarillas de donación cubrieron el campo de fútbol de Howell High School en lo que se convirtió en la campaña más grande del grupo hasta el momento. Luego, los jugadores del equipo de fútbol de la escuela ayudaron a cargar los alimentos, que se enviaron a 30 bancos de alimentos. \"Estos estudiantes hicieron más que recolectar alimentos: unieron comunidades y demostraron el poder de trabajar juntos\", dijo Dan Dermer, cofundador de Dermer Dreams.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Credit-Dulce-Panebra-Pexels-.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-31T11:30:11.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-mundo-good-news-in-history-december-",
+      "title": "Buenas noticias en la historia, 31 de diciembre",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 31 de diciembre.",
+      "fullStory": "Hoy hace 32 años ocurrió algo extraño, que no es exactamente una buena noticia, pero ciertamente hará que una persona piense \"eh\". En Kiribati, la nación insular del Pacífico Sur, el 31 de diciembre de 1994 se omitió por completo como parte de una reorganización de las islas oceánicas según los husos horarios. Las Islas Fénix y las Islas Línea de la república archipelágica tuvieron sus horas adelantadas, lo que sin darse cuenta provocó que sus calendarios indicaran el 1 de enero. LEER más sobre esta tonta ocasión… (1994)\n\nLas islas de la Línea Sur están ubicadas al sur de Hawái en UTC +14:00, la zona más cercana a cualquier lengua de tierra del lado nocturno de la Línea Internacional de Cambio de Fecha. Como tales, son los primeros en ver el Año Nuevo. Sin embargo, en 1994, para configurar mejor las islas y la línea de fecha, las Islas de Línea se movieron repentinamente de UTC -11:00 (en línea con la Polinesia Francesa y el lado matutino del IDL) a UTC +14:00, lo que tuvo el efecto de enviar las islas del 30 de diciembre al 1 de enero.\n\nLas Islas Fénix de Kiribati experimentaron un salto similar y eliminaron la necesidad de realizar una cuenta regresiva hasta la medianoche.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events061231/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Time-Zones-of-the-World.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2026-12-31T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
     {
       "id": "rss-mundo-moving-the-mormon-temple-and-b",
       "title": "Mover el templo mormón y construir una nueva isla: nuestras cinco hazañas de ingeniería en 2026",
@@ -27,8 +123,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-runner-prepares-for-365th-char",
@@ -61,101 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-30T16:30:14.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-deforestation-in-two-of-brazil",
-      "title": "La deforestación en dos de los ecosistemas críticos de Brasil se desacelera al nivel más bajo registrado en 2026",
-      "summary": "Brasil puede recibir el Año Nuevo sabiendo que nunca ha habido un período más alentador para estos dos ecosistemas críticos en los últimos tiempos.",
-      "fullStory": "Brasil ha registrado sus niveles más bajos de deforestación tanto en la selva amazónica como en la vecina sabana del Cerrado desde que comenzó el monitoreo.\n\nLa cuenca del Amazonas perdió solo 1.288 millas cuadradas de bosques entre julio de 2025 y 2026. Eso representa una reducción del 42% con respecto al período de 12 meses anterior y marca un hito importante para los esfuerzos de conservación del país y la tasa más baja de deforestación desde 1988.\n\nLa mejora se extendió también más allá del Amazonas. El Cerrado, una inmensa sabana tropical que bordea la selva tropical, vio caer la deforestación en un 24% a 2.130 millas cuadradas, también su cifra anual más baja registrada.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/record-low-deforestation-in-2026-seen-in-not-just-the-amazon-but-another-critical-ecosystem/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/The-Amazon-rainforest-near-Manaus-credit-Neil-Palmer-CIAT-CC-2.0.-via-Flickr.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T14:00:39.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-musica-food-drive-started-at-abandone",
-      "title": "La colecta de alimentos iniciada en un Port-a-Potty abandonado celebra diez años de alimentación comunitaria",
-      "summary": "A medida que su popularidad creció, la familia agregó un contenedor para donaciones y los miembros de la comunidad agregaron más luces a los árboles circundantes.",
-      "fullStory": "Un baño portátil abandonado en Missouri se ha convertido en la improbable estrella de una tradición festiva de recolección de alimentos que ha recolectado más de cinco toneladas de alimentos para personas necesitadas.\n\nConocida como Magic Potty, la atracción celebrará su décima temporada en diciembre de 2026, habiendo pasado de ser un proyecto de decoración de padre e hija a una elaborada exhibición navideña con decenas de miles de luces.\n\nTodo comenzó en 2017, cuando los trabajadores de la construcción abandonaron un baño portátil luego de un proyecto de mejora de la carretera cerca de Blackwell Road y Blue Parkway en Lee's Summit.",
-      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
-      "category": "musica",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T12:30:15.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "MÚSICA",
-        "CULTURA"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 30 de diciembre",
-      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 30 de diciembre.",
-      "fullStory": "Hoy hace 161 años nació el autor y poeta Rudyard Kipling. Amado por sus cuentos infantiles, escribió El libro de la selva a los 29 años tras establecerse en Vermont. Ocho años más tarde se convirtió en el premio Nobel de literatura más joven del mundo. Nacido de padres británicos en la India, su novela Kim está llena de una narrativa vívida sobre el país donde creció. LEA su poema Si… (1865)\n\nSe le considera un gran innovador en el arte del cuento, con obras como El hombre que quiso ser rey. Sus poemas incluyen Gunga Din y If. Entre sus citas famosas se incluyen: \"Dios no podía estar en todas partes, y por eso creó a las madres\" y \"Los jardines no se hacen cantando 'Oh, qué hermoso' y sentándose a la sombra\".\n\nSi puedes mantener la cabeza cuando todos a tu alrededor están perdiendo la suya y te culpan a ti, si puedes confiar en ti mismo cuando todos los hombres dudan de ti, pero también ten en cuenta sus dudas; Si puedes esperar y no cansarte esperando, O que te mientan, no mentir, O ser odiado, no cedas al odio, Y sin embargo, no te veas demasiado bien, ni hables demasiado sabio: … (Lea el resto de su poema, Si, en la Poetry Foundation",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061230/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2014/12/Rudyard_Kipling_portrait.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-man-seeks-to-thank-the-vietnam",
-      "title": "Un hombre busca agradecer a los niños vietnamitas que le enviaron tarjetas navideñas a su padre en tiempos de guerra",
-      "summary": "\"Siempre pensé en [las tarjetas] como cosas brillantes, pero luego me di cuenta de que escribían a qué escuela iban\", dijo Jacobson a GNN.",
-      "fullStory": "El hijo de un veterano de la guerra de Vietnam está buscando a los autores de una colección de tarjetas navideñas que unas colegialas vietnamitas enviaron por correo a su padre en 1966.\n\nA pesar de 60 años, un océano, la niebla de la guerra y una barrera lingüística bastante significativa que separa a Dave Jacobson y los escritores de tarjetas de una escuela cristiana para niñas en Huế, su búsqueda lo ha llevado mucho más cerca de casa de lo que podría haber imaginado al principio.\n\n\"Siempre pensé en [las tarjetas] como cosas brillantes, pero luego me di cuenta de que escribían a qué escuela iban\", dijo Jacobson a GNN, y agregó que decidió buscar la escuela.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/man-seeks-to-thank-the-vietnamese-kids-who-mailed-his-father-wartime-christmas-cards/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/supplied-to-GNN-by-fireswepttrail.org_-1.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-29T19:32:17.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-san-francisco-giants-outfielde",
-      "title": "El jardinero de los Gigantes de San Francisco convierte los hits de 2026 en apoyo para niños con discapacidades",
-      "summary": "Jung Hoo Lee convirtió sus 149 hits para los Gigantes de San Francisco en aproximadamente $18,600 para niños con discapacidades en Corea del Sur.",
-      "fullStory": "El jardinero de los Gigantes de San Francisco, Jung Hoo Lee, tuvo 149 hits la temporada pasada y cada uno significó mucho más que un viaje alrededor del diamante. Después de cumplir su promesa de una donación por cada una de sus carreras, más un regalo adicional, un centro de rehabilitación de Corea del Sur que ayuda a niños con discapacidades recibió más de 18.000 dólares.\n\nLa promesa del joven de 28 años marca el décimo aniversario de la inauguración del Hospital de Rehabilitación Infantil Nexon de la Fundación Purme en Seúl, informó Dong-A Ilbo. El hospital, construido con donaciones de unos 10.000 ciudadanos y más de 500 empresas, ofrece ejercicio intensivo y terapia robótica para niños con discapacidad. Ha entregado aproximadamente 1. 8 millones de tratamientos desde abril de 2016, según Medifonews.\n\nLee prometió alrededor de $75 dólares por cada golpe de temporada regular cuando anunció el plan en marzo. La Fundación Purme también lanzó una campaña pública de recaudación de fondos con Naver Happybean, que prometió alrededor de 750 dólares por cada uno de sus jonrones, informó la Agencia de Noticias Yonhap.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/jung-hoo-lee-donation-children-purme-foundation/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Lee-Jeong-Hoo-Credit-Trainholic-CC-BY-SA-3.0-.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-29T19:00:55.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
