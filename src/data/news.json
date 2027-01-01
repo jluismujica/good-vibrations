@@ -1,15 +1,92 @@
 {
-  "lastUpdated": "2027-01-01T03:39:53.897Z",
+  "lastUpdated": "2027-01-01T18:48:05.035Z",
   "totalCount": 8,
   "categories": {
-    "musica": 0,
+    "musica": 3,
     "ia": 0,
     "psicologia": 0,
     "liderazgo": 0,
     "chile": 0,
-    "mundo": 8
+    "mundo": 5
   },
   "news": [
+    {
+      "id": "rss-musica-evanescence-raises-more-than-5",
+      "title": "Evanescent recauda más de 500.000 dólares para organizaciones benéficas con su gira 2026",
+      "summary": "Evanescent y sus fans recaudaron más de 500.000 dólares para cuatro organizaciones benéficas en la gira de 2026 de la banda, con una donación de cada entrada al concierto.",
+      "fullStory": "Evanescent y sus fanáticos recaudaron más de $500,000 en la gira de 2026, y una donación de cada entrada al concierto se destinó a personas que enfrentan enfermedades graves y emergencias humanitarias.\n\nLa banda de rock ganadora del Grammy, encabezada por la cantante Amy Lee, anunció el total y agradeció a sus fans en X. \"Estamos más que agradecidos de que tanta gente haya venido a celebrar la música con nosotros y de que podamos impulsar ese amor para ayudar a las personas necesitadas a través de nuestra asociación con PLUS1\", escribió la banda.\n\nPLUS1 es una organización sin fines de lucro que ayuda a los artistas a dirigir dinero y atención a causas benéficas. Según el acuerdo, 1 dólar de cada boleto estadounidense se destinó a organizaciones benéficas, y los boletos vendidos en el Reino Unido y Europa contribuyeron con una cantidad similar, hasta aproximadamente 1 dólar. 28.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/evanescence-raises-500000-charity-2026-tour/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Evanescence-credit-Andreas-Lawen-CC-BY-SA-4.0.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2027-01-01T17:30:40.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ],
+      "featured": true
+    },
+    {
+      "id": "rss-musica-teaching-himself-passionate-te",
+      "title": "Enseñándose a sí mismo, un adolescente apasionado lidera el esfuerzo para reparar el órgano de la iglesia de 136 años de antigüedad de la ciudad",
+      "summary": "Después de que él y un artesano local finalmente lo volvieran a poner en funcionamiento, Botea tuvo el honor de tocarlo por primera vez el domingo.",
+      "fullStory": "Un estudiante de 16 años ayudó a revivir un órgano de iglesia de 136 años, devolviendo la música a una congregación de Tennessee que había pasado años sin escucharla durante los servicios.\n\nDominic Botea no estaba jugueteando en las entrañas del órgano roto de la Iglesia Metodista Unida Bell Buckle porque lo contrataron para arreglarlo, sino porque se había enamorado de los grandes instrumentos y había aprendido a tocarlos por sí mismo.\n\nDespués de que él y un artesano local finalmente lo volvieran a poner en funcionamiento, Botea tuvo el honor de tocarlo por primera vez durante un servicio dominical. El sonido hizo llorar a varios miembros de la congregación, informó por primera vez el Tennessean.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/church-organ-piano-player-music-unsplash-e1798795834945.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2027-01-01T14:00:39.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
+    {
+      "id": "rss-mundo-middle-school-s-mini-sailboat-",
+      "title": "El proyecto de minivelero de la escuela secundaria 'Mr. Boat-Jangles completa un viaje de 197 días y aterriza en Inglaterra",
+      "summary": "Una familia londinense se sorprendió al encontrar lo que parecía un barco en miniatura mientras caminaban por la playa de Cornwall.",
+      "fullStory": "Una familia londinense se sorprendió al encontrar lo que parecía un barco en miniatura mientras caminaban por la playa de Cornwall.\n\nAl examinar la plataforma, encontraron información de contacto que los puso en contacto con una escuela secundaria de Carolina del Norte llamada Newport.\n\nSus estudiantes construyeron la mini nave, llamada Mr. Boat-Jangles, y la enviaron a hacerles amigos al otro lado del charco a través de una organización sin fines de lucro llamada Educational Passages.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2027-01-01T12:00:17.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ]
+    },
+    {
+      "id": "rss-musica-good-news-in-history-january-1",
+      "title": "Buenas noticias en la historia, 1 de enero",
+      "summary": "Esta columna diaria en GNN. org presenta todas las buenas noticias, aniversarios y cumpleaños destacados de este día de la historia: el 1 de enero.",
+      "fullStory": "Hoy hace 126 años nació la Federación de Australia. La Constitución de Australia entró en vigor, uniendo las seis colonias de Queensland, Nueva Gales del Sur, Victoria, Tasmania, Australia del Sur y Australia Occidental bajo un solo gobierno federal. La idea de ser \"australiano\" se había celebrado en canciones y poemas durante décadas; Finalmente, un espectáculo de fuegos artificiales en Sydney marcó el logro político con un cartel que decía 'Un pueblo, un destino'. ’ LEER más… (1901)\n\nA medida que las seis colonias se inspiraron en otras federaciones que habían surgido en todo el mundo, como Estados Unidos y Canadá, su lema se convirtió en “una nación para un continente y un continente para una nación”.\n\nCada uno de los estados mantuvo sus sistemas de gobierno y legislaturas, pero querían un gobierno federal que fuera responsable de los asuntos concernientes a toda la nación. Sir Henry Parkes, el instrumental y persuasivo primer ministro de la colonia de Nueva Gales del Sur, defensor de un sistema ferroviario nacional, era conocido como el “padre de la Federación”, aunque murió antes de que se materializara.",
+      "whyGoodNews": "Celebra el poder unificador de la música y el arte para conectar personas, sanar heridas y despertar emociones profundas.",
+      "category": "musica",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/events070101/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2020/01/Edmund-Barton-federation-of-Australia-1901-pubdomain.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2027-01-01T08:00:00.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "MÚSICA",
+        "CULTURA"
+      ]
+    },
     {
       "id": "rss-mundo-private-landowners-in-south-af",
       "title": "Los propietarios privados de tierras en el “Reino de las Flores” de Sudáfrica ofrecen voluntariamente sus propiedades para la conservación",
@@ -27,8 +104,7 @@
       "tags": [
         "PLANETA",
         "SOLIDARIDAD"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-mundo-trees-are-absorbing-25-more-ca",
@@ -72,7 +148,7 @@
       "id": "rss-mundo-the-year-people-showed-up-10-s",
       "title": "El año en que apareció la gente: 10 historias de bondad de 2026",
       "summary": "Estas 10 historias de bondad del año 2026 muestran a ayudantes comunes y donantes famosos que se presentan ante extraños, desde camas para niños hasta el deseo de un adolescente.",
-      "fullStory": "En 2026, la gente se presentó ante los demás en un centro de convenciones abarrotado, en una carretera nevada y frente a las puertas de la prisión. Estas 10 historias de bondad, entre las más populares del año en Good News Network, muestran a ayudantes comunes y donantes famosos que mejoran la vida de los demás.\n\nEn abril, los voluntarios se reunieron en Charlotte, Carolina del Norte, para un esfuerzo de 24 horas para construir camas para niños que no tenían ninguna. Unas 6.500 personas trabajaron en líneas de montaje, transformando la madera en 10.027 camas. Las camas terminadas se enviaron a familias en 36 estados a través de Sleep in Heavenly Peace, que dice que más de 140.000 estadounidenses Los niños esperan una cama. \"Estoy pensando en mis propios hijos\", dijo la gerente de producto de Lowe's, Jenna Restrepo. \"Soy muy afortunada de poder ponerlos en sus propias camas. Espero que todos los niños se sientan tan seguros y cómodos como el mío\".\n\nCientos de estudiantes de Nueva Jersey reunieron más de 250,000 libras de alimentos para el Desafío de colecta de alimentos de 100 yardas, ahora en su segundo año y dirigido por la organización sin fines de lucro Dermer Dreams. Bolsas amarillas de donación cubrieron el campo de fútbol de Howell High School en lo que se convirtió en la campaña más grande del grupo hasta el momento. Luego, los jugadores del equipo de fútbol de la escuela ayudaron a cargar los alimentos, que se enviaron a 30 bancos de alimentos. \"Estos estudiantes hicieron más que recolectar alimentos: unieron comunidades y demostraron el poder de trabajar juntos\", dijo Dan Dermer, cofundador de Dermer Dreams.",
+      "fullStory": "En 2026, la gente se presentó ante los demás en un centro de convenciones abarrotado, en una carretera nevada y frente a las puertas de la prisión. Estas 10 historias de bondad, entre las más populares del año en Good News Network, muestran a ayudantes comunes y donantes famosos que mejoran la vida de los demás.\n\nEn abril, los voluntarios se reunieron en Charlotte, Carolina del Norte, para un esfuerzo de 24 horas para construir camas para niños que no tenían ninguna. Unas 6.500 personas trabajaron en las líneas de montaje, transformando la madera en 10.027 camas. Las camas terminadas se enviaron a familias en 36 estados a través de Sleep in Heavenly Peace, que dice que más de 140.000 estadounidenses Los niños esperan una cama. “Estoy pensando en mis propios hijos”, dijo Jenna Restrepo, gerente de producto de Lowe's. \"Soy muy afortunada de poder ponerlos en sus propias camas. Espero que todos los niños se sientan tan seguros y cómodos como el mío\".\n\nCientos de estudiantes de Nueva Jersey reunieron más de 250,000 libras de alimentos para el Desafío de colecta de alimentos de 100 yardas, ahora en su segundo año y dirigido por la organización sin fines de lucro Dermer Dreams. Bolsas amarillas de donación cubrieron el campo de fútbol de Howell High School en lo que se convirtió en la campaña más grande del grupo hasta el momento. Luego, los jugadores del equipo de fútbol de la escuela ayudaron a cargar los alimentos, que se enviaron a 30 bancos de alimentos. \"Estos estudiantes hicieron más que recolectar alimentos: unieron comunidades y demostraron el poder de trabajar juntos\", dijo Dan Dermer, cofundador de Dermer Dreams.",
       "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
       "category": "mundo",
       "sourceName": "Good News Network",
@@ -80,82 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Credit-Dulce-Panebra-Pexels-.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-31T11:30:11.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-good-news-in-history-december-",
-      "title": "Buenas noticias en la historia, 31 de diciembre",
-      "summary": "Esta columna diaria de GNN.org presenta todas las buenas noticias, los aniversarios y los cumpleaños destacados de este día en la historia: 31 de diciembre.",
-      "fullStory": "Hoy hace 32 años ocurrió algo extraño, que no es exactamente una buena noticia, pero ciertamente hará que una persona piense \"eh\". En Kiribati, la nación insular del Pacífico Sur, el 31 de diciembre de 1994 se omitió por completo como parte de una reorganización de las islas oceánicas según los husos horarios. Las Islas Fénix y las Islas Línea de la república archipelágica tuvieron sus horas adelantadas, lo que sin darse cuenta provocó que sus calendarios indicaran el 1 de enero. LEER más sobre esta tonta ocasión… (1994)\n\nLas islas de la Línea Sur están ubicadas al sur de Hawái en UTC +14:00, la zona más cercana a cualquier lengua de tierra del lado nocturno de la Línea Internacional de Cambio de Fecha. Como tal, son los primeros en ver el Año Nuevo. Sin embargo, en 1994, para configurar mejor las islas y la línea de fecha, las Islas de Línea se trasladaron repentinamente de UTC -11:00 (en línea con la Polinesia Francesa y el lado matutino del IDL) a UTC +14:00, lo que tuvo el efecto de enviar las islas del 30 de diciembre al 1 de enero.\n\nLas Islas Fénix de Kiribati experimentaron un salto similar y eliminaron la necesidad de realizar una cuenta regresiva hasta la medianoche.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/events061231/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2024/12/Time-Zones-of-the-World.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-31T08:00:00.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-moving-the-mormon-temple-and-b",
-      "title": "Mover el templo mormón y construir una nueva isla: nuestras cinco hazañas de ingeniería en 2026",
-      "summary": "Desde la construcción de una nueva isla en el Mar del Norte hasta el levantamiento del enorme techo de un estadio a 55 metros de altura, los ingenieros encontraron algunas soluciones notables.",
-      "fullStory": "Desde la construcción de una nueva isla en el Mar del Norte hasta el levantamiento del enorme techo de un estadio a 180 pies de altura, los ingenieros encontraron este año algunas soluciones notables para desafíos de construcción aparentemente imposibles.\n\nEsto incluyó un matrimonio, por primera vez en el mundo, en marzo, de dos formas de infraestructura que se creía completamente imposible de reconciliar.\n\nGNN ya ha informado sobre algunas misiones de ingeniería espeluznantes este año, como el túnel submarino “sumergido” más largo del mundo que comenzó a trabajar para sumergir enormes segmentos de carreteras y túneles ferroviarios de vía estrecha hasta el fondo del Báltico.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-©-SNAPePhoto-released-via-sbp.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T20:00:07.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-runner-prepares-for-365th-char",
-      "title": "Corredor se prepara para la 365ª media maratón benéfica en vísperas de Año Nuevo",
-      "summary": "Mark Allison está llegando al final de 365 medias maratones diarias, recaudando alrededor de $10,300 para un hospicio en memoria de sus padres.",
-      "fullStory": "Mark Allison ha estado corriendo media maratón todos los días desde el 1 de enero, recaudando alrededor de $10,300 para un hospicio en memoria de su familia. Planea completar su carrera número 365 consecutiva en la víspera de Año Nuevo.\n\nAllison, una corredora de resistencia de Bedlington en Northumberland, Inglaterra, es conocida como \"Run Geordie Run\". \"Ha estado corriendo y recaudando fondos durante décadas como una forma de llorar después de perder a tres miembros de su familia en siete años: su padre por cáncer en 1988, su hermano por una hemorragia cerebral en 1990 y su madre, Margery, por cáncer en St Benedict's Hospice en 1995.\n\nLa recaudación de fondos de este año beneficia directamente a St Benedict's Hospice, que brinda atención gratuita al final de la vida a los pacientes y apoyo a sus familias. \"Cada una de estas carreras ha sido para mi mamá y mi papá, y para las familias que cuida St Benedict's Hospice\", dijo Allison a GNN.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T16:46:42.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-rewilding-program-reintroduces",
-      "title": "El programa ReWilding reintroduce el raro gato montés Caracal en el desierto saudí",
-      "summary": "El caracal es visto como el primer paso hacia el regreso de los depredadores más grandes, incluidos el leopardo, el guepardo y el león.",
-      "fullStory": "Los conservacionistas han devuelto a una reserva en Arabia Saudita dos caracales árabes, una especie que no se registraba en el noroeste del país desde los años 90.\n\nEl gato montés de tamaño mediano es también el primer depredador recuperado bajo el programa ReWild Arabia del país, que busca restaurar poblaciones saludables de 23 grandes animales salvajes a escala de paisaje en los desiertos menos implacables del país.\n\nGNN ya ha informado sobre el regreso del avestruz, una vez extendido por la península, pero que había estado ausente durante 100 años, así como del asno salvaje asiático.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-30T16:30:14.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
