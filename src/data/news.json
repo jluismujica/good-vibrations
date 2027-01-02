@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T18:48:05.035Z",
+  "lastUpdated": "2027-01-02T03:14:00.688Z",
   "totalCount": 8,
   "categories": {
     "musica": 3,
@@ -10,6 +10,26 @@
     "mundo": 5
   },
   "news": [
+    {
+      "id": "rss-mundo-these-little-balls-of-fur-and-",
+      "title": "Estas pequeñas bolas de pelo y furia se reproducen en Inglaterra por primera vez en un siglo",
+      "summary": "Los gatos monteses europeos se han criado en la campiña inglesa por primera vez en más de un siglo y han producido gatitos en Somerset.",
+      "fullStory": "Los gatos monteses europeos se han reproducido en la campiña inglesa por primera vez en más de un siglo, y han producido gatitos en Somerset después de que el año pasado se liberaran 36 animales en los bosques locales.\n\nLos gatos jóvenes fueron detectados por cámaras de seguimiento en el bosque de Selwood, donde la población parece estar prosperando y propagándose de forma natural.\n\nDesde que comenzaron las liberaciones a finales de 2025, los animales se han expandido por el sur de Somerset, y también se han reportado avistamientos en el vecino Wiltshire. El proyecto está dirigido por el grupo conservacionista Keep It Wild, en colaboración con varios propietarios locales.",
+      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
+      "category": "mundo",
+      "sourceName": "Good News Network",
+      "sourceUrl": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/A-European-wildcat-kitten-in-Rodnei-Romania-credit-Lucian-via-Unsplash.jpg",
+      "imageSourceType": "official",
+      "publishedAt": "2027-01-01T19:30:23.000Z",
+      "positivityScore": 96,
+      "readingTimeMinutes": 2,
+      "tags": [
+        "PLANETA",
+        "SOLIDARIDAD"
+      ],
+      "featured": true
+    },
     {
       "id": "rss-musica-evanescence-raises-more-than-5",
       "title": "Evanescent recauda más de 500.000 dólares para organizaciones benéficas con su gira 2026",
@@ -27,8 +47,7 @@
       "tags": [
         "MÚSICA",
         "CULTURA"
-      ],
-      "featured": true
+      ]
     },
     {
       "id": "rss-musica-teaching-himself-passionate-te",
@@ -137,25 +156,6 @@
       "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/credit-Tammy-Larabee-supplied-to-Spectrum-News.jpg",
       "imageSourceType": "official",
       "publishedAt": "2026-12-31T12:30:33.000Z",
-      "positivityScore": 96,
-      "readingTimeMinutes": 2,
-      "tags": [
-        "PLANETA",
-        "SOLIDARIDAD"
-      ]
-    },
-    {
-      "id": "rss-mundo-the-year-people-showed-up-10-s",
-      "title": "El año en que apareció la gente: 10 historias de bondad de 2026",
-      "summary": "Estas 10 historias de bondad del año 2026 muestran a ayudantes comunes y donantes famosos que se presentan ante extraños, desde camas para niños hasta el deseo de un adolescente.",
-      "fullStory": "En 2026, la gente se presentó ante los demás en un centro de convenciones abarrotado, en una carretera nevada y frente a las puertas de la prisión. Estas 10 historias de bondad, entre las más populares del año en Good News Network, muestran a ayudantes comunes y donantes famosos que mejoran la vida de los demás.\n\nEn abril, los voluntarios se reunieron en Charlotte, Carolina del Norte, para un esfuerzo de 24 horas para construir camas para niños que no tenían ninguna. Unas 6.500 personas trabajaron en las líneas de montaje, transformando la madera en 10.027 camas. Las camas terminadas se enviaron a familias en 36 estados a través de Sleep in Heavenly Peace, que dice que más de 140.000 estadounidenses Los niños esperan una cama. “Estoy pensando en mis propios hijos”, dijo Jenna Restrepo, gerente de producto de Lowe's. \"Soy muy afortunada de poder ponerlos en sus propias camas. Espero que todos los niños se sientan tan seguros y cómodos como el mío\".\n\nCientos de estudiantes de Nueva Jersey reunieron más de 250,000 libras de alimentos para el Desafío de colecta de alimentos de 100 yardas, ahora en su segundo año y dirigido por la organización sin fines de lucro Dermer Dreams. Bolsas amarillas de donación cubrieron el campo de fútbol de Howell High School en lo que se convirtió en la campaña más grande del grupo hasta el momento. Luego, los jugadores del equipo de fútbol de la escuela ayudaron a cargar los alimentos, que se enviaron a 30 bancos de alimentos. \"Estos estudiantes hicieron más que recolectar alimentos: unieron comunidades y demostraron el poder de trabajar juntos\", dijo Dan Dermer, cofundador de Dermer Dreams.",
-      "whyGoodNews": "Nos recuerda que las acciones comunitarias de bondad, conservación y perseverancia generan un impacto positivo real en el mundo.",
-      "category": "mundo",
-      "sourceName": "Good News Network",
-      "sourceUrl": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
-      "imageUrl": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Credit-Dulce-Panebra-Pexels-.jpg",
-      "imageSourceType": "official",
-      "publishedAt": "2026-12-31T11:30:11.000Z",
       "positivityScore": 96,
       "readingTimeMinutes": 2,
       "tags": [
